@@ -1,0 +1,510 @@
+{
+  "name": "eclairage_led_maison",
+  "style": "keynote-dark",
+  "topic": "الـ LED في الدار: 3 حاجات قبل ما تشري",
+  "caption": "تشري في الـ LED لدارك؟ 3 حاجات لازم تركز عليهم قبل ما تخلّص ⚡\n\nتحب استشارة محترفة؟ كلّم محمد على 55 39 03 51 ولا ابعثلنا في الإنبوكس.",
+  "hashtags": [
+    "#كهرباء",
+    "#تونس",
+    "#إنارة",
+    "#electricite",
+    "#tunisie"
+  ],
+  "scenes": [
+    {
+      "hook": true,
+      "hook_style": "pattern_interrupt",
+      "voice": "تشري الليد بالواط؟ غلطت يا خويا.",
+      "hook_text": "الواط موش هو الضو!",
+      "anim": [
+        {
+          "type": "icon",
+          "name": "bulb",
+          "x": 540,
+          "y": 1003.6,
+          "size": 82,
+          "color": "red",
+          "at": 0.0,
+          "zoom_punch": 1.45,
+          "shake": 0.5,
+          "anchor": [
+            540,
+            1020
+          ]
+        },
+        {
+          "type": "cross",
+          "x": 540,
+          "y": 1020,
+          "size": 95,
+          "at": 0.25,
+          "dur": 0.22,
+          "zoom_punch": 1.5
+        },
+        {
+          "type": "rgb_split",
+          "x": 540,
+          "y": 640,
+          "text": "STOP !",
+          "size": 124,
+          "dx": 16,
+          "dy": 4,
+          "at": 0.0,
+          "dur": 0.45,
+          "color": "white",
+          "box": true,
+          "icon": null,
+          "hold": true
+        },
+        {
+          "type": "freeze_frame",
+          "at": 0.25,
+          "dur": 0.35,
+          "label": "PAUSE",
+          "badge": "REC",
+          "color": "red",
+          "dim": 0.32,
+          "x0": 80,
+          "y0": 380,
+          "x1": 1000,
+          "y1": 1280,
+          "scratch": true,
+          "hold_dur": null
+        },
+        {
+          "type": "glitch",
+          "at": 0.0,
+          "dur": 0.42,
+          "intensity": 0.9,
+          "color": "yellow",
+          "bars": 12,
+          "x0": 80,
+          "y0": 380,
+          "x1": 1000,
+          "y1": 1280,
+          "every": null
+        }
+      ],
+      "sfx": "scratch",
+      "anim_seconds": 4,
+      "duration": 2.0,
+      "hook_i18n": {
+        "hook_text": {
+          "derja": "الواط موش هو الضو!",
+          "msa": "توقّف! ما تفعله خاطئ"
+        },
+        "voice": {
+          "derja": "تشري الليد بالواط؟ غلطت يا خويا.",
+          "msa": "تَوَقَّفْ! مَا تَفْعَلُهُ خَاطِئٌ تَمَامًا."
+        }
+      }
+    },
+    {
+      "voice": "قْبَلْ مَا تِشْرِي الـ LED لِدَارِكْ، فَمَّا ثْلَاثَة حَاجَاتْ لَازِمْ تْرَكَّزْ عْلِيهُمْ بَاشْ تَاخُو إِضَاءَة مْرِيحَة وَتْعِيشْ.",
+      "title": "الـ LED في الدار: 3 حاجات",
+      "anim": [
+        {
+          "type": "icon",
+          "name": "bulb",
+          "x": 540,
+          "y": 620,
+          "size": 125,
+          "color": "yellow",
+          "at": 0.2,
+          "dur": 0.5
+        },
+        {
+          "type": "pulse",
+          "cx": 540,
+          "cy": 620,
+          "color": "yellow",
+          "at": 0.7
+        },
+        {
+          "type": "text",
+          "s": "ÉCLAIRAGE LED",
+          "x": 540,
+          "y": 875,
+          "size": 52,
+          "color": "white",
+          "bold": true,
+          "at": 1.3,
+          "dur": 0.4
+        },
+        {
+          "type": "big",
+          "s": "3",
+          "x": 540,
+          "y": 1125,
+          "size": 125,
+          "color": "yellow",
+          "at": 2.0,
+          "dur": 0.4
+        }
+      ]
+    },
+    {
+      "voice": "الأُولَى: قُوَّة الضَّوّ تِتْقَاسْ بِالـ lumens مُوشْ بِالـ watts. الـ watts يِحْسِبْ المَصْرُوفْ بَرْكْ فِي الستاغ.",
+      "title": "الأولى: شوف الـ lumens موش الـ watts",
+      "anim": [
+        {
+          "type": "rect",
+          "x0": 120,
+          "y0": 500,
+          "x1": 490,
+          "y1": 900,
+          "color": "red",
+          "fill": 0.1,
+          "at": 0.2,
+          "dur": 0.5
+        },
+        {
+          "type": "big",
+          "s": "W",
+          "x": 305,
+          "y": 690,
+          "size": 135,
+          "color": "red",
+          "at": 0.6,
+          "dur": 0.4
+        },
+        {
+          "type": "text",
+          "s": "CONSO STEG",
+          "x": 305,
+          "y": 845,
+          "size": 36,
+          "color": "red",
+          "bold": true,
+          "at": 1.0,
+          "dur": 0.3
+        },
+        {
+          "type": "cross",
+          "x": 305,
+          "y": 1035,
+          "size": 56,
+          "at": 1.3,
+          "dur": 0.3
+        },
+        {
+          "type": "rect",
+          "x0": 590,
+          "y0": 500,
+          "x1": 960,
+          "y1": 900,
+          "color": "green",
+          "fill": 0.12,
+          "at": 1.6,
+          "dur": 0.5
+        },
+        {
+          "type": "big",
+          "s": "lm",
+          "x": 775,
+          "y": 690,
+          "size": 125,
+          "color": "yellow",
+          "at": 1.9,
+          "dur": 0.4
+        },
+        {
+          "type": "text",
+          "s": "LUMENS",
+          "x": 775,
+          "y": 845,
+          "size": 44,
+          "color": "green",
+          "bold": true,
+          "at": 2.3,
+          "dur": 0.3
+        },
+        {
+          "type": "check",
+          "x": 775,
+          "y": 1035,
+          "size": 56,
+          "at": 2.6,
+          "dur": 0.3
+        }
+      ]
+    },
+    {
+      "voice": "الثَّانْيَة: اخْتَارْ الـ température الصّْحِيحَة: ضَوّ دَافِي لِلصَّالُونْ وَبِيتْ النُّومْ، وَضَوّ أَبْيَضْ مْعْتْدِلْ لِلْكُوجِينَة.",
+      "title": "الثانية: لون الضو و الـ température",
+      "anim": [
+        {
+          "type": "rect",
+          "x0": 115,
+          "y0": 495,
+          "x1": 495,
+          "y1": 995,
+          "color": "yellow",
+          "fill": 0.14,
+          "at": 0.2,
+          "dur": 0.5
+        },
+        {
+          "type": "icon",
+          "name": "bulb",
+          "x": 305,
+          "y": 640,
+          "size": 85,
+          "color": "yellow",
+          "at": 0.6,
+          "dur": 0.4
+        },
+        {
+          "type": "text",
+          "s": "3000 K",
+          "x": 305,
+          "y": 825,
+          "size": 54,
+          "color": "yellow",
+          "bold": true,
+          "at": 1.0,
+          "dur": 0.3
+        },
+        {
+          "type": "text",
+          "s": "SALON / CHAMBRE",
+          "x": 305,
+          "y": 935,
+          "size": 28,
+          "color": "white",
+          "bold": true,
+          "at": 1.3,
+          "dur": 0.3
+        },
+        {
+          "type": "rect",
+          "x0": 585,
+          "y0": 495,
+          "x1": 965,
+          "y1": 995,
+          "color": "blue",
+          "fill": 0.14,
+          "at": 1.6,
+          "dur": 0.5
+        },
+        {
+          "type": "icon",
+          "name": "bulb",
+          "x": 775,
+          "y": 640,
+          "size": 85,
+          "color": "white",
+          "at": 1.9,
+          "dur": 0.4
+        },
+        {
+          "type": "text",
+          "s": "4000 K",
+          "x": 775,
+          "y": 825,
+          "size": 54,
+          "color": "blue",
+          "bold": true,
+          "at": 2.3,
+          "dur": 0.3
+        },
+        {
+          "type": "text",
+          "s": "CUISINE",
+          "x": 775,
+          "y": 935,
+          "size": 36,
+          "color": "white",
+          "bold": true,
+          "at": 2.6,
+          "dur": 0.3
+        },
+        {
+          "type": "check",
+          "x": 540,
+          "y": 1130,
+          "size": 60,
+          "at": 2.8,
+          "dur": 0.3
+        }
+      ]
+    },
+    {
+      "voice": "الثَّالْثَة: ثَبَّتْ فِي جُودَة الـ driver بَاشْ الضَّوّ مَا يِرْعَشِّشْ، وَفِي بَيتْ البَانُو اخْتَارْ LED étanche.",
+      "title": "الثالثة: جودة الـ driver و الـ IP",
+      "anim": [
+        {
+          "type": "rect",
+          "x0": 120,
+          "y0": 510,
+          "x1": 495,
+          "y1": 890,
+          "color": "blue",
+          "fill": 0.14,
+          "at": 0.2,
+          "dur": 0.5
+        },
+        {
+          "type": "text",
+          "s": "DRIVER",
+          "x": 307,
+          "y": 665,
+          "size": 48,
+          "color": "blue",
+          "bold": true,
+          "at": 0.6,
+          "dur": 0.3
+        },
+        {
+          "type": "text",
+          "s": "SANS SCINTILLEMENT",
+          "x": 307,
+          "y": 790,
+          "size": 24,
+          "color": "white",
+          "bold": true,
+          "at": 1.0,
+          "dur": 0.3
+        },
+        {
+          "type": "rect",
+          "x0": 585,
+          "y0": 510,
+          "x1": 960,
+          "y1": 890,
+          "color": "green",
+          "fill": 0.14,
+          "at": 1.4,
+          "dur": 0.5
+        },
+        {
+          "type": "text",
+          "s": "IP44 / IP65",
+          "x": 772,
+          "y": 665,
+          "size": 46,
+          "color": "green",
+          "bold": true,
+          "at": 1.8,
+          "dur": 0.3
+        },
+        {
+          "type": "text",
+          "s": "SALLE DE BAIN",
+          "x": 772,
+          "y": 790,
+          "size": 30,
+          "color": "white",
+          "bold": true,
+          "at": 2.2,
+          "dur": 0.3
+        },
+        {
+          "type": "check",
+          "x": 540,
+          "y": 1095,
+          "size": 64,
+          "at": 2.6,
+          "dur": 0.3
+        }
+      ]
+    },
+    {
+      "voice": "الـ LED البَاهِي يْرَيَّحْ العِينْ وَيْوَفَّرْ فِي الستاغ. اسألو الـ électricien عْلَى التَّوْزِيعْ الصّْحِيحْ.",
+      "title": "إضاءة مريحة و تعيش سنين",
+      "anim": [
+        {
+          "type": "icon",
+          "name": "bulb",
+          "x": 540,
+          "y": 565,
+          "size": 95,
+          "color": "yellow",
+          "at": 0.2,
+          "dur": 0.5
+        },
+        {
+          "type": "pulse",
+          "cx": 540,
+          "cy": 565,
+          "color": "yellow",
+          "at": 0.6
+        },
+        {
+          "type": "rect",
+          "x0": 120,
+          "y0": 780,
+          "x1": 360,
+          "y1": 920,
+          "color": "green",
+          "fill": 0.14,
+          "at": 1.0,
+          "dur": 0.4
+        },
+        {
+          "type": "text",
+          "s": "LUMENS",
+          "x": 240,
+          "y": 865,
+          "size": 34,
+          "color": "white",
+          "bold": true,
+          "at": 1.1,
+          "dur": 0.3
+        },
+        {
+          "type": "rect",
+          "x0": 420,
+          "y0": 780,
+          "x1": 660,
+          "y1": 920,
+          "color": "yellow",
+          "fill": 0.14,
+          "at": 1.4,
+          "dur": 0.4
+        },
+        {
+          "type": "text",
+          "s": "3000/4000K",
+          "x": 540,
+          "y": 865,
+          "size": 29,
+          "color": "white",
+          "bold": true,
+          "at": 1.5,
+          "dur": 0.3
+        },
+        {
+          "type": "rect",
+          "x0": 720,
+          "y0": 780,
+          "x1": 960,
+          "y1": 920,
+          "color": "blue",
+          "fill": 0.14,
+          "at": 1.8,
+          "dur": 0.4
+        },
+        {
+          "type": "text",
+          "s": "DRIVER + IP",
+          "x": 840,
+          "y": 865,
+          "size": 29,
+          "color": "white",
+          "bold": true,
+          "at": 1.9,
+          "dur": 0.3
+        },
+        {
+          "type": "check",
+          "x": 540,
+          "y": 1110,
+          "size": 68,
+          "at": 2.4,
+          "dur": 0.4
+        }
+      ]
+    }
+  ]
+}

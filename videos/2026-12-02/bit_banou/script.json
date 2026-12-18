@@ -1,0 +1,50 @@
+{
+  "name": "bit_banou",
+  "topic": "الكهرباء في بيت البانو",
+  "caption": "الكهرباء في بيت البانو: 3 حاجات لازم تعرفهم ⚡\n\nتحب استشارة محترفة؟ كلّم محمد على 55 39 03 51 ولا ابعثلنا في الإنبوكس.",
+  "hashtags": ["#كهرباء", "#تونس", "#electricite", "#tunisie"],
+  "scenes": [
+    {
+      "voice": "بِيتْ البَانُو، أَخْطَرْ بْلَاصَة فِي الدَّارْ عَلَى الكَهْرْبَاء. ثْلَاثَة حَاجَاتْ لَازِمْ تَعْرِفْهُمْ.",
+      "title": "بيت البانو: 3 حاجات",
+      "anim": [
+        {"type": "icon", "name": "shower", "x": 540, "y": 640, "at": 0.2, "dur": 0.8},
+        {"type": "icon", "name": "spark", "x": 700, "y": 900, "size": 120, "at": 1.4, "dur": 0.2},
+        {"type": "big", "s": "3", "x": 540, "y": 1230, "at": 2.0}
+      ]
+    },
+    {
+      "voice": "الأُولَى: البُعْدْ. حَتَّى prise وَلَّا ضَوّ مَا يْكُونْ قْرِيبْ لِلـ douche وَلَّا لِلـ baignoire.",
+      "title": "الأولى: البعد",
+      "anim": [
+        {"type": "icon", "name": "shower", "x": 300, "y": 640, "at": 0.2},
+        {"type": "rect", "x0": 150, "y0": 520, "x1": 450, "y1": 1150, "color": "blue", "fill": 0.12, "at": 0.6, "dur": 0.8},
+        {"type": "icon", "name": "socket", "x": 380, "y": 900, "size": 45, "color": "grey", "at": 1.4},
+        {"type": "cross", "x": 380, "y": 900, "size": 55, "at": 1.9},
+        {"type": "icon", "name": "socket", "x": 800, "y": 900, "size": 55, "at": 2.4},
+        {"type": "check", "x": 800, "y": 1060, "at": 2.8},
+        {"type": "line", "points": [[450, 1200], [740, 1200]], "color": "yellow", "dashed": true, "at": 3.0, "dur": 0.6}
+      ]
+    },
+    {
+      "voice": "الثَّانْيَة: الـ différentiel ثْلَاثِينْ milliampères. يْقُصّ الضَّوّ قْبَلْ مَا يْضُرِّكْ.",
+      "title": "الثانية: الـ différentiel",
+      "anim": [
+        {"type": "panel", "x0": 290, "y0": 480, "x1": 790, "y1": 1060, "highlight": 0, "at": 0.2},
+        {"type": "text", "s": "30 mA", "x": 540, "y": 1180, "size": 80, "color": "green", "at": 2.2}
+      ]
+    },
+    {
+      "voice": "الثَّالْثَة: الـ chauffe-eau. ligne وَحْدْهَا، وَالـ terre مَرْبُوطَة بِيهْ، دِيمَا.",
+      "title": "الثالثة: الـ chauffe-eau",
+      "anim": [
+        {"type": "icon", "name": "heater", "x": 760, "y": 820, "size": 150, "color": "red", "at": 0.2},
+        {"type": "icon", "name": "breaker", "x": 260, "y": 620, "color": "blue", "at": 0.6},
+        {"type": "wire", "points": [[260, 690], [260, 820], [670, 820]], "color": "yellow", "flow": true, "at": 1.0, "dur": 0.8},
+        {"type": "wire", "points": [[760, 970], [760, 1100], [540, 1100], [540, 1160]], "color": "yellow", "earth": true, "at": 1.8, "dur": 0.8},
+        {"type": "icon", "name": "ground", "x": 540, "y": 1200, "color": "green", "at": 2.4},
+        {"type": "text", "s": "PE", "x": 620, "y": 1215, "size": 56, "color": "green", "at": 2.6}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,636 @@
+{
+  "name": "drouj_couloir",
+  "topic": "الضو في الدروج و الـ couloir",
+  "caption": "تطفي الضو في الدروج و تمشي في الظلام؟ 3 حلول ذكية للضو في الدروج و الـ couloir ⚡\n\nتحب استشارة محترفة؟ كلّم محمد على 55 39 03 51 ولا ابعثلنا في الإنبوكس.",
+  "hashtags": [
+    "#كهرباء",
+    "#تونس",
+    "#إنارة",
+    "#electricite",
+    "#tunisie"
+  ],
+  "scenes": [
+    {
+      "hook": true,
+      "hook_style": "question",
+      "voice": "سُؤَالْ عَلَى الضَّوّ: تَعْرِفْ الجْوَابْ؟",
+      "hook_text": "تعرف الجواب؟",
+      "anim": [
+        {
+          "type": "spark_burst",
+          "cx": 540,
+          "cy": 760,
+          "r": 380,
+          "r0": 250,
+          "at": 0.05,
+          "dur": 0.45
+        },
+        {
+          "type": "question",
+          "x": 540,
+          "y": 760,
+          "size": 520,
+          "at": 0.0,
+          "dur": 0.3,
+          "zoom_punch": 1.6
+        },
+        {
+          "type": "icon",
+          "name": "bulb",
+          "x": 540,
+          "y": 1136.0,
+          "size": 70,
+          "color": "white",
+          "at": 0.3
+        },
+        {
+          "type": "flash",
+          "at": 0.0,
+          "dur": 0.25,
+          "peak": 0.45
+        }
+      ],
+      "sfx": "cinematic_hit",
+      "anim_seconds": 4,
+      "duration": 2.0,
+      "hook_i18n": {
+        "hook_text": {
+          "derja": "تعرف الجواب؟",
+          "msa": "هل تعرف الجواب؟"
+        },
+        "voice": {
+          "derja": "سُؤَالْ عَلَى الضَّوّ: تَعْرِفْ الجْوَابْ؟",
+          "msa": "سُؤَالٌ عَنِ الإِنَارَةِ: هَلْ تَعْرِفُ الجَوَابَ؟"
+        }
+      }
+    },
+    {
+      "voice": "تْطَفِّي الضَّوّ فِي الدْرُوجْ وَتْكَمِّلْ فِي الظْلَامْ؟ ثْلَاثَة حْلُولْ ذَكِيَّة لِلضَّوّ فِي الدْرُوجْ وَالـ couloir.",
+      "title": "ضو الدروج و الـ couloir",
+      "anim": [
+        {
+          "type": "line",
+          "points": [
+            [
+              160,
+              1080
+            ],
+            [
+              320,
+              1080
+            ],
+            [
+              320,
+              960
+            ],
+            [
+              480,
+              960
+            ],
+            [
+              480,
+              840
+            ],
+            [
+              640,
+              840
+            ],
+            [
+              640,
+              720
+            ],
+            [
+              800,
+              720
+            ],
+            [
+              800,
+              600
+            ],
+            [
+              940,
+              600
+            ]
+          ],
+          "color": "blue",
+          "width": 7,
+          "at": 0.2,
+          "dur": 0.8
+        },
+        {
+          "type": "icon",
+          "name": "bulb",
+          "x": 540,
+          "y": 555,
+          "size": 85,
+          "color": "yellow",
+          "at": 0.9,
+          "dur": 0.5
+        },
+        {
+          "type": "pulse",
+          "cx": 540,
+          "cy": 555,
+          "color": "yellow",
+          "at": 1.3
+        },
+        {
+          "type": "icon",
+          "name": "person",
+          "x": 240,
+          "y": 930,
+          "size": 85,
+          "color": "white",
+          "at": 1.6,
+          "dur": 0.5
+        },
+        {
+          "type": "big",
+          "s": "3",
+          "x": 760,
+          "y": 1120,
+          "size": 120,
+          "color": "yellow",
+          "at": 2.2,
+          "dur": 0.4
+        }
+      ]
+    },
+    {
+      "voice": "الأُولَى: الـ va-et-vient. تْشَعِّلْ الضَّوّ مِنْ لُوطَة وَتْطَفِّيهْ مِنْ الفُوقْ بْلَا مَا تَرْجَعْ.",
+      "title": "الأولى: الـ va-et-vient",
+      "anim": [
+        {
+          "type": "icon",
+          "name": "bulb",
+          "x": 540,
+          "y": 500,
+          "size": 95,
+          "color": "yellow",
+          "at": 0.2,
+          "dur": 0.4
+        },
+        {
+          "type": "rect",
+          "x0": 150,
+          "y0": 900,
+          "x1": 310,
+          "y1": 1060,
+          "color": "green",
+          "fill": 0.16,
+          "at": 0.6,
+          "dur": 0.4
+        },
+        {
+          "type": "text",
+          "s": "INT 1",
+          "x": 230,
+          "y": 995,
+          "size": 46,
+          "color": "white",
+          "bold": true,
+          "at": 0.8,
+          "dur": 0.3
+        },
+        {
+          "type": "text",
+          "s": "MARCHE",
+          "x": 230,
+          "y": 1120,
+          "size": 38,
+          "color": "green",
+          "bold": true,
+          "at": 1.0,
+          "dur": 0.3
+        },
+        {
+          "type": "rect",
+          "x0": 770,
+          "y0": 640,
+          "x1": 930,
+          "y1": 800,
+          "color": "green",
+          "fill": 0.16,
+          "at": 1.3,
+          "dur": 0.4
+        },
+        {
+          "type": "text",
+          "s": "INT 2",
+          "x": 850,
+          "y": 735,
+          "size": 46,
+          "color": "white",
+          "bold": true,
+          "at": 1.5,
+          "dur": 0.3
+        },
+        {
+          "type": "text",
+          "s": "ARRÊT",
+          "x": 850,
+          "y": 860,
+          "size": 40,
+          "color": "yellow",
+          "bold": true,
+          "at": 1.7,
+          "dur": 0.3
+        },
+        {
+          "type": "wire",
+          "points": [
+            [
+              230,
+              900
+            ],
+            [
+              230,
+              500
+            ],
+            [
+              460,
+              500
+            ]
+          ],
+          "color": "yellow",
+          "flow": true,
+          "at": 1.9,
+          "dur": 0.5
+        },
+        {
+          "type": "wire",
+          "points": [
+            [
+              620,
+              500
+            ],
+            [
+              850,
+              500
+            ],
+            [
+              850,
+              640
+            ]
+          ],
+          "color": "yellow",
+          "flow": true,
+          "at": 2.2,
+          "dur": 0.5
+        },
+        {
+          "type": "check",
+          "x": 540,
+          "y": 1120,
+          "size": 62,
+          "at": 2.6,
+          "dur": 0.3
+        }
+      ]
+    },
+    {
+      "voice": "الثَّانْيَة: الـ minuterie فِي العِمَارَاتْ. تِنْزِلْ مَرَّة، الضَّوّ يِشْعِلْ وَيِطْفَى وَحْدُو بَعْدْ دْقِيقْتِينْ.",
+      "title": "الثانية: الـ minuterie",
+      "anim": [
+        {
+          "type": "circle",
+          "cx": 220,
+          "cy": 780,
+          "r": 70,
+          "color": "yellow",
+          "fill": 0.18,
+          "at": 0.2,
+          "dur": 0.4
+        },
+        {
+          "type": "text",
+          "s": "POUSSOIR",
+          "x": 220,
+          "y": 910,
+          "size": 38,
+          "color": "white",
+          "bold": true,
+          "at": 0.5,
+          "dur": 0.3
+        },
+        {
+          "type": "wire",
+          "points": [
+            [
+              290,
+              780
+            ],
+            [
+              415,
+              780
+            ]
+          ],
+          "color": "yellow",
+          "flow": true,
+          "at": 0.8,
+          "dur": 0.4
+        },
+        {
+          "type": "circle",
+          "cx": 540,
+          "cy": 780,
+          "r": 120,
+          "color": "blue",
+          "fill": 0.12,
+          "width": 7,
+          "at": 1.1,
+          "dur": 0.5
+        },
+        {
+          "type": "line",
+          "points": [
+            [
+              540,
+              780
+            ],
+            [
+              540,
+              700
+            ]
+          ],
+          "color": "yellow",
+          "width": 7,
+          "at": 1.4,
+          "dur": 0.3
+        },
+        {
+          "type": "line",
+          "points": [
+            [
+              540,
+              780
+            ],
+            [
+              600,
+              815
+            ]
+          ],
+          "color": "white",
+          "width": 6,
+          "at": 1.5,
+          "dur": 0.3
+        },
+        {
+          "type": "text",
+          "s": "2 min",
+          "x": 540,
+          "y": 970,
+          "size": 60,
+          "color": "yellow",
+          "bold": true,
+          "at": 1.7,
+          "dur": 0.3
+        },
+        {
+          "type": "wire",
+          "points": [
+            [
+              660,
+              780
+            ],
+            [
+              840,
+              780
+            ],
+            [
+              840,
+              680
+            ]
+          ],
+          "color": "green",
+          "flow": true,
+          "at": 2.0,
+          "dur": 0.5
+        },
+        {
+          "type": "icon",
+          "name": "bulb",
+          "x": 840,
+          "y": 580,
+          "size": 90,
+          "color": "yellow",
+          "at": 2.3,
+          "dur": 0.4
+        },
+        {
+          "type": "check",
+          "x": 540,
+          "y": 1125,
+          "size": 60,
+          "at": 2.7,
+          "dur": 0.3
+        }
+      ]
+    },
+    {
+      "voice": "الثَّالْثَة: الـ détecteur مْتَاعْ الحَرَكَة. يِشْعِلْ الضَّوّ وَحْدُو كِي تِتْعَدَّى وَيْدِيكْ مْعَبِّيينْ، وَيْوَفَّرْلِكْ فِي الستاغ.",
+      "title": "الثالثة: détecteur الحركة",
+      "anim": [
+        {
+          "type": "icon",
+          "name": "person",
+          "x": 250,
+          "y": 900,
+          "size": 100,
+          "color": "white",
+          "at": 0.2,
+          "dur": 0.5
+        },
+        {
+          "type": "rect",
+          "x0": 470,
+          "y0": 480,
+          "x1": 610,
+          "y1": 560,
+          "color": "blue",
+          "fill": 0.25,
+          "at": 0.6,
+          "dur": 0.4
+        },
+        {
+          "type": "text",
+          "s": "DÉTECTEUR",
+          "x": 540,
+          "y": 445,
+          "size": 38,
+          "color": "blue",
+          "bold": true,
+          "at": 0.8,
+          "dur": 0.3
+        },
+        {
+          "type": "pulse",
+          "cx": 540,
+          "cy": 560,
+          "color": "green",
+          "at": 1.0
+        },
+        {
+          "type": "line",
+          "points": [
+            [
+              540,
+              560
+            ],
+            [
+              330,
+              820
+            ]
+          ],
+          "color": "green",
+          "dashed": true,
+          "at": 1.2,
+          "dur": 0.4
+        },
+        {
+          "type": "wire",
+          "points": [
+            [
+              610,
+              520
+            ],
+            [
+              740,
+              520
+            ]
+          ],
+          "color": "yellow",
+          "flow": true,
+          "at": 1.6,
+          "dur": 0.5
+        },
+        {
+          "type": "icon",
+          "name": "bulb",
+          "x": 830,
+          "y": 520,
+          "size": 95,
+          "color": "yellow",
+          "at": 1.9,
+          "dur": 0.4
+        },
+        {
+          "type": "text",
+          "s": "AUTO",
+          "x": 620,
+          "y": 960,
+          "size": 58,
+          "color": "green",
+          "bold": true,
+          "at": 2.3,
+          "dur": 0.4
+        },
+        {
+          "type": "check",
+          "x": 620,
+          "y": 1100,
+          "size": 60,
+          "at": 2.6,
+          "dur": 0.3
+        }
+      ]
+    },
+    {
+      "voice": "رَاحَة، أَمَانْ، وَاقْتِصَادْ فِي فَاتُورَة الستاغ. اخْتَارْ الحَلّ اللِّي يْوَاتِي دَارِكْ مْعَ électricien.",
+      "title": "راحة و اقتصاد في الستاغ",
+      "anim": [
+        {
+          "type": "icon",
+          "name": "bulb",
+          "x": 540,
+          "y": 565,
+          "size": 95,
+          "color": "yellow",
+          "at": 0.2,
+          "dur": 0.5
+        },
+        {
+          "type": "pulse",
+          "cx": 540,
+          "cy": 565,
+          "color": "yellow",
+          "at": 0.6
+        },
+        {
+          "type": "rect",
+          "x0": 120,
+          "y0": 800,
+          "x1": 360,
+          "y1": 940,
+          "color": "green",
+          "fill": 0.14,
+          "at": 1.0,
+          "dur": 0.4
+        },
+        {
+          "type": "text",
+          "s": "VA-ET-VIENT",
+          "x": 240,
+          "y": 885,
+          "size": 30,
+          "color": "white",
+          "bold": true,
+          "at": 1.1,
+          "dur": 0.3
+        },
+        {
+          "type": "rect",
+          "x0": 420,
+          "y0": 800,
+          "x1": 660,
+          "y1": 940,
+          "color": "blue",
+          "fill": 0.14,
+          "at": 1.4,
+          "dur": 0.4
+        },
+        {
+          "type": "text",
+          "s": "MINUTERIE",
+          "x": 540,
+          "y": 885,
+          "size": 34,
+          "color": "white",
+          "bold": true,
+          "at": 1.5,
+          "dur": 0.3
+        },
+        {
+          "type": "rect",
+          "x0": 720,
+          "y0": 800,
+          "x1": 960,
+          "y1": 940,
+          "color": "yellow",
+          "fill": 0.14,
+          "at": 1.8,
+          "dur": 0.4
+        },
+        {
+          "type": "text",
+          "s": "DÉTECTEUR",
+          "x": 840,
+          "y": 885,
+          "size": 33,
+          "color": "white",
+          "bold": true,
+          "at": 1.9,
+          "dur": 0.3
+        },
+        {
+          "type": "check",
+          "x": 540,
+          "y": 1120,
+          "size": 68,
+          "at": 2.4,
+          "dur": 0.4
+        }
+      ]
+    }
+  ]
+}

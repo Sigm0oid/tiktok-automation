@@ -1,0 +1,94 @@
+{
+  "elevenlabs_api_key": "",
+  "fb_page_id": "",
+  "fb_page_token": "",
+  "graph_version": "v21.0",
+  "language": "derja",
+  "output_format": "video",
+  "frames": {
+    "count": 4,
+    "include_outro": false,
+    "quality": 92,
+    "swipe_cta": "اسحب لليمين",
+    "default_style": "bold-meme",
+    "preferred_styles": [
+      "bold-meme",
+      "chalk-cafe",
+      "soft-pastel-card",
+      "photo-overlay"
+    ]
+  },
+  "tts": {
+    "order": [
+      "elevenlabs"
+    ]
+  },
+  "voice": {
+    "provider": "elevenlabs",
+    "voice_id": "PUT_VOICE_ID_HERE",
+    "model_id": "eleven_multilingual_v2",
+    "stability": 0.45,
+    "similarity_boost": 0.85,
+    "style": 0.25,
+    "speed": 1.08,
+    "silence_threshold_db": -40,
+    "squeeze_pauses": true,
+    "max_pause": 0.25
+  },
+  "google_tts": {
+    "api_key": "",
+    "project_id": "",
+    "endpoint": "gemini",
+    "language_code": "ar-XA",
+    "voice_name": "Koda",
+    "model_name": "gemini-3.8-flash-tts",
+    "gemini_model": "gemini-3.8-flash-tts",
+    "prompt": "Bright, sunny, welcoming morning greeting with a subtle vocal smile and crisp pacing. Speak in natural Tunisian Arabic (Derja) with smooth French technical words.",
+    "speaking_rate": 1.05,
+    "pitch": 0.0
+  },
+  "captions": {
+    "font": "Noto Sans Arabic",
+    "size": 86,
+    "color": "&H0000FFFF",
+    "outline": 6,
+    "margin_v": 520,
+    "words_per_cue": 3
+  },
+  "default_zoom": 1.06,
+  "default_music": "",
+  "music_volume": 0.12,
+  "intro_sfx": "cinematic_hit",
+  "intro_sfx_db": -14.5,
+  "outro": {
+    "image": "assets/outro_bg.jpg",
+    "voice": "وَإِذَا تْحِبّ اسْتِشَارَة مُحْتَرْفَة، كَلِّمْ مُحَمَّدْ عَلَى خَمْسَة وَخَمْسِينْ، تِسْعَة وَثْلَاثِينْ، صِفْر ثْلَاثَة، وَاحِدْ وَخَمْسِينْ. وَلَّا ابْعَثْلْنَا فِي الإِنْبُوكْس مْتَاعْ الصَّفْحَة.",
+    "card": [
+      "تحب استشارة محترفة؟",
+      "كلّم محمد",
+      "!55 39 03 51",
+      "ولا ابعثلنا في الإنبوكس"
+    ],
+    "pad": 0.8
+  },
+  "tiktok": {
+    "auto_push": false,
+    "mode": "inbox",
+    "media_type": "auto",
+    "privacy": "PUBLIC_TO_EVERYONE",
+    "client_key": "",
+    "client_secret": "",
+    "refresh_token": "",
+    "access_token": "",
+    "redirect_uri": "",
+    "scopes": [
+      "user.info.basic",
+      "video.upload",
+      "video.publish"
+    ],
+    "photo_base_url": "",
+    "photo_upload_cmd": "",
+    "photo_cover_index": 0,
+    "auto_add_music": true
+  }
+}

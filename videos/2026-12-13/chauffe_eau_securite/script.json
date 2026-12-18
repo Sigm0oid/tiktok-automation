@@ -1,0 +1,619 @@
+{
+  "name": "chauffe_eau_securite",
+  "style": "halftone-dossier",
+  "topic": "الـ chauffe-eau électrique: 3 حاجات للسلامة و الاقتصاد",
+  "caption": "الـ chauffe-eau électrique في الدار؟ 3 حاجات لازم تثبّت فيهم للسلامة و الاقتصاد في فاتورة الستاغ ⚡\n\nتحب استشارة محترفة؟ كلّم محمد على 55 39 03 51 ولا ابعثلنا في الإنبوكس.",
+  "hashtags": [
+    "#كهرباء",
+    "#تونس",
+    "#سخان",
+    "#electricite",
+    "#tunisie"
+  ],
+  "scenes": [
+    {
+      "hook": true,
+      "hook_style": "pattern_interrupt",
+      "voice": "السخّان ثقيل، ما تعلّقوش بمسمار!",
+      "hook_text": "سخّان بمسمار؟ لا لا!",
+      "anim": [
+        {
+          "type": "icon",
+          "name": "heater",
+          "x": 540,
+          "y": 1020,
+          "size": 82,
+          "color": "red",
+          "at": 0.0,
+          "zoom_punch": 1.45,
+          "shake": 0.5,
+          "anchor": [
+            540,
+            1020
+          ]
+        },
+        {
+          "type": "cross",
+          "x": 540,
+          "y": 1020,
+          "size": 95,
+          "at": 0.25,
+          "dur": 0.22,
+          "zoom_punch": 1.5
+        },
+        {
+          "type": "rgb_split",
+          "x": 540,
+          "y": 640,
+          "text": "STOP !",
+          "size": 124,
+          "dx": 16,
+          "dy": 4,
+          "at": 0.0,
+          "dur": 0.45,
+          "color": "white",
+          "box": true,
+          "icon": null,
+          "hold": true
+        },
+        {
+          "type": "freeze_frame",
+          "at": 0.25,
+          "dur": 0.35,
+          "label": "PAUSE",
+          "badge": "REC",
+          "color": "red",
+          "dim": 0.32,
+          "x0": 80,
+          "y0": 380,
+          "x1": 1000,
+          "y1": 1280,
+          "scratch": true,
+          "hold_dur": null
+        },
+        {
+          "type": "glitch",
+          "at": 0.0,
+          "dur": 0.42,
+          "intensity": 0.9,
+          "color": "yellow",
+          "bars": 12,
+          "x0": 80,
+          "y0": 380,
+          "x1": 1000,
+          "y1": 1280,
+          "every": null
+        }
+      ],
+      "sfx": "scratch",
+      "anim_seconds": 4,
+      "duration": 2.0,
+      "hook_i18n": {
+        "hook_text": {
+          "derja": "سخّان بمسمار؟ لا لا!",
+          "msa": "توقّف! ما تفعله خاطئ"
+        },
+        "voice": {
+          "derja": "السخّان ثقيل، ما تعلّقوش بمسمار!",
+          "msa": "تَوَقَّفْ! مَا تَفْعَلُهُ خَاطِئٌ تَمَامًا."
+        }
+      }
+    },
+    {
+      "voice": "الـ chauffe-eau électrique يِسْتَهْلِكْ بَرْشَا ضَوْ وْيْخَالِطْ المَاء، فَمَّا ثْلَاثَة حَاجَاتْ لَازِمْ تْثَبَّتْ فِيهُمْ.",
+      "title": "سلامة و اقتصاد الـ chauffe-eau",
+      "anim": [
+        {
+          "type": "rect",
+          "x0": 180,
+          "y0": 450,
+          "x1": 900,
+          "y1": 990,
+          "color": "blue",
+          "fill": 0.1,
+          "at": 0.2,
+          "dur": 0.5
+        },
+        {
+          "type": "icon",
+          "name": "heater",
+          "x": 540,
+          "y": 670,
+          "size": 135,
+          "color": "white",
+          "at": 0.6,
+          "dur": 0.5
+        },
+        {
+          "type": "wire",
+          "points": [
+            [
+              240,
+              670
+            ],
+            [
+              435,
+              670
+            ]
+          ],
+          "color": "red",
+          "width": 10,
+          "flow": true,
+          "at": 1.1,
+          "dur": 0.5
+        },
+        {
+          "type": "wire",
+          "points": [
+            [
+              645,
+              670
+            ],
+            [
+              840,
+              670
+            ]
+          ],
+          "color": "blue",
+          "width": 10,
+          "flow": true,
+          "at": 1.4,
+          "dur": 0.5
+        },
+        {
+          "type": "text",
+          "s": "CHAUFFE-EAU",
+          "x": 540,
+          "y": 930,
+          "size": 48,
+          "color": "white",
+          "bold": true,
+          "at": 1.9,
+          "dur": 0.4
+        },
+        {
+          "type": "big",
+          "s": "3",
+          "x": 540,
+          "y": 1160,
+          "size": 120,
+          "color": "yellow",
+          "at": 2.3,
+          "dur": 0.4
+        }
+      ]
+    },
+    {
+      "voice": "الأُولَى: لَازِمْ ligne وَحْدُو بـ disjoncteur عِشْرِينْ ampères، câble زُوزْ وْنُصّ millimètres، وَ différentiel ثْلَاثِينْ milliampères.",
+      "title": "الأولى: ligne خاصة و حماية",
+      "anim": [
+        {
+          "type": "panel",
+          "x0": 130,
+          "y0": 485,
+          "x1": 450,
+          "y1": 745,
+          "rows": 2,
+          "cols": 3,
+          "filled": 5,
+          "highlight": 2,
+          "at": 0.2,
+          "dur": 0.6
+        },
+        {
+          "type": "wire",
+          "points": [
+            [
+              450,
+              615
+            ],
+            [
+              670,
+              615
+            ]
+          ],
+          "color": "copper",
+          "width": 11,
+          "flow": true,
+          "at": 0.8,
+          "dur": 0.6
+        },
+        {
+          "type": "icon",
+          "name": "heater",
+          "x": 805,
+          "y": 615,
+          "size": 110,
+          "color": "white",
+          "at": 1.2,
+          "dur": 0.4
+        },
+        {
+          "type": "rect",
+          "x0": 120,
+          "y0": 830,
+          "x1": 380,
+          "y1": 965,
+          "color": "blue",
+          "fill": 0.14,
+          "at": 1.6,
+          "dur": 0.4
+        },
+        {
+          "type": "text",
+          "s": "20 A",
+          "x": 250,
+          "y": 916,
+          "size": 46,
+          "color": "blue",
+          "bold": true,
+          "at": 1.7,
+          "dur": 0.3
+        },
+        {
+          "type": "rect",
+          "x0": 410,
+          "y0": 830,
+          "x1": 670,
+          "y1": 965,
+          "color": "copper",
+          "fill": 0.14,
+          "at": 1.9,
+          "dur": 0.4
+        },
+        {
+          "type": "text",
+          "s": "2.5 mm²",
+          "x": 540,
+          "y": 916,
+          "size": 44,
+          "color": "copper",
+          "bold": true,
+          "at": 2.0,
+          "dur": 0.3
+        },
+        {
+          "type": "rect",
+          "x0": 700,
+          "y0": 830,
+          "x1": 960,
+          "y1": 965,
+          "color": "green",
+          "fill": 0.14,
+          "at": 2.2,
+          "dur": 0.4
+        },
+        {
+          "type": "text",
+          "s": "30 mA",
+          "x": 830,
+          "y": 916,
+          "size": 46,
+          "color": "green",
+          "bold": true,
+          "at": 2.3,
+          "dur": 0.3
+        },
+        {
+          "type": "check",
+          "x": 540,
+          "y": 1125,
+          "size": 62,
+          "at": 2.6,
+          "dur": 0.3
+        }
+      ]
+    },
+    {
+      "voice": "الثَّانْيَة: عَدِّلْ الـ thermostat بِينْ خَمْسَة وْخَمْسِينْ وْسِتِّينْ دَرْجَة، تِنْقُصْ الكِلْسْ وَتْوَفَّرْ فِي الستاغ.",
+      "title": "الثانية: تعديل الـ thermostat",
+      "anim": [
+        {
+          "type": "rect",
+          "x0": 120,
+          "y0": 490,
+          "x1": 500,
+          "y1": 910,
+          "color": "red",
+          "fill": 0.12,
+          "at": 0.2,
+          "dur": 0.5
+        },
+        {
+          "type": "circle",
+          "cx": 310,
+          "cy": 650,
+          "r": 90,
+          "color": "red",
+          "fill": 0.14,
+          "width": 7,
+          "at": 0.6,
+          "dur": 0.4
+        },
+        {
+          "type": "text",
+          "s": "80°C",
+          "x": 310,
+          "y": 668,
+          "size": 52,
+          "color": "red",
+          "bold": true,
+          "at": 0.9,
+          "dur": 0.3
+        },
+        {
+          "type": "text",
+          "s": "CALCAIRE",
+          "x": 310,
+          "y": 850,
+          "size": 40,
+          "color": "red",
+          "bold": true,
+          "at": 1.1,
+          "dur": 0.3
+        },
+        {
+          "type": "cross",
+          "x": 310,
+          "y": 1075,
+          "size": 56,
+          "at": 1.3,
+          "dur": 0.3
+        },
+        {
+          "type": "rect",
+          "x0": 580,
+          "y0": 490,
+          "x1": 960,
+          "y1": 910,
+          "color": "green",
+          "fill": 0.12,
+          "at": 1.6,
+          "dur": 0.5
+        },
+        {
+          "type": "circle",
+          "cx": 770,
+          "cy": 650,
+          "r": 90,
+          "color": "green",
+          "fill": 0.14,
+          "width": 7,
+          "at": 1.9,
+          "dur": 0.4
+        },
+        {
+          "type": "text",
+          "s": "55-60°C",
+          "x": 770,
+          "y": 664,
+          "size": 35,
+          "color": "green",
+          "bold": true,
+          "at": 2.2,
+          "dur": 0.3
+        },
+        {
+          "type": "text",
+          "s": "ÉCONOMIE",
+          "x": 770,
+          "y": 850,
+          "size": 40,
+          "color": "green",
+          "bold": true,
+          "at": 2.4,
+          "dur": 0.3
+        },
+        {
+          "type": "check",
+          "x": 770,
+          "y": 1075,
+          "size": 56,
+          "at": 2.6,
+          "dur": 0.3
+        }
+      ]
+    },
+    {
+      "voice": "الثَّالْثَة: الـ terre إِجْبَارِيَّة مْعَ فَحْصْ الـ groupe de sécurité وَتْرَكَّبْ contacteur بَاشْ يِخْدِمْ وْقْتْ الحَاجَة.",
+      "title": "الثالثة: الـ terre و الـ sécurité",
+      "anim": [
+        {
+          "type": "icon",
+          "name": "heater",
+          "x": 540,
+          "y": 565,
+          "size": 105,
+          "color": "white",
+          "at": 0.2,
+          "dur": 0.5
+        },
+        {
+          "type": "wire",
+          "points": [
+            [
+              540,
+              675
+            ],
+            [
+              540,
+              815
+            ]
+          ],
+          "color": "yellow",
+          "width": 10,
+          "earth": true,
+          "flow": true,
+          "at": 0.7,
+          "dur": 0.5
+        },
+        {
+          "type": "icon",
+          "name": "ground",
+          "x": 540,
+          "y": 875,
+          "color": "green",
+          "scale": 1.25,
+          "at": 1.1,
+          "dur": 0.4
+        },
+        {
+          "type": "pulse",
+          "cx": 540,
+          "cy": 875,
+          "color": "green",
+          "at": 1.4
+        },
+        {
+          "type": "rect",
+          "x0": 110,
+          "y0": 985,
+          "x1": 520,
+          "y1": 1110,
+          "color": "blue",
+          "fill": 0.14,
+          "at": 1.7,
+          "dur": 0.4
+        },
+        {
+          "type": "text",
+          "s": "GROUPE SÉCURITÉ",
+          "x": 315,
+          "y": 1062,
+          "size": 34,
+          "color": "blue",
+          "bold": true,
+          "at": 1.9,
+          "dur": 0.3
+        },
+        {
+          "type": "rect",
+          "x0": 560,
+          "y0": 985,
+          "x1": 970,
+          "y1": 1110,
+          "color": "green",
+          "fill": 0.14,
+          "at": 2.1,
+          "dur": 0.4
+        },
+        {
+          "type": "text",
+          "s": "CONTACTEUR",
+          "x": 765,
+          "y": 1062,
+          "size": 36,
+          "color": "green",
+          "bold": true,
+          "at": 2.3,
+          "dur": 0.3
+        },
+        {
+          "type": "check",
+          "x": 540,
+          "y": 1205,
+          "size": 52,
+          "at": 2.6,
+          "dur": 0.3
+        }
+      ]
+    },
+    {
+      "voice": "تْرَكِّيبْ صْحِيحْ لِلـ chauffe-eau يْحْمِيكْ وَيْنَقَّصْلِكْ الفَاتُورَة. عَيَّطْ لـ électricien يْثَبَّتْ الـ installation.",
+      "title": "سلامتك و اقتصادك أولى",
+      "anim": [
+        {
+          "type": "icon",
+          "name": "heater",
+          "x": 540,
+          "y": 565,
+          "size": 105,
+          "color": "green",
+          "at": 0.2,
+          "dur": 0.5
+        },
+        {
+          "type": "pulse",
+          "cx": 540,
+          "cy": 565,
+          "color": "green",
+          "at": 0.7
+        },
+        {
+          "type": "rect",
+          "x0": 115,
+          "y0": 780,
+          "x1": 365,
+          "y1": 920,
+          "color": "blue",
+          "fill": 0.14,
+          "at": 1.0,
+          "dur": 0.4
+        },
+        {
+          "type": "text",
+          "s": "20 A / 30 mA",
+          "x": 240,
+          "y": 865,
+          "size": 32,
+          "color": "white",
+          "bold": true,
+          "at": 1.1,
+          "dur": 0.3
+        },
+        {
+          "type": "rect",
+          "x0": 415,
+          "y0": 780,
+          "x1": 665,
+          "y1": 920,
+          "color": "yellow",
+          "fill": 0.14,
+          "at": 1.4,
+          "dur": 0.4
+        },
+        {
+          "type": "text",
+          "s": "55-60°C",
+          "x": 540,
+          "y": 865,
+          "size": 36,
+          "color": "white",
+          "bold": true,
+          "at": 1.5,
+          "dur": 0.3
+        },
+        {
+          "type": "rect",
+          "x0": 715,
+          "y0": 780,
+          "x1": 965,
+          "y1": 920,
+          "color": "green",
+          "fill": 0.14,
+          "at": 1.8,
+          "dur": 0.4
+        },
+        {
+          "type": "text",
+          "s": "TERRE OK",
+          "x": 840,
+          "y": 865,
+          "size": 34,
+          "color": "white",
+          "bold": true,
+          "at": 1.9,
+          "dur": 0.3
+        },
+        {
+          "type": "check",
+          "x": 540,
+          "y": 1110,
+          "size": 68,
+          "at": 2.4,
+          "dur": 0.4
+        }
+      ]
+    }
+  ]
+}

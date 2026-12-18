@@ -1,0 +1,692 @@
+{
+  "name": "qbal_tasqir_hyoot",
+  "topic": "قبل ما تسكّر الحيوط في الدار",
+  "caption": "قبل تسكير الحيوط، 3 حاجات لازم تعملهم على الـ installation باش ما تندمش بعد ⚡\n\nتحب استشارة محترفة؟ كلّم محمد على 55 39 03 51 ولا ابعثلنا في الإنبوكس.",
+  "hashtags": [
+    "#كهرباء",
+    "#تونس",
+    "#بناء",
+    "#electricite",
+    "#tunisie"
+  ],
+  "scenes": [
+    {
+      "hook": true,
+      "hook_style": "stop_doing",
+      "voice": "حَبِّسْ! ثَبَّتْ الـ installation قْبَلْ تَسْكِيرْ الحْيُوطْ.",
+      "hook_text": "حبس! قبل تسكير الحيوط",
+      "anim": [
+        {
+          "type": "spark_burst",
+          "cx": 540,
+          "cy": 700,
+          "r": 320,
+          "at": 0.0,
+          "dur": 0.45
+        },
+        {
+          "type": "stop",
+          "x": 540,
+          "y": 700,
+          "size": 240,
+          "at": 0.0,
+          "dur": 0.3,
+          "zoom_punch": 1.6,
+          "shake": 0.5
+        },
+        {
+          "type": "icon",
+          "name": "bulb",
+          "x": 540,
+          "y": 1105.0,
+          "size": 75,
+          "color": "grey",
+          "at": 0.25
+        },
+        {
+          "type": "cross",
+          "x": 540,
+          "y": 1120,
+          "size": 80,
+          "at": 0.4,
+          "dur": 0.25
+        },
+        {
+          "type": "flash",
+          "at": 0.0,
+          "dur": 0.3,
+          "peak": 0.7
+        }
+      ],
+      "sfx": "cinematic_hit",
+      "anim_seconds": 4,
+      "duration": 2.0,
+      "hook_i18n": {
+        "hook_text": {
+          "derja": "حبس! قبل تسكير الحيوط",
+          "msa": "توقّف! قبل إغلاق الجدران"
+        },
+        "voice": {
+          "derja": "حَبِّسْ! ثَبَّتْ الـ installation قْبَلْ تَسْكِيرْ الحْيُوطْ.",
+          "msa": "تَوَقَّفْ! افْحَصِ الـ installation قَبْلَ إِغْلَاقِ الجُدْرَانِ."
+        }
+      }
+    },
+    {
+      "voice": "قْبَلْ مَا تْسَكَّرْ الحْيُوطْ، فَمَّا ثْلَاثَة حَاجَاتْ لَازِمْ تَعْمِلْهُمْ عَلَى الـ installation بَاشْ مَا تِنْدِمْشْ.",
+      "title": "قبل ما تسكّر الحيوط",
+      "anim": [
+        {
+          "type": "rect",
+          "x0": 150,
+          "y0": 450,
+          "x1": 930,
+          "y1": 1010,
+          "color": "grey",
+          "fill": 0.08,
+          "at": 0.2,
+          "dur": 0.5
+        },
+        {
+          "type": "wire",
+          "points": [
+            [
+              260,
+              870
+            ],
+            [
+              260,
+              630
+            ],
+            [
+              540,
+              630
+            ]
+          ],
+          "color": "blue",
+          "width": 10,
+          "flow": true,
+          "at": 0.6,
+          "dur": 0.6
+        },
+        {
+          "type": "wire",
+          "points": [
+            [
+              540,
+              630
+            ],
+            [
+              820,
+              630
+            ],
+            [
+              820,
+              760
+            ]
+          ],
+          "color": "copper",
+          "width": 10,
+          "flow": true,
+          "at": 1.0,
+          "dur": 0.6
+        },
+        {
+          "type": "icon",
+          "name": "bulb",
+          "x": 540,
+          "y": 545,
+          "size": 70,
+          "color": "yellow",
+          "at": 1.4,
+          "dur": 0.4
+        },
+        {
+          "type": "icon",
+          "name": "socket",
+          "x": 820,
+          "y": 815,
+          "size": 58,
+          "color": "white",
+          "at": 1.7,
+          "dur": 0.4
+        },
+        {
+          "type": "text",
+          "s": "AVANT ENDUIT",
+          "x": 540,
+          "y": 965,
+          "size": 46,
+          "color": "white",
+          "bold": true,
+          "at": 2.0,
+          "dur": 0.4
+        },
+        {
+          "type": "big",
+          "s": "3",
+          "x": 540,
+          "y": 1160,
+          "size": 120,
+          "color": "yellow",
+          "at": 2.4,
+          "dur": 0.4
+        }
+      ]
+    },
+    {
+      "voice": "الأُولَى: صَوَّرْ كُلّ حِيطْ قْبَلْ مَا يِتْسَكَّرْ. غُدْوَة كِي تِثْقُبْ بِالـ perceuse تَعْرِفْ وِينْ الـ gaine وَمَا تِقْطَعْشْ الـ câble.",
+      "title": "الأولى: تصاور الـ gaines",
+      "anim": [
+        {
+          "type": "rect",
+          "x0": 120,
+          "y0": 500,
+          "x1": 500,
+          "y1": 900,
+          "color": "blue",
+          "fill": 0.1,
+          "at": 0.2,
+          "dur": 0.5
+        },
+        {
+          "type": "wire",
+          "points": [
+            [
+              210,
+              860
+            ],
+            [
+              210,
+              620
+            ],
+            [
+              420,
+              620
+            ],
+            [
+              420,
+              820
+            ]
+          ],
+          "color": "copper",
+          "width": 10,
+          "flow": true,
+          "at": 0.6,
+          "dur": 0.7
+        },
+        {
+          "type": "icon",
+          "name": "socket",
+          "x": 420,
+          "y": 835,
+          "size": 48,
+          "color": "yellow",
+          "at": 1.1,
+          "dur": 0.3
+        },
+        {
+          "type": "text",
+          "s": "GAINES",
+          "x": 310,
+          "y": 970,
+          "size": 46,
+          "color": "blue",
+          "bold": true,
+          "at": 1.3,
+          "dur": 0.3
+        },
+        {
+          "type": "wire",
+          "points": [
+            [
+              500,
+              700
+            ],
+            [
+              600,
+              700
+            ]
+          ],
+          "color": "yellow",
+          "width": 8,
+          "flow": true,
+          "at": 1.5,
+          "dur": 0.4
+        },
+        {
+          "type": "rect",
+          "x0": 600,
+          "y0": 520,
+          "x1": 950,
+          "y1": 880,
+          "color": "green",
+          "fill": 0.12,
+          "at": 1.7,
+          "dur": 0.5
+        },
+        {
+          "type": "circle",
+          "cx": 775,
+          "cy": 700,
+          "r": 85,
+          "color": "white",
+          "fill": 0.1,
+          "width": 6,
+          "at": 2.0,
+          "dur": 0.4
+        },
+        {
+          "type": "circle",
+          "cx": 775,
+          "cy": 700,
+          "r": 36,
+          "color": "yellow",
+          "fill": 0.25,
+          "width": 5,
+          "at": 2.2,
+          "dur": 0.3
+        },
+        {
+          "type": "pulse",
+          "cx": 775,
+          "cy": 700,
+          "color": "green",
+          "at": 2.4
+        },
+        {
+          "type": "text",
+          "s": "PHOTOS",
+          "x": 775,
+          "y": 970,
+          "size": 46,
+          "color": "green",
+          "bold": true,
+          "at": 2.5,
+          "dur": 0.3
+        },
+        {
+          "type": "check",
+          "x": 540,
+          "y": 1125,
+          "size": 62,
+          "at": 2.8,
+          "dur": 0.3
+        }
+      ]
+    },
+    {
+      "voice": "الثَّانْيَة: اطْلُبْ plan وَاضِحْ مْعَ تَسْمِيَة كُلّ disjoncteur فِي الـ tableau. كِي تْصِيرْ panne تَلْقَاهَا فِي ثَوَانِي.",
+      "title": "الثانية: الـ plan و الـ tableau",
+      "anim": [
+        {
+          "type": "rect",
+          "x0": 120,
+          "y0": 500,
+          "x1": 500,
+          "y1": 900,
+          "color": "blue",
+          "fill": 0.12,
+          "at": 0.2,
+          "dur": 0.5
+        },
+        {
+          "type": "line",
+          "points": [
+            [
+              120,
+              700
+            ],
+            [
+              500,
+              700
+            ]
+          ],
+          "color": "blue",
+          "width": 4,
+          "dashed": true,
+          "at": 0.6,
+          "dur": 0.3
+        },
+        {
+          "type": "line",
+          "points": [
+            [
+              310,
+              500
+            ],
+            [
+              310,
+              900
+            ]
+          ],
+          "color": "blue",
+          "width": 4,
+          "dashed": true,
+          "at": 0.8,
+          "dur": 0.3
+        },
+        {
+          "type": "icon",
+          "name": "bulb",
+          "x": 215,
+          "y": 600,
+          "size": 52,
+          "color": "yellow",
+          "at": 1.0,
+          "dur": 0.3
+        },
+        {
+          "type": "icon",
+          "name": "socket",
+          "x": 405,
+          "y": 800,
+          "size": 48,
+          "color": "green",
+          "at": 1.2,
+          "dur": 0.3
+        },
+        {
+          "type": "text",
+          "s": "PLAN",
+          "x": 310,
+          "y": 970,
+          "size": 48,
+          "color": "blue",
+          "bold": true,
+          "at": 1.4,
+          "dur": 0.3
+        },
+        {
+          "type": "wire",
+          "points": [
+            [
+              500,
+              700
+            ],
+            [
+              590,
+              700
+            ]
+          ],
+          "color": "green",
+          "width": 8,
+          "flow": true,
+          "at": 1.6,
+          "dur": 0.4
+        },
+        {
+          "type": "panel",
+          "x0": 590,
+          "y0": 530,
+          "x1": 950,
+          "y1": 870,
+          "rows": 2,
+          "cols": 4,
+          "filled": 6,
+          "highlight": 2,
+          "at": 1.8,
+          "dur": 0.6
+        },
+        {
+          "type": "text",
+          "s": "TABLEAU",
+          "x": 770,
+          "y": 970,
+          "size": 46,
+          "color": "yellow",
+          "bold": true,
+          "at": 2.3,
+          "dur": 0.3
+        },
+        {
+          "type": "check",
+          "x": 540,
+          "y": 1125,
+          "size": 62,
+          "at": 2.7,
+          "dur": 0.3
+        }
+      ]
+    },
+    {
+      "voice": "الثَّالْثَة: جَرَّبْ كُلّ ligne قْبَلْ مَا تْسَكَّرْ: الـ phase، الـ neutre، الـ terre، وَالـ différentiel بَاشْ تِتْأَكَّدْ مَا فَمَّاشْ مُشْكِلْ.",
+      "title": "الثالثة: جرّب كل ligne",
+      "anim": [
+        {
+          "type": "wire",
+          "points": [
+            [
+              150,
+              520
+            ],
+            [
+              700,
+              520
+            ]
+          ],
+          "color": "red",
+          "width": 10,
+          "flow": true,
+          "at": 0.2,
+          "dur": 0.5
+        },
+        {
+          "type": "text",
+          "s": "PHASE",
+          "x": 360,
+          "y": 490,
+          "size": 42,
+          "color": "red",
+          "bold": true,
+          "at": 0.5,
+          "dur": 0.3
+        },
+        {
+          "type": "check",
+          "x": 830,
+          "y": 520,
+          "size": 50,
+          "at": 0.7,
+          "dur": 0.3
+        },
+        {
+          "type": "wire",
+          "points": [
+            [
+              150,
+              680
+            ],
+            [
+              700,
+              680
+            ]
+          ],
+          "color": "blue",
+          "width": 10,
+          "flow": true,
+          "at": 1.0,
+          "dur": 0.5
+        },
+        {
+          "type": "text",
+          "s": "NEUTRE",
+          "x": 360,
+          "y": 650,
+          "size": 42,
+          "color": "blue",
+          "bold": true,
+          "at": 1.2,
+          "dur": 0.3
+        },
+        {
+          "type": "check",
+          "x": 830,
+          "y": 680,
+          "size": 50,
+          "at": 1.4,
+          "dur": 0.3
+        },
+        {
+          "type": "wire",
+          "points": [
+            [
+              150,
+              840
+            ],
+            [
+              700,
+              840
+            ]
+          ],
+          "color": "green",
+          "width": 10,
+          "earth": true,
+          "flow": true,
+          "at": 1.7,
+          "dur": 0.5
+        },
+        {
+          "type": "text",
+          "s": "TERRE",
+          "x": 360,
+          "y": 810,
+          "size": 42,
+          "color": "green",
+          "bold": true,
+          "at": 1.9,
+          "dur": 0.3
+        },
+        {
+          "type": "check",
+          "x": 830,
+          "y": 840,
+          "size": 50,
+          "at": 2.1,
+          "dur": 0.3
+        },
+        {
+          "type": "rect",
+          "x0": 200,
+          "y0": 980,
+          "x1": 880,
+          "y1": 1125,
+          "color": "yellow",
+          "fill": 0.14,
+          "at": 2.4,
+          "dur": 0.4
+        },
+        {
+          "type": "text",
+          "s": "TEST 30 mA OK",
+          "x": 540,
+          "y": 1072,
+          "size": 50,
+          "color": "yellow",
+          "bold": true,
+          "at": 2.6,
+          "dur": 0.3
+        }
+      ]
+    },
+    {
+      "voice": "التَّثْبِيتْ قْبَلْ تَسْكِيرْ الحْيُوطْ يْوَفَّرْلِكْ تَكْسِيرْ الحْيُوطْ وَالمَصَارِيفْ. خَلِّي électricien يْرَاقِبْ كُلّ شَيْ.",
+      "title": "تأكّد قبل تسكير الحيوط",
+      "anim": [
+        {
+          "type": "panel",
+          "x0": 350,
+          "y0": 465,
+          "x1": 730,
+          "y1": 715,
+          "rows": 2,
+          "cols": 4,
+          "filled": 8,
+          "at": 0.2,
+          "dur": 0.6
+        },
+        {
+          "type": "pulse",
+          "cx": 540,
+          "cy": 590,
+          "color": "green",
+          "at": 0.7
+        },
+        {
+          "type": "rect",
+          "x0": 120,
+          "y0": 800,
+          "x1": 360,
+          "y1": 940,
+          "color": "green",
+          "fill": 0.14,
+          "at": 1.1,
+          "dur": 0.4
+        },
+        {
+          "type": "text",
+          "s": "PHOTOS",
+          "x": 240,
+          "y": 885,
+          "size": 38,
+          "color": "white",
+          "bold": true,
+          "at": 1.2,
+          "dur": 0.3
+        },
+        {
+          "type": "rect",
+          "x0": 420,
+          "y0": 800,
+          "x1": 660,
+          "y1": 940,
+          "color": "blue",
+          "fill": 0.14,
+          "at": 1.5,
+          "dur": 0.4
+        },
+        {
+          "type": "text",
+          "s": "PLAN",
+          "x": 540,
+          "y": 885,
+          "size": 40,
+          "color": "white",
+          "bold": true,
+          "at": 1.6,
+          "dur": 0.3
+        },
+        {
+          "type": "rect",
+          "x0": 720,
+          "y0": 800,
+          "x1": 960,
+          "y1": 940,
+          "color": "yellow",
+          "fill": 0.14,
+          "at": 1.9,
+          "dur": 0.4
+        },
+        {
+          "type": "text",
+          "s": "TEST",
+          "x": 840,
+          "y": 885,
+          "size": 40,
+          "color": "white",
+          "bold": true,
+          "at": 2.0,
+          "dur": 0.3
+        },
+        {
+          "type": "check",
+          "x": 540,
+          "y": 1120,
+          "size": 68,
+          "at": 2.4,
+          "dur": 0.4
+        }
+      ]
+    }
+  ]
+}

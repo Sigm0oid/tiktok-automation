@@ -1,0 +1,760 @@
+{
+  "name": "compteur_steg_puissance",
+  "topic": "الـ compteur و الـ puissance متاع الستاغ",
+  "caption": "الضو يطيحلك كل ما تشغّل الماكينات؟ 3 حاجات لازم تعرفهم على الـ compteur و الـ puissance متاع الستاغ ⚡\n\nتحب استشارة محترفة؟ كلّم محمد على 55 39 03 51 ولا ابعثلنا في الإنبوكس.",
+  "hashtags": [
+    "#كهرباء",
+    "#تونس",
+    "#STEG",
+    "#electricite",
+    "#tunisie"
+  ],
+  "scenes": [
+    {
+      "hook": true,
+      "hook_style": "price_shock",
+      "voice": "غَلْطَة فِي الـ compteur تْكَلَّفْلِكْ بَرْشَا بَعْدْ.",
+      "hook_text": "غلطة صغيرة، تكلّفك غالية",
+      "anim": [
+        {
+          "type": "spark_burst",
+          "cx": 540,
+          "cy": 700,
+          "r": 380,
+          "at": 0.05,
+          "dur": 0.45
+        },
+        {
+          "type": "price_tag",
+          "x": 540,
+          "y": 700,
+          "s": "??? DT",
+          "size": 120,
+          "at": -0.15,
+          "dur": 0.3,
+          "zoom_punch": 1.6,
+          "shake": 0.4
+        },
+        {
+          "type": "wire",
+          "points": [
+            [
+              220,
+              1210
+            ],
+            [
+              420,
+              1080
+            ],
+            [
+              580,
+              1130
+            ],
+            [
+              830,
+              940
+            ]
+          ],
+          "color": "red",
+          "at": 0.25,
+          "dur": 0.3
+        },
+        {
+          "type": "line",
+          "points": [
+            [
+              760,
+              940
+            ],
+            [
+              830,
+              940
+            ],
+            [
+              830,
+              1010
+            ]
+          ],
+          "color": "red",
+          "width": 8,
+          "at": 0.55,
+          "dur": 0.1
+        },
+        {
+          "type": "flash",
+          "at": 0.0,
+          "dur": 0.3,
+          "peak": 0.6
+        }
+      ],
+      "sfx": "cinematic_hit",
+      "anim_seconds": 4,
+      "duration": 2.0,
+      "hook_i18n": {
+        "hook_text": {
+          "derja": "غلطة صغيرة، تكلّفك غالية",
+          "msa": "خطأ صغير، تكلفته باهظة"
+        },
+        "voice": {
+          "derja": "غَلْطَة فِي الـ compteur تْكَلَّفْلِكْ بَرْشَا بَعْدْ.",
+          "msa": "خَطَأٌ فِي الـ compteur يُكَلِّفُكَ كَثِيرًا لَاحِقًا."
+        }
+      }
+    },
+    {
+      "voice": "قْبَلْ مَا تْقَدَّمْ طَلَبْ الـ compteur مْتَاعْ الستاغ، فَمَّا ثْلَاثَة حَاجَاتْ لَازِمْ تَعْرَفْهُمْ عَلَى الـ puissance.",
+      "title": "الـ compteur و الـ puissance",
+      "anim": [
+        {
+          "type": "rect",
+          "x0": 270,
+          "y0": 470,
+          "x1": 810,
+          "y1": 930,
+          "color": "blue",
+          "fill": 0.12,
+          "at": 0.2,
+          "dur": 0.5
+        },
+        {
+          "type": "rect",
+          "x0": 350,
+          "y0": 540,
+          "x1": 730,
+          "y1": 670,
+          "color": "yellow",
+          "fill": 0.16,
+          "at": 0.6,
+          "dur": 0.4
+        },
+        {
+          "type": "text",
+          "s": "STEG",
+          "x": 540,
+          "y": 625,
+          "size": 60,
+          "color": "yellow",
+          "bold": true,
+          "at": 0.9,
+          "dur": 0.3
+        },
+        {
+          "type": "text",
+          "s": "COMPTEUR",
+          "x": 540,
+          "y": 790,
+          "size": 48,
+          "color": "white",
+          "bold": true,
+          "at": 1.3,
+          "dur": 0.3
+        },
+        {
+          "type": "wire",
+          "points": [
+            [
+              420,
+              930
+            ],
+            [
+              420,
+              1020
+            ]
+          ],
+          "color": "red",
+          "width": 10,
+          "flow": true,
+          "at": 1.6,
+          "dur": 0.4
+        },
+        {
+          "type": "wire",
+          "points": [
+            [
+              660,
+              930
+            ],
+            [
+              660,
+              1020
+            ]
+          ],
+          "color": "blue",
+          "width": 10,
+          "flow": true,
+          "at": 1.8,
+          "dur": 0.4
+        },
+        {
+          "type": "big",
+          "s": "3",
+          "x": 540,
+          "y": 1165,
+          "size": 120,
+          "color": "yellow",
+          "at": 2.3,
+          "dur": 0.4
+        }
+      ]
+    },
+    {
+      "voice": "الأُولَى: الـ monophasé يِكْفِي لِدَارْ عَادِيَّة، أَمَّا فِيلَّا كْبِيرَة فِيهَا بَرْشَا climatiseurs تِسْتْحَقّ الـ triphasé.",
+      "title": "الأولى: monophasé ولا triphasé",
+      "anim": [
+        {
+          "type": "rect",
+          "x0": 110,
+          "y0": 480,
+          "x1": 500,
+          "y1": 1030,
+          "color": "blue",
+          "fill": 0.1,
+          "at": 0.2,
+          "dur": 0.5
+        },
+        {
+          "type": "text",
+          "s": "MONOPHASÉ",
+          "x": 305,
+          "y": 545,
+          "size": 40,
+          "color": "blue",
+          "bold": true,
+          "at": 0.5,
+          "dur": 0.3
+        },
+        {
+          "type": "wire",
+          "points": [
+            [
+              165,
+              650
+            ],
+            [
+              445,
+              650
+            ]
+          ],
+          "color": "red",
+          "width": 10,
+          "flow": true,
+          "at": 0.8,
+          "dur": 0.4
+        },
+        {
+          "type": "wire",
+          "points": [
+            [
+              165,
+              730
+            ],
+            [
+              445,
+              730
+            ]
+          ],
+          "color": "blue",
+          "width": 10,
+          "flow": true,
+          "at": 1.0,
+          "dur": 0.4
+        },
+        {
+          "type": "text",
+          "s": "230 V",
+          "x": 305,
+          "y": 865,
+          "size": 52,
+          "color": "white",
+          "bold": true,
+          "at": 1.2,
+          "dur": 0.3
+        },
+        {
+          "type": "text",
+          "s": "MAISON",
+          "x": 305,
+          "y": 965,
+          "size": 38,
+          "color": "green",
+          "bold": true,
+          "at": 1.4,
+          "dur": 0.3
+        },
+        {
+          "type": "rect",
+          "x0": 580,
+          "y0": 480,
+          "x1": 970,
+          "y1": 1030,
+          "color": "yellow",
+          "fill": 0.1,
+          "at": 1.6,
+          "dur": 0.5
+        },
+        {
+          "type": "text",
+          "s": "TRIPHASÉ",
+          "x": 775,
+          "y": 545,
+          "size": 40,
+          "color": "yellow",
+          "bold": true,
+          "at": 1.8,
+          "dur": 0.3
+        },
+        {
+          "type": "wire",
+          "points": [
+            [
+              635,
+              620
+            ],
+            [
+              915,
+              620
+            ]
+          ],
+          "color": "red",
+          "width": 8,
+          "flow": true,
+          "at": 2.0,
+          "dur": 0.3
+        },
+        {
+          "type": "wire",
+          "points": [
+            [
+              635,
+              670
+            ],
+            [
+              915,
+              670
+            ]
+          ],
+          "color": "red",
+          "width": 8,
+          "flow": true,
+          "at": 2.1,
+          "dur": 0.3
+        },
+        {
+          "type": "wire",
+          "points": [
+            [
+              635,
+              720
+            ],
+            [
+              915,
+              720
+            ]
+          ],
+          "color": "red",
+          "width": 8,
+          "flow": true,
+          "at": 2.2,
+          "dur": 0.3
+        },
+        {
+          "type": "wire",
+          "points": [
+            [
+              635,
+              770
+            ],
+            [
+              915,
+              770
+            ]
+          ],
+          "color": "blue",
+          "width": 8,
+          "flow": true,
+          "at": 2.3,
+          "dur": 0.3
+        },
+        {
+          "type": "text",
+          "s": "400 V",
+          "x": 775,
+          "y": 865,
+          "size": 52,
+          "color": "white",
+          "bold": true,
+          "at": 2.5,
+          "dur": 0.3
+        },
+        {
+          "type": "text",
+          "s": "GRANDE VILLA",
+          "x": 775,
+          "y": 965,
+          "size": 34,
+          "color": "yellow",
+          "bold": true,
+          "at": 2.7,
+          "dur": 0.3
+        }
+      ]
+    },
+    {
+      "voice": "الثَّانْيَة: احْسِبْ مَصْرُوفْ الـ climatiseurs، الـ four، وَالـ chauffe-eau بَاشْ تِطْلُبْ الـ ampérage الصّْحِيحْ مِنْ الأَوَّلْ.",
+      "title": "الثانية: احسب الـ ampérage",
+      "anim": [
+        {
+          "type": "icon",
+          "name": "ac",
+          "x": 235,
+          "y": 540,
+          "size": 30,
+          "color": "blue",
+          "air": false,
+          "at": 0.2,
+          "dur": 0.4
+        },
+        {
+          "type": "text",
+          "s": "CLIM",
+          "x": 235,
+          "y": 635,
+          "size": 36,
+          "color": "blue",
+          "bold": true,
+          "at": 0.5,
+          "dur": 0.3
+        },
+        {
+          "type": "icon",
+          "name": "plate",
+          "x": 540,
+          "y": 540,
+          "size": 65,
+          "color": "red",
+          "at": 0.7,
+          "dur": 0.4
+        },
+        {
+          "type": "text",
+          "s": "FOUR",
+          "x": 540,
+          "y": 635,
+          "size": 36,
+          "color": "red",
+          "bold": true,
+          "at": 0.9,
+          "dur": 0.3
+        },
+        {
+          "type": "icon",
+          "name": "heater",
+          "x": 845,
+          "y": 540,
+          "size": 58,
+          "color": "copper",
+          "at": 1.1,
+          "dur": 0.4
+        },
+        {
+          "type": "text",
+          "s": "CHAUFFE-EAU",
+          "x": 845,
+          "y": 635,
+          "size": 30,
+          "color": "copper",
+          "bold": true,
+          "at": 1.3,
+          "dur": 0.3
+        },
+        {
+          "type": "wire",
+          "points": [
+            [
+              235,
+              680
+            ],
+            [
+              235,
+              760
+            ],
+            [
+              540,
+              760
+            ],
+            [
+              540,
+              845
+            ]
+          ],
+          "color": "yellow",
+          "width": 8,
+          "flow": true,
+          "at": 1.6,
+          "dur": 0.5
+        },
+        {
+          "type": "wire",
+          "points": [
+            [
+              540,
+              680
+            ],
+            [
+              540,
+              845
+            ]
+          ],
+          "color": "yellow",
+          "width": 8,
+          "flow": true,
+          "at": 1.7,
+          "dur": 0.4
+        },
+        {
+          "type": "wire",
+          "points": [
+            [
+              845,
+              680
+            ],
+            [
+              845,
+              760
+            ],
+            [
+              540,
+              760
+            ],
+            [
+              540,
+              845
+            ]
+          ],
+          "color": "yellow",
+          "width": 8,
+          "flow": true,
+          "at": 1.8,
+          "dur": 0.5
+        },
+        {
+          "type": "rect",
+          "x0": 210,
+          "y0": 845,
+          "x1": 870,
+          "y1": 1005,
+          "color": "green",
+          "fill": 0.16,
+          "at": 2.2,
+          "dur": 0.4
+        },
+        {
+          "type": "text",
+          "s": "AMPÉRAGE STEG",
+          "x": 540,
+          "y": 945,
+          "size": 48,
+          "color": "green",
+          "bold": true,
+          "at": 2.4,
+          "dur": 0.3
+        },
+        {
+          "type": "check",
+          "x": 540,
+          "y": 1125,
+          "size": 62,
+          "at": 2.7,
+          "dur": 0.3
+        }
+      ]
+    },
+    {
+      "voice": "الثَّالْثَة: إِذَا الـ puissance نَاقْصَة، الـ disjoncteur يْطِيحْ دِيمَا. مَا تْبَدْلُوشْ وَحْدِكْ، اطْلُبْ augmentation مِنْ الستاغ.",
+      "title": "الثالثة: إذا الـ puissance ناقصة",
+      "anim": [
+        {
+          "type": "rect",
+          "x0": 110,
+          "y0": 465,
+          "x1": 500,
+          "y1": 1030,
+          "color": "red",
+          "fill": 0.1,
+          "at": 0.2,
+          "dur": 0.5
+        },
+        {
+          "type": "icon",
+          "name": "spark",
+          "x": 305,
+          "y": 565,
+          "size": 52,
+          "at": 0.5,
+          "dur": 0.3
+        },
+        {
+          "type": "icon",
+          "name": "breaker_off",
+          "x": 305,
+          "y": 715,
+          "color": "red",
+          "scale": 1.3,
+          "at": 0.7,
+          "dur": 0.4
+        },
+        {
+          "type": "text",
+          "s": "SURCHARGE",
+          "x": 305,
+          "y": 875,
+          "size": 40,
+          "color": "red",
+          "bold": true,
+          "at": 1.1,
+          "dur": 0.3
+        },
+        {
+          "type": "cross",
+          "x": 305,
+          "y": 965,
+          "size": 48,
+          "at": 1.3,
+          "dur": 0.3
+        },
+        {
+          "type": "rect",
+          "x0": 580,
+          "y0": 465,
+          "x1": 970,
+          "y1": 1030,
+          "color": "green",
+          "fill": 0.1,
+          "at": 1.6,
+          "dur": 0.5
+        },
+        {
+          "type": "icon",
+          "name": "breaker",
+          "x": 775,
+          "y": 715,
+          "color": "green",
+          "scale": 1.3,
+          "at": 1.9,
+          "dur": 0.4
+        },
+        {
+          "type": "pulse",
+          "cx": 775,
+          "cy": 715,
+          "color": "green",
+          "at": 2.2
+        },
+        {
+          "type": "text",
+          "s": "PUISSANCE OK",
+          "x": 775,
+          "y": 875,
+          "size": 36,
+          "color": "green",
+          "bold": true,
+          "at": 2.3,
+          "dur": 0.3
+        },
+        {
+          "type": "check",
+          "x": 775,
+          "y": 965,
+          "size": 48,
+          "at": 2.5,
+          "dur": 0.3
+        },
+        {
+          "type": "text",
+          "s": "DEMANDE STEG",
+          "x": 540,
+          "y": 1140,
+          "size": 46,
+          "color": "yellow",
+          "bold": true,
+          "at": 2.7,
+          "dur": 0.3
+        }
+      ]
+    },
+    {
+      "voice": "الـ puissance الصّْحِيحَة تَحْمِيكْ مِنْ قَصَّانْ الضَّوّ. اسْتَشِيرْ électricien يِحْسِبْلِكْ دَارِكْ قْبَلْ مَا تِمْشِي للستاغ.",
+      "title": "احسبها صح قبل الطلب",
+      "anim": [
+        {
+          "type": "rect",
+          "x0": 240,
+          "y0": 470,
+          "x1": 840,
+          "y1": 650,
+          "color": "blue",
+          "fill": 0.14,
+          "at": 0.2,
+          "dur": 0.5
+        },
+        {
+          "type": "text",
+          "s": "COMPTEUR STEG",
+          "x": 540,
+          "y": 580,
+          "size": 48,
+          "color": "yellow",
+          "bold": true,
+          "at": 0.6,
+          "dur": 0.3
+        },
+        {
+          "type": "wire",
+          "points": [
+            [
+              540,
+              650
+            ],
+            [
+              540,
+              775
+            ]
+          ],
+          "color": "green",
+          "width": 10,
+          "flow": true,
+          "at": 1.0,
+          "dur": 0.5
+        },
+        {
+          "type": "panel",
+          "x0": 320,
+          "y0": 775,
+          "x1": 760,
+          "y1": 1005,
+          "rows": 2,
+          "cols": 5,
+          "filled": 8,
+          "empty_glow": 2,
+          "at": 1.4,
+          "dur": 0.6
+        },
+        {
+          "type": "pulse",
+          "cx": 540,
+          "cy": 890,
+          "color": "green",
+          "at": 1.9
+        },
+        {
+          "type": "check",
+          "x": 540,
+          "y": 1135,
+          "size": 68,
+          "at": 2.3,
+          "dur": 0.4
+        }
+      ]
+    }
+  ]
+}

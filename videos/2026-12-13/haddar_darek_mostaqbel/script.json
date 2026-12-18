@@ -1,0 +1,691 @@
+{
+  "name": "haddar_darek_mostaqbel",
+  "topic": "حضّر دارك للمستقبل في الكهرباء",
+  "caption": "تبني ولا تجدّد في دارك؟ 3 حاجات تزيدهم توّا في الـ installation توفّرلك تكسير الحيوط في المستقبل ⚡\n\nتحب استشارة محترفة؟ كلّم محمد على 55 39 03 51 ولا ابعثلنا في الإنبوكس.",
+  "hashtags": [
+    "#كهرباء",
+    "#تونس",
+    "#بناء",
+    "#electricite",
+    "#tunisie"
+  ],
+  "scenes": [
+    {
+      "hook": true,
+      "hook_style": "countdown_3",
+      "voice": "ثْلَاثَة حَاجَاتْ لَازِمْ تْحَضَّرْهُمْ فِي الـ installation.",
+      "hook_text": "ثلاثة حاجات للمستقبل",
+      "anim": [
+        {
+          "type": "spark_burst",
+          "cx": 540,
+          "cy": 760,
+          "r": 380,
+          "r0": 260,
+          "at": 0.0,
+          "dur": 0.35,
+          "every": 0.45
+        },
+        {
+          "type": "countdown",
+          "x": 540,
+          "y": 760,
+          "from": 3,
+          "step": 0.45,
+          "size": 380,
+          "at": 0.0
+        },
+        {
+          "type": "icon",
+          "name": "bulb",
+          "x": 540,
+          "y": 1146.0,
+          "size": 70,
+          "color": "white",
+          "at": 0.2
+        }
+      ],
+      "sfx": "cinematic_hit",
+      "anim_seconds": 4,
+      "duration": 1.8,
+      "hook_i18n": {
+        "hook_text": {
+          "derja": "ثلاثة حاجات للمستقبل",
+          "msa": "ثلاثة أشياء للمستقبل"
+        },
+        "voice": {
+          "derja": "ثْلَاثَة حَاجَاتْ لَازِمْ تْحَضَّرْهُمْ فِي الـ installation.",
+          "msa": "ثَلَاثَةُ أَشْيَاءَ يَجِبُ تَجْهِيزُهَا فِي الـ installation."
+        }
+      }
+    },
+    {
+      "voice": "إِذَا تِبْنِي وَلَّا تْجَدِّدْ، حَضَّرْ الـ installation مْتَاعْ دَارِكْ لِلْمُسْتَقْبَلْ بِثْلَاثَة حَاجَاتْ سَاهْلِينْ تَوَّا وَغَالْيِينْ بَعْدْ.",
+      "title": "حضّر دارك للمستقبل",
+      "anim": [
+        {
+          "type": "line",
+          "points": [
+            [
+              240,
+              650
+            ],
+            [
+              540,
+              460
+            ],
+            [
+              840,
+              650
+            ]
+          ],
+          "color": "blue",
+          "width": 8,
+          "at": 0.2,
+          "dur": 0.5
+        },
+        {
+          "type": "rect",
+          "x0": 280,
+          "y0": 650,
+          "x1": 800,
+          "y1": 960,
+          "color": "blue",
+          "fill": 0.1,
+          "at": 0.5,
+          "dur": 0.5
+        },
+        {
+          "type": "wire",
+          "points": [
+            [
+              540,
+              740
+            ],
+            [
+              260,
+              740
+            ],
+            [
+              260,
+              1020
+            ]
+          ],
+          "color": "green",
+          "width": 7,
+          "flow": true,
+          "at": 1.0,
+          "dur": 0.5
+        },
+        {
+          "type": "wire",
+          "points": [
+            [
+              540,
+              740
+            ],
+            [
+              540,
+              1020
+            ]
+          ],
+          "color": "yellow",
+          "width": 7,
+          "flow": true,
+          "at": 1.3,
+          "dur": 0.5
+        },
+        {
+          "type": "wire",
+          "points": [
+            [
+              540,
+              740
+            ],
+            [
+              820,
+              740
+            ],
+            [
+              820,
+              1020
+            ]
+          ],
+          "color": "copper",
+          "width": 7,
+          "flow": true,
+          "at": 1.6,
+          "dur": 0.5
+        },
+        {
+          "type": "text",
+          "s": "FIBRE",
+          "x": 260,
+          "y": 1075,
+          "size": 38,
+          "color": "green",
+          "bold": true,
+          "at": 1.9,
+          "dur": 0.3
+        },
+        {
+          "type": "text",
+          "s": "BORNE",
+          "x": 540,
+          "y": 1075,
+          "size": 38,
+          "color": "yellow",
+          "bold": true,
+          "at": 2.1,
+          "dur": 0.3
+        },
+        {
+          "type": "text",
+          "s": "SOLAIRE",
+          "x": 820,
+          "y": 1075,
+          "size": 38,
+          "color": "copper",
+          "bold": true,
+          "at": 2.3,
+          "dur": 0.3
+        },
+        {
+          "type": "big",
+          "s": "3",
+          "x": 540,
+          "y": 1205,
+          "size": 110,
+          "color": "yellow",
+          "at": 2.6,
+          "dur": 0.3
+        }
+      ]
+    },
+    {
+      "voice": "الأُولَى: خَلِّي gaines فَارْغِينْ لِلـ fibre وَلِلـ caméras قُدَّامْ البَابْ وَفِي البْيُوتْ، بْلَا مَا تْكَسَّرْ الحْيُوطْ بَعْدْ.",
+      "title": "الأولى: gaines للـ caméra و الـ fibre",
+      "anim": [
+        {
+          "type": "rect",
+          "x0": 320,
+          "y0": 450,
+          "x1": 760,
+          "y1": 585,
+          "color": "blue",
+          "fill": 0.16,
+          "at": 0.2,
+          "dur": 0.4
+        },
+        {
+          "type": "text",
+          "s": "COFFRET",
+          "x": 540,
+          "y": 535,
+          "size": 46,
+          "color": "white",
+          "bold": true,
+          "at": 0.5,
+          "dur": 0.3
+        },
+        {
+          "type": "wire",
+          "points": [
+            [
+              430,
+              585
+            ],
+            [
+              295,
+              585
+            ],
+            [
+              295,
+              720
+            ]
+          ],
+          "color": "yellow",
+          "width": 8,
+          "flow": true,
+          "at": 0.8,
+          "dur": 0.5
+        },
+        {
+          "type": "wire",
+          "points": [
+            [
+              650,
+              585
+            ],
+            [
+              785,
+              585
+            ],
+            [
+              785,
+              720
+            ]
+          ],
+          "color": "green",
+          "width": 8,
+          "flow": true,
+          "at": 1.0,
+          "dur": 0.5
+        },
+        {
+          "type": "rect",
+          "x0": 135,
+          "y0": 720,
+          "x1": 455,
+          "y1": 940,
+          "color": "yellow",
+          "fill": 0.12,
+          "at": 1.3,
+          "dur": 0.4
+        },
+        {
+          "type": "circle",
+          "cx": 295,
+          "cy": 830,
+          "r": 58,
+          "color": "white",
+          "fill": 0.12,
+          "width": 6,
+          "at": 1.6,
+          "dur": 0.3
+        },
+        {
+          "type": "disk",
+          "cx": 295,
+          "cy": 830,
+          "r": 22,
+          "color": "yellow",
+          "at": 1.8,
+          "dur": 0.2
+        },
+        {
+          "type": "text",
+          "s": "CAMÉRA",
+          "x": 295,
+          "y": 1010,
+          "size": 44,
+          "color": "yellow",
+          "bold": true,
+          "at": 2.0,
+          "dur": 0.3
+        },
+        {
+          "type": "rect",
+          "x0": 625,
+          "y0": 720,
+          "x1": 945,
+          "y1": 940,
+          "color": "green",
+          "fill": 0.12,
+          "at": 1.5,
+          "dur": 0.4
+        },
+        {
+          "type": "pulse",
+          "cx": 785,
+          "cy": 830,
+          "color": "green",
+          "at": 1.9
+        },
+        {
+          "type": "text",
+          "s": "FIBRE",
+          "x": 785,
+          "y": 1010,
+          "size": 44,
+          "color": "green",
+          "bold": true,
+          "at": 2.2,
+          "dur": 0.3
+        },
+        {
+          "type": "text",
+          "s": "GAINES DE RÉSERVE",
+          "x": 540,
+          "y": 1110,
+          "size": 40,
+          "color": "white",
+          "bold": true,
+          "at": 2.5,
+          "dur": 0.3
+        },
+        {
+          "type": "check",
+          "x": 540,
+          "y": 1185,
+          "size": 52,
+          "at": 2.7,
+          "dur": 0.3
+        }
+      ]
+    },
+    {
+      "voice": "الثَّانْيَة: عَدِّي gaine كْبِيرَة مِنْ الـ tableau لِلـ garage بَاشْ نْهَارْ تْحِبْ تْرَكَّبْ borne de recharge لِلْكَرْهْبَة تَلْقَاهَا حَاضْرَة.",
+      "title": "الثانية: ligne للـ borne de recharge",
+      "anim": [
+        {
+          "type": "panel",
+          "x0": 120,
+          "y0": 540,
+          "x1": 370,
+          "y1": 860,
+          "rows": 2,
+          "cols": 3,
+          "filled": 5,
+          "empty_glow": 1,
+          "at": 0.2,
+          "dur": 0.5
+        },
+        {
+          "type": "text",
+          "s": "TABLEAU",
+          "x": 245,
+          "y": 935,
+          "size": 42,
+          "color": "blue",
+          "bold": true,
+          "at": 0.6,
+          "dur": 0.3
+        },
+        {
+          "type": "wire",
+          "points": [
+            [
+              370,
+              700
+            ],
+            [
+              680,
+              700
+            ]
+          ],
+          "color": "copper",
+          "width": 12,
+          "flow": true,
+          "at": 1.0,
+          "dur": 0.6
+        },
+        {
+          "type": "text",
+          "s": "GAINE DÉDIÉE",
+          "x": 525,
+          "y": 655,
+          "size": 29,
+          "color": "yellow",
+          "bold": true,
+          "at": 1.3,
+          "dur": 0.3
+        },
+        {
+          "type": "rect",
+          "x0": 680,
+          "y0": 540,
+          "x1": 940,
+          "y1": 860,
+          "color": "green",
+          "fill": 0.14,
+          "at": 1.6,
+          "dur": 0.5
+        },
+        {
+          "type": "bolt",
+          "x": 810,
+          "y": 700,
+          "size": 140,
+          "color": "yellow",
+          "at": 2.0,
+          "dur": 0.4
+        },
+        {
+          "type": "text",
+          "s": "BORNE AUTO",
+          "x": 810,
+          "y": 935,
+          "size": 40,
+          "color": "green",
+          "bold": true,
+          "at": 2.3,
+          "dur": 0.3
+        },
+        {
+          "type": "check",
+          "x": 540,
+          "y": 1110,
+          "size": 62,
+          "at": 2.7,
+          "dur": 0.3
+        }
+      ]
+    },
+    {
+      "voice": "الثَّالْثَة: خَلِّي gaine مِنْ السّْطَحْ لِلـ tableau وَبْلَاصَة فَارْغَة فِيهْ، كِي تْرَكَّبْ panneaux solaires تَلْقَى كُلّ شَيْ حَاضِرْ.",
+      "title": "الثالثة: تحضير الـ panneaux solaires",
+      "anim": [
+        {
+          "type": "text",
+          "s": "PANNEAUX SOLAIRES",
+          "x": 540,
+          "y": 445,
+          "size": 42,
+          "color": "yellow",
+          "bold": true,
+          "at": 0.2,
+          "dur": 0.3
+        },
+        {
+          "type": "rect",
+          "x0": 230,
+          "y0": 480,
+          "x1": 850,
+          "y1": 655,
+          "color": "blue",
+          "fill": 0.2,
+          "at": 0.4,
+          "dur": 0.5
+        },
+        {
+          "type": "line",
+          "points": [
+            [
+              230,
+              568
+            ],
+            [
+              850,
+              568
+            ]
+          ],
+          "color": "white",
+          "width": 4,
+          "at": 0.8,
+          "dur": 0.3
+        },
+        {
+          "type": "line",
+          "points": [
+            [
+              435,
+              480
+            ],
+            [
+              435,
+              655
+            ]
+          ],
+          "color": "white",
+          "width": 4,
+          "at": 0.9,
+          "dur": 0.3
+        },
+        {
+          "type": "line",
+          "points": [
+            [
+              645,
+              480
+            ],
+            [
+              645,
+              655
+            ]
+          ],
+          "color": "white",
+          "width": 4,
+          "at": 1.0,
+          "dur": 0.3
+        },
+        {
+          "type": "wire",
+          "points": [
+            [
+              540,
+              655
+            ],
+            [
+              540,
+              800
+            ]
+          ],
+          "color": "yellow",
+          "width": 10,
+          "flow": true,
+          "at": 1.3,
+          "dur": 0.5
+        },
+        {
+          "type": "panel",
+          "x0": 320,
+          "y0": 800,
+          "x1": 760,
+          "y1": 1030,
+          "rows": 2,
+          "cols": 5,
+          "filled": 7,
+          "empty_glow": 3,
+          "at": 1.7,
+          "dur": 0.6
+        },
+        {
+          "type": "text",
+          "s": "TABLEAU + RÉSERVE",
+          "x": 540,
+          "y": 1100,
+          "size": 42,
+          "color": "green",
+          "bold": true,
+          "at": 2.3,
+          "dur": 0.3
+        },
+        {
+          "type": "check",
+          "x": 540,
+          "y": 1185,
+          "size": 54,
+          "at": 2.6,
+          "dur": 0.3
+        }
+      ]
+    },
+    {
+      "voice": "شْوَيَّة تَخْطِيطْ اليُومْ تْوَفَّرْلِكْ مَلَايِينْ غُدْوَة. احْكِي مْعَ الـ électricien مْتَاعِكْ قْبَلْ مَا تِبْدَى الخِدْمَة.",
+      "title": "تخطيط اليوم يوفّر غدوة",
+      "anim": [
+        {
+          "type": "bolt",
+          "x": 540,
+          "y": 570,
+          "size": 150,
+          "color": "yellow",
+          "at": 0.2,
+          "dur": 0.5
+        },
+        {
+          "type": "pulse",
+          "cx": 540,
+          "cy": 570,
+          "color": "green",
+          "at": 0.6
+        },
+        {
+          "type": "rect",
+          "x0": 120,
+          "y0": 790,
+          "x1": 360,
+          "y1": 930,
+          "color": "green",
+          "fill": 0.14,
+          "at": 1.0,
+          "dur": 0.4
+        },
+        {
+          "type": "text",
+          "s": "FIBRE",
+          "x": 240,
+          "y": 875,
+          "size": 38,
+          "color": "white",
+          "bold": true,
+          "at": 1.1,
+          "dur": 0.3
+        },
+        {
+          "type": "rect",
+          "x0": 420,
+          "y0": 790,
+          "x1": 660,
+          "y1": 930,
+          "color": "blue",
+          "fill": 0.14,
+          "at": 1.4,
+          "dur": 0.4
+        },
+        {
+          "type": "text",
+          "s": "BORNE",
+          "x": 540,
+          "y": 875,
+          "size": 38,
+          "color": "white",
+          "bold": true,
+          "at": 1.5,
+          "dur": 0.3
+        },
+        {
+          "type": "rect",
+          "x0": 720,
+          "y0": 790,
+          "x1": 960,
+          "y1": 930,
+          "color": "yellow",
+          "fill": 0.14,
+          "at": 1.8,
+          "dur": 0.4
+        },
+        {
+          "type": "text",
+          "s": "SOLAIRE",
+          "x": 840,
+          "y": 875,
+          "size": 36,
+          "color": "white",
+          "bold": true,
+          "at": 1.9,
+          "dur": 0.3
+        },
+        {
+          "type": "check",
+          "x": 540,
+          "y": 1110,
+          "size": 68,
+          "at": 2.4,
+          "dur": 0.4
+        }
+      ]
+    }
+  ]
+}

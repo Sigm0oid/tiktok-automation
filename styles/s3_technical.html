@@ -1,0 +1,33 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+html,body{margin:0;width:432px;height:768px;overflow:hidden;background:#fbfbf8;font-family:'Noto Sans Arabic',sans-serif}
+.title{position:absolute;top:60px;width:100%;text-align:center;color:#1a2a44;font-size:34px;font-weight:700}
+.cap{position:absolute;bottom:70px;width:100%;text-align:center;color:#ffd400;font-size:40px;font-weight:800;-webkit-text-stroke:2px #000;paint-order:stroke}
+.tag{position:absolute;top:16px;left:16px;color:#999;font:12px monospace}
+</style></head><body><div id="wrap" style="width:540px;height:960px;position:relative;transform:scale(.8);transform-origin:0 0">
+<div class="tag">STYLE 3 · technical drawing (svg-diagram-generation)</div>
+<div class="title">العلو الصحيح للطابلو</div>
+<svg width="540" height="960" style="position:absolute;top:0;left:0" font-family="monospace">
+<defs><pattern id="h" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="10" stroke="#9aa" stroke-width="2"/></pattern>
+<marker id="a" markerWidth="8" markerHeight="8" refX="4" refY="4" orient="auto-start-reverse"><path d="M0,0 L8,4 L0,8 z" fill="#c0392b"/></marker></defs>
+<!-- wall -->
+<rect x="90" y="180" width="360" height="560" fill="#f0f0ea" stroke="#1a2a44" stroke-width="2"/>
+<!-- floor -->
+<rect x="60" y="740" width="420" height="30" fill="url(#h)" stroke="#1a2a44" stroke-width="2"/>
+<text x="470" y="732" fill="#1a2a44" font-size="13" text-anchor="end">sol fini ±0.00</text>
+<!-- panel -->
+<rect x="250" y="300" width="130" height="170" fill="#fff" stroke="#1a2a44" stroke-width="3"/>
+<g fill="#dfe6ee" stroke="#1a2a44"><rect x="262" y="320" width="18" height="40"/><rect x="284" y="320" width="18" height="40"/><rect x="306" y="320" width="18" height="40"/><rect x="328" y="320" width="18" height="40"/><rect x="350" y="320" width="18" height="40" fill="#fff" stroke-dasharray="3 3"/>
+<rect x="262" y="390" width="18" height="40"/><rect x="284" y="390" width="18" height="40"/><rect x="306" y="390" width="18" height="40" fill="#fff" stroke-dasharray="3 3"/><rect x="328" y="390" width="18" height="40" fill="#fff" stroke-dasharray="3 3"/></g>
+<text x="315" y="460" fill="#1a2a44" font-size="12" text-anchor="middle">TGBT</text>
+<!-- dimension lines -->
+<line x1="200" y1="740" x2="200" y2="430" stroke="#c0392b" stroke-width="2" marker-start="url(#a)" marker-end="url(#a)"/>
+<line x1="190" y1="430" x2="250" y2="430" stroke="#c0392b" stroke-dasharray="4 3"/>
+<text x="192" y="590" fill="#c0392b" font-size="18" text-anchor="end" font-weight="bold">1.00 m</text>
+<line x1="140" y1="740" x2="140" y2="320" stroke="#c0392b" stroke-width="2" marker-start="url(#a)" marker-end="url(#a)"/>
+<line x1="130" y1="320" x2="250" y2="320" stroke="#c0392b" stroke-dasharray="4 3"/>
+<text x="132" y="300" fill="#c0392b" font-size="18" text-anchor="middle" font-weight="bold">1.80 m</text>
+<!-- 20% reserve note -->
+<line x1="380" y1="410" x2="430" y2="520" stroke="#1a2a44"/><text x="440" y="540" fill="#1a2a44" font-size="13" text-anchor="end">réserve 20%</text>
+</svg>
+<div class="cap">بين متر و متر و ثمانين</div>
+</div></body></html>

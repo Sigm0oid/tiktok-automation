@@ -1,0 +1,4 @@
+# Processed reference videos: date | url | video folder
+2026-12-11 | https://www.youtube.com/shorts/w7fAsiHJNRk | videos/2026-12-11/kuzina_khotout
+2026-12-11 | https://youtube.com/shorts/n7bCvoT-Aas?si=mr4MeR8cAhPwQ376 | videos/2026-12-11/gaine_boites
+2026-12-11 | https://youtube.com/shorts/SIlCEgMmW5Y?si=WxvPbKFBqtPVZPQz | videos/2026-12-11/drouj_couloir

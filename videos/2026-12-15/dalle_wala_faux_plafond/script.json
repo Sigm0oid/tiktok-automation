@@ -1,0 +1,549 @@
+{
+  "name": "dalle_wala_faux_plafond",
+  "style": "chalk-cafe",
+  "topic": "الخيوط في السقف ولا في الـ faux plafond؟",
+  "caption": "تعدّي الخيوط في السقف ولا في الـ faux plafond؟ اسحب لليمين وشوف الفرق والقاعدة الذهبية ⚡\n\nتحب استشارة محترفة؟ كلّم محمد على 55 39 03 51 ولا ابعثلنا في الإنبوكس.",
+  "hashtags": [
+    "#تونس",
+    "#كهرباء",
+    "#بناء",
+    "#electricite",
+    "#fyp"
+  ],
+  "scenes": [
+    {
+      "hook": true,
+      "hook_style": "pattern_interrupt",
+      "voice": "تعدّي الخيوط في السقف ولا الفو بلافون؟",
+      "hook_text": "السقف ولا faux plafond؟",
+      "anim": [
+        {
+          "type": "icon",
+          "name": "spark",
+          "x": 499.0,
+          "y": 1065.1,
+          "size": 90.2,
+          "at": 0.0,
+          "zoom_punch": 1.45,
+          "shake": 0.5,
+          "anchor": [
+            540,
+            1020
+          ]
+        },
+        {
+          "type": "cross",
+          "x": 540,
+          "y": 1020,
+          "size": 95,
+          "at": 0.25,
+          "dur": 0.22,
+          "zoom_punch": 1.5
+        },
+        {
+          "type": "rgb_split",
+          "x": 540,
+          "y": 640,
+          "text": "STOP !",
+          "size": 124,
+          "dx": 16,
+          "dy": 4,
+          "at": 0.0,
+          "dur": 0.45,
+          "color": "white",
+          "box": true,
+          "icon": null,
+          "hold": true
+        },
+        {
+          "type": "freeze_frame",
+          "at": 0.25,
+          "dur": 0.35,
+          "label": "PAUSE",
+          "badge": "REC",
+          "color": "red",
+          "dim": 0.32,
+          "x0": 80,
+          "y0": 380,
+          "x1": 1000,
+          "y1": 1280,
+          "scratch": true,
+          "hold_dur": null
+        },
+        {
+          "type": "glitch",
+          "at": 0.0,
+          "dur": 0.42,
+          "intensity": 0.9,
+          "color": "yellow",
+          "bars": 12,
+          "x0": 80,
+          "y0": 380,
+          "x1": 1000,
+          "y1": 1280,
+          "every": null
+        }
+      ],
+      "sfx": "glitch",
+      "anim_seconds": 4,
+      "duration": 2.0,
+      "hook_i18n": {
+        "hook_text": {
+          "derja": "السقف ولا faux plafond؟",
+          "msa": "توقّف! ما تفعله خاطئ"
+        },
+        "voice": {
+          "derja": "تعدّي الخيوط في السقف ولا الفو بلافون؟",
+          "msa": "توقّف! ما تفعله خاطئ تماماً."
+        }
+      }
+    },
+    {
+      "voice": "تعدّي الخيوط في السقف ولا في الفو بلافون؟ فمّا ثلاثة حاجات لازم تعرفهم قبل ما تقرّر.",
+      "title": "السقف ولا الـ faux plafond؟",
+      "anim": [
+        {
+          "type": "rect",
+          "x0": 130,
+          "y0": 480,
+          "x1": 950,
+          "y1": 650,
+          "color": "blue",
+          "fill": 0.16,
+          "at": 0.2,
+          "dur": 0.5
+        },
+        {
+          "type": "text",
+          "s": "DALLE BÉTON",
+          "x": 540,
+          "y": 582,
+          "size": 46,
+          "color": "white",
+          "bold": true,
+          "at": 0.6,
+          "dur": 0.3
+        },
+        {
+          "type": "line",
+          "points": [
+            [
+              130,
+              795
+            ],
+            [
+              950,
+              795
+            ]
+          ],
+          "color": "yellow",
+          "width": 6,
+          "dashed": true,
+          "at": 1.1,
+          "dur": 0.5
+        },
+        {
+          "type": "text",
+          "s": "FAUX PLAFOND",
+          "x": 540,
+          "y": 875,
+          "size": 46,
+          "color": "yellow",
+          "bold": true,
+          "at": 1.5,
+          "dur": 0.3
+        },
+        {
+          "type": "big",
+          "s": "3",
+          "x": 540,
+          "y": 1110,
+          "size": 120,
+          "color": "yellow",
+          "at": 2.2,
+          "dur": 0.4
+        }
+      ],
+      "screen": "تعدّي الخيوط في السقف ولا في الـ faux plafond؟ فمّا 3 حاجات لازم تعرفهم قبل ما تقرّر."
+    },
+    {
+      "voice": "الأولى: تعدية الخيوط في السقف أرخص، أمّا لازم حماية قاسية ضدّ الضغط وممنوع تكسّر حديد السقف.",
+      "title": "الأولى: الخيوط في السقف",
+      "anim": [
+        {
+          "type": "rect",
+          "x0": 130,
+          "y0": 485,
+          "x1": 950,
+          "y1": 745,
+          "color": "blue",
+          "fill": 0.14,
+          "at": 0.2,
+          "dur": 0.5
+        },
+        {
+          "type": "text",
+          "s": "DALLE BÉTON",
+          "x": 540,
+          "y": 545,
+          "size": 40,
+          "color": "white",
+          "bold": true,
+          "at": 0.5,
+          "dur": 0.3
+        },
+        {
+          "type": "wire",
+          "points": [
+            [
+              180,
+              650
+            ],
+            [
+              900,
+              650
+            ]
+          ],
+          "color": "green",
+          "width": 14,
+          "flow": true,
+          "at": 0.9,
+          "dur": 0.6
+        },
+        {
+          "type": "text",
+          "s": "TUBE ICTA",
+          "x": 540,
+          "y": 835,
+          "size": 48,
+          "color": "green",
+          "bold": true,
+          "at": 1.5,
+          "dur": 0.3
+        },
+        {
+          "type": "rect",
+          "x0": 180,
+          "y0": 905,
+          "x1": 900,
+          "y1": 1020,
+          "color": "red",
+          "fill": 0.14,
+          "at": 1.9,
+          "dur": 0.4
+        },
+        {
+          "type": "text",
+          "s": "NE PAS COUPER ACIER",
+          "x": 540,
+          "y": 980,
+          "size": 36,
+          "color": "red",
+          "bold": true,
+          "at": 2.2,
+          "dur": 0.3
+        },
+        {
+          "type": "check",
+          "x": 540,
+          "y": 1125,
+          "size": 58,
+          "at": 2.6,
+          "dur": 0.3
+        }
+      ],
+      "screen": "الأولى: تعدية الخيوط في السقف أرخص، أمّا لازم حماية قاسية ضدّ الضغط وممنوع تكسّر حديد السقف."
+    },
+    {
+      "voice": "الثانية: الفو بلافون يخلّي الصيانة وتبديل الخيوط ساهلين برشا، وتوزّع فيه سبوتات الليد بطريقة مرتّبة.",
+      "title": "الثانية: الـ faux plafond للصيانة الساهلة",
+      "anim": [
+        {
+          "type": "rect",
+          "x0": 130,
+          "y0": 480,
+          "x1": 950,
+          "y1": 810,
+          "color": "blue",
+          "fill": 0.1,
+          "at": 0.2,
+          "dur": 0.5
+        },
+        {
+          "type": "wire",
+          "points": [
+            [
+              240,
+              580
+            ],
+            [
+              840,
+              580
+            ]
+          ],
+          "color": "yellow",
+          "width": 10,
+          "flow": true,
+          "at": 0.6,
+          "dur": 0.5
+        },
+        {
+          "type": "icon",
+          "name": "bulb",
+          "x": 270,
+          "y": 710,
+          "size": 68,
+          "color": "yellow",
+          "at": 1.1,
+          "dur": 0.4
+        },
+        {
+          "type": "icon",
+          "name": "bulb",
+          "x": 540,
+          "y": 710,
+          "size": 68,
+          "color": "yellow",
+          "at": 1.4,
+          "dur": 0.4
+        },
+        {
+          "type": "icon",
+          "name": "bulb",
+          "x": 810,
+          "y": 710,
+          "size": 68,
+          "color": "yellow",
+          "at": 1.7,
+          "dur": 0.4
+        },
+        {
+          "type": "text",
+          "s": "SPOTS LED + ACCÈS FACILE",
+          "x": 540,
+          "y": 915,
+          "size": 36,
+          "color": "green",
+          "bold": true,
+          "at": 2.2,
+          "dur": 0.3
+        },
+        {
+          "type": "check",
+          "x": 540,
+          "y": 1075,
+          "size": 62,
+          "at": 2.6,
+          "dur": 0.3
+        }
+      ],
+      "screen": "الثانية: الـ faux plafond يخلّي الصيانة وتبديل الخيوط ساهلين برشا، وتوزّع فيه الـ spots LED بطريقة مرتّبة."
+    },
+    {
+      "voice": "الثالثة: القاعدة الذهبية في الزوز: البواط متاع التوزيع لازم تبقى ظاهرة وتتحلّ بسهولة وقت التصليح.",
+      "title": "الثالثة: الـ boîte ديما مفتوحة",
+      "anim": [
+        {
+          "type": "rect",
+          "x0": 120,
+          "y0": 500,
+          "x1": 490,
+          "y1": 890,
+          "color": "red",
+          "fill": 0.12,
+          "at": 0.2,
+          "dur": 0.5
+        },
+        {
+          "type": "line",
+          "points": [
+            [
+              120,
+              695
+            ],
+            [
+              490,
+              695
+            ]
+          ],
+          "color": "grey",
+          "width": 5,
+          "dashed": true,
+          "at": 0.6,
+          "dur": 0.3
+        },
+        {
+          "type": "text",
+          "s": "BOÎTE CACHÉE",
+          "x": 305,
+          "y": 835,
+          "size": 36,
+          "color": "red",
+          "bold": true,
+          "at": 0.9,
+          "dur": 0.3
+        },
+        {
+          "type": "cross",
+          "x": 305,
+          "y": 1030,
+          "size": 58,
+          "at": 1.2,
+          "dur": 0.3
+        },
+        {
+          "type": "rect",
+          "x0": 590,
+          "y0": 500,
+          "x1": 960,
+          "y1": 890,
+          "color": "green",
+          "fill": 0.14,
+          "at": 1.5,
+          "dur": 0.5
+        },
+        {
+          "type": "rect",
+          "x0": 675,
+          "y0": 565,
+          "x1": 875,
+          "y1": 745,
+          "color": "white",
+          "fill": 0.08,
+          "at": 1.9,
+          "dur": 0.4
+        },
+        {
+          "type": "pulse",
+          "cx": 775,
+          "cy": 655,
+          "color": "green",
+          "at": 2.2
+        },
+        {
+          "type": "text",
+          "s": "ACCÈS OK",
+          "x": 775,
+          "y": 835,
+          "size": 42,
+          "color": "green",
+          "bold": true,
+          "at": 2.4,
+          "dur": 0.3
+        },
+        {
+          "type": "check",
+          "x": 775,
+          "y": 1030,
+          "size": 58,
+          "at": 2.7,
+          "dur": 0.3
+        }
+      ],
+      "screen": "الثالثة: القاعدة الذهبية في الزوز: الـ boîte متاع التوزيع لازم تبقى ظاهرة وتتحلّ بسهولة وقت التصليح."
+    },
+    {
+      "voice": "سواء في السقف ولا الفو بلافون، المهمّ خدمة نظيفة وبواط ظاهرة. شوف مع الإلكتريسيان قبل صبّان السقف.",
+      "title": "اختار الحلّ مع électricien",
+      "anim": [
+        {
+          "type": "rect",
+          "x0": 180,
+          "y0": 485,
+          "x1": 900,
+          "y1": 655,
+          "color": "blue",
+          "fill": 0.14,
+          "at": 0.2,
+          "dur": 0.5
+        },
+        {
+          "type": "text",
+          "s": "PLAN PLAFOND",
+          "x": 540,
+          "y": 588,
+          "size": 46,
+          "color": "yellow",
+          "bold": true,
+          "at": 0.6,
+          "dur": 0.3
+        },
+        {
+          "type": "rect",
+          "x0": 120,
+          "y0": 770,
+          "x1": 360,
+          "y1": 910,
+          "color": "green",
+          "fill": 0.14,
+          "at": 1.1,
+          "dur": 0.4
+        },
+        {
+          "type": "text",
+          "s": "ICTA",
+          "x": 240,
+          "y": 855,
+          "size": 40,
+          "color": "white",
+          "bold": true,
+          "at": 1.2,
+          "dur": 0.3
+        },
+        {
+          "type": "rect",
+          "x0": 420,
+          "y0": 770,
+          "x1": 660,
+          "y1": 910,
+          "color": "yellow",
+          "fill": 0.14,
+          "at": 1.5,
+          "dur": 0.4
+        },
+        {
+          "type": "text",
+          "s": "SPOTS",
+          "x": 540,
+          "y": 855,
+          "size": 38,
+          "color": "white",
+          "bold": true,
+          "at": 1.6,
+          "dur": 0.3
+        },
+        {
+          "type": "rect",
+          "x0": 720,
+          "y0": 770,
+          "x1": 960,
+          "y1": 910,
+          "color": "blue",
+          "fill": 0.14,
+          "at": 1.9,
+          "dur": 0.4
+        },
+        {
+          "type": "text",
+          "s": "BOÎTE OK",
+          "x": 840,
+          "y": 855,
+          "size": 34,
+          "color": "white",
+          "bold": true,
+          "at": 2.0,
+          "dur": 0.3
+        },
+        {
+          "type": "check",
+          "x": 540,
+          "y": 1095,
+          "size": 68,
+          "at": 2.4,
+          "dur": 0.4
+        }
+      ],
+      "screen": "سواء في السقف ولا الـ faux plafond، المهمّ خدمة نظيفة و boîte ظاهرة. شوف مع الـ électricien قبل صبّان السقف."
+    }
+  ]
+}

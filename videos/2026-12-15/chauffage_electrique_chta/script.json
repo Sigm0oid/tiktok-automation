@@ -1,0 +1,516 @@
+{
+  "name": "chauffage_electrique_chta",
+  "style": "soft-pastel-card",
+  "topic": "الـ chauffage متاع الشتاء: 3 غلطات يحرقو الـ prise",
+  "caption": "في البرد، الـ chauffage متاع الشتاء يجبد برشا ضو وغلطة صغيرة تنجّم تحرق الـ prise! اسحب لليمين وشوف 3 قواعد أمان ⚡\n\nتحب استشارة محترفة؟ كلّم محمد على 55 39 03 51 ولا ابعثلنا في الإنبوكس.",
+  "hashtags": [
+    "#كهرباء",
+    "#تونس",
+    "#شتاء",
+    "#سخان",
+    "#سلامة",
+    "#electricite",
+    "#tunisie"
+  ],
+  "scenes": [
+    {
+      "hook": true,
+      "hook_style": "pattern_interrupt",
+      "voice": "تشبّك سخّان الشتاء في ميلتيبريز؟ ردّ بالك!",
+      "hook_text": "chauffage في multiprise؟",
+      "anim": [
+        {
+          "type": "icon",
+          "name": "heater",
+          "x": 540,
+          "y": 1020,
+          "size": 82,
+          "color": "red",
+          "at": 0.0,
+          "zoom_punch": 1.45,
+          "shake": 0.5,
+          "anchor": [
+            540,
+            1020
+          ]
+        },
+        {
+          "type": "cross",
+          "x": 540,
+          "y": 1020,
+          "size": 95,
+          "at": 0.25,
+          "dur": 0.22,
+          "zoom_punch": 1.5
+        },
+        {
+          "type": "rgb_split",
+          "x": 540,
+          "y": 640,
+          "text": "STOP !",
+          "size": 124,
+          "dx": 16,
+          "dy": 4,
+          "at": 0.0,
+          "dur": 0.45,
+          "color": "white",
+          "box": true,
+          "icon": null,
+          "hold": true
+        },
+        {
+          "type": "freeze_frame",
+          "at": 0.25,
+          "dur": 0.35,
+          "label": "PAUSE",
+          "badge": "REC",
+          "color": "red",
+          "dim": 0.32,
+          "x0": 80,
+          "y0": 380,
+          "x1": 1000,
+          "y1": 1280,
+          "scratch": true,
+          "hold_dur": null
+        },
+        {
+          "type": "glitch",
+          "at": 0.0,
+          "dur": 0.42,
+          "intensity": 0.9,
+          "color": "yellow",
+          "bars": 12,
+          "x0": 80,
+          "y0": 380,
+          "x1": 1000,
+          "y1": 1280,
+          "every": null
+        }
+      ],
+      "sfx": "scratch",
+      "anim_seconds": 4,
+      "duration": 2.0,
+      "hook_i18n": {
+        "hook_text": {
+          "derja": "chauffage في multiprise؟",
+          "msa": "توقّف! ما تفعله خاطئ"
+        },
+        "voice": {
+          "derja": "تشبّك سخّان الشتاء في ميلتيبريز؟ ردّ بالك!",
+          "msa": "توقّف! ما تفعله خاطئ تماماً."
+        }
+      }
+    },
+    {
+      "voice": "في الشتاء، سخّان الضو يجبد برشا ضو وغلطة صغيرة تنجّم تحرق البريز والدار. ثلاثة حاجات لازم تعرفهم.",
+      "title": "سلامة الـ chauffage في الشتاء",
+      "anim": [
+        {
+          "type": "rect",
+          "x0": 180,
+          "y0": 440,
+          "x1": 900,
+          "y1": 1000,
+          "color": "red",
+          "fill": 0.1,
+          "at": 0.2,
+          "dur": 0.5
+        },
+        {
+          "type": "icon",
+          "name": "heater",
+          "x": 540,
+          "y": 680,
+          "size": 125,
+          "color": "red",
+          "at": 0.6,
+          "dur": 0.5
+        },
+        {
+          "type": "text",
+          "s": "CHAUFFAGE 2000 W",
+          "x": 540,
+          "y": 905,
+          "size": 46,
+          "color": "white",
+          "bold": true,
+          "at": 1.1,
+          "dur": 0.4
+        },
+        {
+          "type": "big",
+          "s": "3",
+          "x": 540,
+          "y": 1150,
+          "size": 125,
+          "color": "yellow",
+          "at": 1.7,
+          "dur": 0.4
+        }
+      ],
+      "screen": "في الشتاء، الـ chauffage يجبد برشا ضو وغلطة صغيرة تنجّم تحرق الـ prise والدار. 3 حاجات لازم تعرفهم."
+    },
+    {
+      "voice": "الأولى: ممنوع تشبّك السخّان في ميلتيبريز ولا رالونج خاطر يسخن ويذوب وينجّم يشعل نار.",
+      "title": "الأولى: ممنوع الـ multiprise والـ rallonge",
+      "anim": [
+        {
+          "type": "rect",
+          "x0": 140,
+          "y0": 440,
+          "x1": 940,
+          "y1": 1020,
+          "color": "red",
+          "fill": 0.1,
+          "at": 0.2,
+          "dur": 0.45
+        },
+        {
+          "type": "icon",
+          "name": "heater",
+          "x": 280,
+          "y": 660,
+          "size": 90,
+          "color": "red",
+          "at": 0.5,
+          "dur": 0.4
+        },
+        {
+          "type": "wire",
+          "points": [
+            [
+              355,
+              660
+            ],
+            [
+              525,
+              660
+            ]
+          ],
+          "color": "red",
+          "width": 11,
+          "flow": true,
+          "at": 0.9,
+          "dur": 0.45
+        },
+        {
+          "type": "icon",
+          "name": "multiplug",
+          "x": 560,
+          "y": 625,
+          "scale": 1.05,
+          "at": 1.2,
+          "dur": 0.4
+        },
+        {
+          "type": "icon",
+          "name": "spark",
+          "x": 700,
+          "y": 545,
+          "size": 85,
+          "at": 1.6,
+          "dur": 0.35
+        },
+        {
+          "type": "text",
+          "s": "SURCHAUFFE MULTIPRISE",
+          "x": 540,
+          "y": 900,
+          "size": 44,
+          "color": "red",
+          "bold": true,
+          "at": 2.0,
+          "dur": 0.4
+        },
+        {
+          "type": "cross",
+          "x": 540,
+          "y": 1150,
+          "size": 75,
+          "at": 2.4,
+          "dur": 0.35
+        }
+      ],
+      "screen": "الأولى: ممنوع تشبّك الـ chauffage في multiprise ولا rallonge خاطر يسخن ويذوب وينجّم يشعل نار."
+    },
+    {
+      "voice": "الثانية: شبّك السخّان طول في بريز نظيفة ومريقل بديجونكتور مناسب وخيط اثنين فاصل خمسة ملّيمتر.",
+      "title": "الثانية: prise نظيفة وخيط صحيح",
+      "anim": [
+        {
+          "type": "rect",
+          "x0": 130,
+          "y0": 460,
+          "x1": 450,
+          "y1": 940,
+          "color": "green",
+          "fill": 0.12,
+          "at": 0.2,
+          "dur": 0.45
+        },
+        {
+          "type": "icon",
+          "name": "breaker",
+          "x": 290,
+          "y": 650,
+          "color": "green",
+          "scale": 1.35,
+          "at": 0.55,
+          "dur": 0.4
+        },
+        {
+          "type": "text",
+          "s": "DISJONCTEUR 16A",
+          "x": 290,
+          "y": 860,
+          "size": 32,
+          "color": "green",
+          "bold": true,
+          "at": 0.95,
+          "dur": 0.35
+        },
+        {
+          "type": "wire",
+          "points": [
+            [
+              450,
+              690
+            ],
+            [
+              630,
+              690
+            ]
+          ],
+          "color": "copper",
+          "width": 12,
+          "flow": true,
+          "at": 1.25,
+          "dur": 0.45
+        },
+        {
+          "type": "text",
+          "s": "2.5 mm²",
+          "x": 540,
+          "y": 625,
+          "size": 38,
+          "color": "yellow",
+          "bold": true,
+          "at": 1.5,
+          "dur": 0.35
+        },
+        {
+          "type": "rect",
+          "x0": 630,
+          "y0": 460,
+          "x1": 950,
+          "y1": 940,
+          "color": "blue",
+          "fill": 0.12,
+          "at": 1.65,
+          "dur": 0.45
+        },
+        {
+          "type": "icon",
+          "name": "socket",
+          "x": 790,
+          "y": 665,
+          "size": 100,
+          "color": "blue",
+          "at": 1.95,
+          "dur": 0.4
+        },
+        {
+          "type": "text",
+          "s": "PRISE DIRECTE",
+          "x": 790,
+          "y": 860,
+          "size": 32,
+          "color": "blue",
+          "bold": true,
+          "at": 2.25,
+          "dur": 0.35
+        },
+        {
+          "type": "check",
+          "x": 540,
+          "y": 1140,
+          "size": 75,
+          "at": 2.6,
+          "dur": 0.35
+        }
+      ],
+      "screen": "الثانية: شبّك الـ chauffage طول في prise نظيفة بـ disjoncteur مناسب وخيط 2.5 mm²."
+    },
+    {
+      "voice": "الثالثة: ما تغطّيش السخّان بالحوايج وما تخلّيهش شاعل وانت راقد بلا ثيرموسطا وأمان.",
+      "title": "الثالثة: ما تغطّيهش وانت راقد",
+      "anim": [
+        {
+          "type": "rect",
+          "x0": 130,
+          "y0": 450,
+          "x1": 510,
+          "y1": 980,
+          "color": "red",
+          "fill": 0.12,
+          "at": 0.2,
+          "dur": 0.45
+        },
+        {
+          "type": "icon",
+          "name": "heater",
+          "x": 320,
+          "y": 670,
+          "size": 90,
+          "color": "red",
+          "at": 0.55,
+          "dur": 0.4
+        },
+        {
+          "type": "text",
+          "s": "NE PAS COUVRIR",
+          "x": 320,
+          "y": 875,
+          "size": 34,
+          "color": "red",
+          "bold": true,
+          "at": 0.95,
+          "dur": 0.35
+        },
+        {
+          "type": "cross",
+          "x": 320,
+          "y": 1120,
+          "size": 65,
+          "at": 1.25,
+          "dur": 0.3
+        },
+        {
+          "type": "rect",
+          "x0": 570,
+          "y0": 450,
+          "x1": 950,
+          "y1": 980,
+          "color": "green",
+          "fill": 0.12,
+          "at": 1.5,
+          "dur": 0.45
+        },
+        {
+          "type": "circle",
+          "cx": 760,
+          "cy": 665,
+          "r": 100,
+          "color": "green",
+          "fill": 0.14,
+          "width": 7,
+          "at": 1.85,
+          "dur": 0.4
+        },
+        {
+          "type": "text",
+          "s": "AUTO",
+          "x": 760,
+          "y": 665,
+          "size": 44,
+          "color": "green",
+          "bold": true,
+          "at": 2.1,
+          "dur": 0.3
+        },
+        {
+          "type": "text",
+          "s": "THERMOSTAT OK",
+          "x": 760,
+          "y": 875,
+          "size": 34,
+          "color": "green",
+          "bold": true,
+          "at": 2.35,
+          "dur": 0.35
+        },
+        {
+          "type": "check",
+          "x": 760,
+          "y": 1120,
+          "size": 65,
+          "at": 2.65,
+          "dur": 0.3
+        }
+      ],
+      "screen": "الثالثة: ما تغطّيش الـ chauffage بالحوايج وما تخلّيهش شاعل وانت راقد بلا thermostat وأمان."
+    },
+    {
+      "voice": "إذا البريز تسخن ولا الديجونكتور يقصّ، وقّف السخّان توّا وعيّط لإلكتريسيان يثبّتلك الطابلو.",
+      "title": "ثبّت قبل البرد القوي",
+      "anim": [
+        {
+          "type": "panel",
+          "x0": 350,
+          "y0": 450,
+          "x1": 730,
+          "y1": 730,
+          "rows": 2,
+          "cols": 4,
+          "filled": 6,
+          "highlight": 2,
+          "at": 0.2,
+          "dur": 0.6
+        },
+        {
+          "type": "rect",
+          "x0": 140,
+          "y0": 820,
+          "x1": 510,
+          "y1": 990,
+          "color": "green",
+          "fill": 0.14,
+          "at": 1.0,
+          "dur": 0.4
+        },
+        {
+          "type": "text",
+          "s": "PRISE DIRECTE",
+          "x": 325,
+          "y": 905,
+          "size": 36,
+          "color": "green",
+          "bold": true,
+          "at": 1.35,
+          "dur": 0.35
+        },
+        {
+          "type": "rect",
+          "x0": 570,
+          "y0": 820,
+          "x1": 940,
+          "y1": 990,
+          "color": "blue",
+          "fill": 0.14,
+          "at": 1.7,
+          "dur": 0.4
+        },
+        {
+          "type": "text",
+          "s": "THERMOSTAT",
+          "x": 755,
+          "y": 905,
+          "size": 36,
+          "color": "blue",
+          "bold": true,
+          "at": 2.05,
+          "dur": 0.35
+        },
+        {
+          "type": "check",
+          "x": 540,
+          "y": 1140,
+          "size": 75,
+          "at": 2.45,
+          "dur": 0.35
+        }
+      ],
+      "screen": "إذا الـ prise تسخن ولا الـ disjoncteur يقصّ، وقّف الـ chauffage توّا وعيّط لـ électricien يثبّتلك الـ tableau."
+    }
+  ]
+}

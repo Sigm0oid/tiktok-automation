@@ -1,0 +1,557 @@
+{
+  "name": "coupure_steg_frigo",
+  "style": "storybook-isometric",
+  "topic": "وقت يقص و يرجع ضو الستاغ: حماية الـ frigo",
+  "caption": "وقت يقص و يرجع ضو الستاغ، علاش يتحرق الـ frigo؟ 3 حاجات تحمي بيهم الماكينات متاعك ⚡\n\nتحب استشارة محترفة؟ كلّم محمد على 55 39 03 51 ولا ابعثلنا في الإنبوكس.",
+  "hashtags": [
+    "#كهرباء",
+    "#تونس",
+    "#STEG",
+    "#electricite",
+    "#tunisie"
+  ],
+  "scenes": [
+    {
+      "hook": true,
+      "hook_style": "pattern_interrupt",
+      "voice": "الضو رجع… و الفريجيدار ما رجعش!",
+      "hook_text": "الستاغ قصّت… والفريجيدار؟",
+      "anim": [
+        {
+          "type": "panel",
+          "x0": 433.4,
+          "y0": 888.8,
+          "x1": 646.6,
+          "y1": 1151.2,
+          "at": -3,
+          "rows": 2,
+          "cols": 4,
+          "filled": 8,
+          "zoom_punch": 1.45,
+          "shake": 0.5,
+          "anchor": [
+            540,
+            1020
+          ]
+        },
+        {
+          "type": "cross",
+          "x": 540,
+          "y": 1020,
+          "size": 95,
+          "at": 0.25,
+          "dur": 0.22,
+          "zoom_punch": 1.5
+        },
+        {
+          "type": "rgb_split",
+          "x": 540,
+          "y": 640,
+          "text": "STOP !",
+          "size": 124,
+          "dx": 16,
+          "dy": 4,
+          "at": 0.0,
+          "dur": 0.45,
+          "color": "white",
+          "box": true,
+          "icon": null,
+          "hold": true
+        },
+        {
+          "type": "freeze_frame",
+          "at": 0.25,
+          "dur": 0.35,
+          "label": "PAUSE",
+          "badge": "REC",
+          "color": "red",
+          "dim": 0.32,
+          "x0": 80,
+          "y0": 380,
+          "x1": 1000,
+          "y1": 1280,
+          "scratch": true,
+          "hold_dur": null
+        },
+        {
+          "type": "glitch",
+          "at": 0.0,
+          "dur": 0.42,
+          "intensity": 0.9,
+          "color": "yellow",
+          "bars": 12,
+          "x0": 80,
+          "y0": 380,
+          "x1": 1000,
+          "y1": 1280,
+          "every": null
+        }
+      ],
+      "sfx": "glitch",
+      "anim_seconds": 4,
+      "duration": 2.0,
+      "hook_i18n": {
+        "hook_text": {
+          "derja": "الستاغ قصّت… والفريجيدار؟",
+          "msa": "توقّف! ما تفعله خاطئ"
+        },
+        "voice": {
+          "derja": "الضو رجع… و الفريجيدار ما رجعش!",
+          "msa": "تَوَقَّفْ! مَا تَفْعَلُهُ خَاطِئٌ تَمَامًا."
+        }
+      }
+    },
+    {
+      "voice": "وَقْتْ يْقُصّ وَيَرْجَعْ ضَوّ الستاغ، الـ frigo هُوَ أَوَّلْ حَاجَة تِتْحْرَقْ. ثْلَاثَة حَاجَاتْ لَازِمْ تَعْرَفْهُمْ.",
+      "title": "حماية الـ frigo وقت قصّان الضو",
+      "anim": [
+        {
+          "type": "rect",
+          "x0": 140,
+          "y0": 520,
+          "x1": 440,
+          "y1": 740,
+          "color": "red",
+          "fill": 0.14,
+          "at": 0.2,
+          "dur": 0.5
+        },
+        {
+          "type": "text",
+          "s": "STEG",
+          "x": 290,
+          "y": 650,
+          "size": 52,
+          "color": "red",
+          "bold": true,
+          "at": 0.5,
+          "dur": 0.3
+        },
+        {
+          "type": "wire",
+          "points": [
+            [
+              440,
+              630
+            ],
+            [
+              630,
+              630
+            ]
+          ],
+          "color": "yellow",
+          "width": 10,
+          "flow": true,
+          "at": 0.9,
+          "dur": 0.4
+        },
+        {
+          "type": "icon",
+          "name": "spark",
+          "x": 535,
+          "y": 545,
+          "size": 75,
+          "at": 1.2,
+          "dur": 0.3
+        },
+        {
+          "type": "rect",
+          "x0": 630,
+          "y0": 480,
+          "x1": 920,
+          "y1": 940,
+          "color": "blue",
+          "fill": 0.14,
+          "at": 1.4,
+          "dur": 0.5
+        },
+        {
+          "type": "line",
+          "points": [
+            [
+              630,
+              650
+            ],
+            [
+              920,
+              650
+            ]
+          ],
+          "color": "blue",
+          "width": 5,
+          "at": 1.7,
+          "dur": 0.3
+        },
+        {
+          "type": "text",
+          "s": "FRIGO",
+          "x": 775,
+          "y": 815,
+          "size": 48,
+          "color": "white",
+          "bold": true,
+          "at": 1.9,
+          "dur": 0.3
+        },
+        {
+          "type": "big",
+          "s": "3",
+          "x": 540,
+          "y": 1140,
+          "size": 120,
+          "color": "yellow",
+          "at": 2.3,
+          "dur": 0.4
+        }
+      ]
+    },
+    {
+      "voice": "الأُولَى: كِي تَرْجَعْ الـ tension فَجْأَة، الـ compresseur مْتَاعْ الـ frigo يِخْدِمْ تَحْتْ ضَغْطْ قْوِي وَيْنَجَّمْ يِتْحْرَقْ.",
+      "title": "الأولى: صدمة الـ compresseur",
+      "anim": [
+        {
+          "type": "bolt",
+          "x": 240,
+          "y": 650,
+          "size": 150,
+          "color": "red",
+          "at": 0.2,
+          "dur": 0.4
+        },
+        {
+          "type": "text",
+          "s": "PIC TENSION",
+          "x": 240,
+          "y": 865,
+          "size": 36,
+          "color": "red",
+          "bold": true,
+          "at": 0.6,
+          "dur": 0.3
+        },
+        {
+          "type": "wire",
+          "points": [
+            [
+              335,
+              650
+            ],
+            [
+              560,
+              650
+            ]
+          ],
+          "color": "red",
+          "width": 12,
+          "flow": true,
+          "at": 0.9,
+          "dur": 0.5
+        },
+        {
+          "type": "circle",
+          "cx": 730,
+          "cy": 650,
+          "r": 145,
+          "color": "red",
+          "fill": 0.14,
+          "width": 8,
+          "at": 1.3,
+          "dur": 0.5
+        },
+        {
+          "type": "icon",
+          "name": "spark",
+          "x": 730,
+          "y": 650,
+          "size": 95,
+          "at": 1.8,
+          "dur": 0.3
+        },
+        {
+          "type": "text",
+          "s": "COMPRESSEUR",
+          "x": 730,
+          "y": 865,
+          "size": 38,
+          "color": "red",
+          "bold": true,
+          "at": 2.1,
+          "dur": 0.3
+        },
+        {
+          "type": "cross",
+          "x": 540,
+          "y": 1095,
+          "size": 64,
+          "at": 2.5,
+          "dur": 0.3
+        }
+      ]
+    },
+    {
+      "voice": "الثَّانْيَة: رَكَّبْ relais de tension بـ temporisation ثْلَاثَة لْخَمْسَة دْقَايِقْ، يِسْتَنَّى الضَّوّ يِسْتْقَرّ عَادْ يْرَجَّعُو.",
+      "title": "الثانية: relais de tension بـ temporisation",
+      "anim": [
+        {
+          "type": "rect",
+          "x0": 140,
+          "y0": 510,
+          "x1": 520,
+          "y1": 890,
+          "color": "green",
+          "fill": 0.14,
+          "at": 0.2,
+          "dur": 0.5
+        },
+        {
+          "type": "text",
+          "s": "RELAIS",
+          "x": 330,
+          "y": 640,
+          "size": 48,
+          "color": "green",
+          "bold": true,
+          "at": 0.6,
+          "dur": 0.3
+        },
+        {
+          "type": "text",
+          "s": "3 - 5 min",
+          "x": 330,
+          "y": 760,
+          "size": 52,
+          "color": "yellow",
+          "bold": true,
+          "at": 1.0,
+          "dur": 0.3
+        },
+        {
+          "type": "wire",
+          "points": [
+            [
+              520,
+              700
+            ],
+            [
+              680,
+              700
+            ]
+          ],
+          "color": "green",
+          "width": 10,
+          "flow": true,
+          "at": 1.4,
+          "dur": 0.4
+        },
+        {
+          "type": "rect",
+          "x0": 680,
+          "y0": 510,
+          "x1": 940,
+          "y1": 890,
+          "color": "blue",
+          "fill": 0.14,
+          "at": 1.7,
+          "dur": 0.5
+        },
+        {
+          "type": "text",
+          "s": "FRIGO",
+          "x": 810,
+          "y": 715,
+          "size": 46,
+          "color": "white",
+          "bold": true,
+          "at": 2.1,
+          "dur": 0.3
+        },
+        {
+          "type": "text",
+          "s": "TEMPORISATION OK",
+          "x": 540,
+          "y": 995,
+          "size": 42,
+          "color": "green",
+          "bold": true,
+          "at": 2.4,
+          "dur": 0.3
+        },
+        {
+          "type": "check",
+          "x": 540,
+          "y": 1125,
+          "size": 62,
+          "at": 2.7,
+          "dur": 0.3
+        }
+      ]
+    },
+    {
+      "voice": "الثَّالْثَة: كِي يِكْثِرْ القَصَّانْ المْتْكَرَّرْ، افْصِلْ الأَجْهِزَة الحَسَّاسَة حَتَّى تِسْتْقَرّ الـ tension مْتَاعْ الستاغ.",
+      "title": "الثالثة: افصل الأجهزة الحساسة",
+      "anim": [
+        {
+          "type": "rect",
+          "x0": 130,
+          "y0": 510,
+          "x1": 450,
+          "y1": 860,
+          "color": "blue",
+          "fill": 0.12,
+          "at": 0.2,
+          "dur": 0.5
+        },
+        {
+          "type": "icon",
+          "name": "socket",
+          "x": 290,
+          "y": 650,
+          "size": 75,
+          "color": "blue",
+          "at": 0.6,
+          "dur": 0.4
+        },
+        {
+          "type": "text",
+          "s": "DÉBRANCHER",
+          "x": 290,
+          "y": 800,
+          "size": 34,
+          "color": "blue",
+          "bold": true,
+          "at": 1.0,
+          "dur": 0.3
+        },
+        {
+          "type": "rect",
+          "x0": 600,
+          "y0": 510,
+          "x1": 950,
+          "y1": 860,
+          "color": "green",
+          "fill": 0.12,
+          "at": 1.4,
+          "dur": 0.5
+        },
+        {
+          "type": "icon",
+          "name": "breaker_off",
+          "x": 775,
+          "y": 650,
+          "color": "green",
+          "scale": 1.25,
+          "at": 1.8,
+          "dur": 0.4
+        },
+        {
+          "type": "text",
+          "s": "COUPER CIRCUIT",
+          "x": 775,
+          "y": 800,
+          "size": 32,
+          "color": "green",
+          "bold": true,
+          "at": 2.2,
+          "dur": 0.3
+        },
+        {
+          "type": "text",
+          "s": "TENSION STABLE",
+          "x": 540,
+          "y": 985,
+          "size": 44,
+          "color": "green",
+          "bold": true,
+          "at": 2.5,
+          "dur": 0.3
+        },
+        {
+          "type": "check",
+          "x": 540,
+          "y": 1120,
+          "size": 62,
+          "at": 2.7,
+          "dur": 0.3
+        }
+      ]
+    },
+    {
+      "voice": "الـ relais de tension يَحْمِيلِكْ الـ frigo وَالـ climatiseur. اسْتَشِيرْ électricien يْرَكّْبُو فِي الـ tableau.",
+      "title": "احمي الـ frigo و الماكينات متاعك",
+      "anim": [
+        {
+          "type": "panel",
+          "x0": 340,
+          "y0": 465,
+          "x1": 740,
+          "y1": 705,
+          "rows": 2,
+          "cols": 4,
+          "filled": 7,
+          "highlight": 1,
+          "at": 0.2,
+          "dur": 0.5
+        },
+        {
+          "type": "pulse",
+          "cx": 540,
+          "cy": 585,
+          "color": "green",
+          "at": 0.7
+        },
+        {
+          "type": "rect",
+          "x0": 130,
+          "y0": 790,
+          "x1": 500,
+          "y1": 935,
+          "color": "green",
+          "fill": 0.14,
+          "at": 1.1,
+          "dur": 0.4
+        },
+        {
+          "type": "text",
+          "s": "RELAIS TENSION",
+          "x": 315,
+          "y": 878,
+          "size": 34,
+          "color": "white",
+          "bold": true,
+          "at": 1.3,
+          "dur": 0.3
+        },
+        {
+          "type": "rect",
+          "x0": 580,
+          "y0": 790,
+          "x1": 950,
+          "y1": 935,
+          "color": "blue",
+          "fill": 0.14,
+          "at": 1.6,
+          "dur": 0.4
+        },
+        {
+          "type": "text",
+          "s": "FRIGO + CLIM",
+          "x": 765,
+          "y": 878,
+          "size": 36,
+          "color": "white",
+          "bold": true,
+          "at": 1.8,
+          "dur": 0.3
+        },
+        {
+          "type": "check",
+          "x": 540,
+          "y": 1110,
+          "size": 68,
+          "at": 2.3,
+          "dur": 0.4
+        }
+      ]
+    }
+  ]
+}

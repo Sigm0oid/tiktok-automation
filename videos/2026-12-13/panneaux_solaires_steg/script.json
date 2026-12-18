@@ -1,0 +1,683 @@
+{
+  "name": "panneaux_solaires_steg",
+  "style": "paper-cutout",
+  "topic": "الـ panneaux solaires مع الستاغ: 3 حاجات لازم تعرفهم",
+  "caption": "تخمّم تركّب panneaux solaires في دارك مع الستاغ؟ 3 حاجات لازم تعرفهم قبل التركيب ⚡\n\nتحب استشارة محترفة؟ كلّم محمد على 55 39 03 51 ولا ابعثلنا في الإنبوكس.",
+  "hashtags": [
+    "#كهرباء",
+    "#تونس",
+    "#طاقة_شمسية",
+    "#electricite",
+    "#tunisie"
+  ],
+  "scenes": [
+    {
+      "hook": true,
+      "hook_style": "pattern_interrupt",
+      "voice": "قبل البانوات، احسب الفاتورة يا بطل.",
+      "hook_text": "البانوات وحدهم ما يكفيوش",
+      "anim": [
+        {
+          "type": "panel",
+          "x0": 433.4,
+          "y0": 888.8,
+          "x1": 646.6,
+          "y1": 1151.2,
+          "at": -3,
+          "rows": 2,
+          "cols": 4,
+          "filled": 8,
+          "zoom_punch": 1.45,
+          "shake": 0.5,
+          "anchor": [
+            540,
+            1020
+          ]
+        },
+        {
+          "type": "cross",
+          "x": 540,
+          "y": 1020,
+          "size": 95,
+          "at": 0.25,
+          "dur": 0.22,
+          "zoom_punch": 1.5
+        },
+        {
+          "type": "rgb_split",
+          "x": 540,
+          "y": 640,
+          "text": "STOP !",
+          "size": 124,
+          "dx": 16,
+          "dy": 4,
+          "at": 0.0,
+          "dur": 0.45,
+          "color": "white",
+          "box": true,
+          "icon": null,
+          "hold": true
+        },
+        {
+          "type": "freeze_frame",
+          "at": 0.25,
+          "dur": 0.35,
+          "label": "PAUSE",
+          "badge": "REC",
+          "color": "red",
+          "dim": 0.32,
+          "x0": 80,
+          "y0": 380,
+          "x1": 1000,
+          "y1": 1280,
+          "scratch": true,
+          "hold_dur": null
+        },
+        {
+          "type": "glitch",
+          "at": 0.0,
+          "dur": 0.42,
+          "intensity": 0.9,
+          "color": "yellow",
+          "bars": 12,
+          "x0": 80,
+          "y0": 380,
+          "x1": 1000,
+          "y1": 1280,
+          "every": null
+        }
+      ],
+      "sfx": "glitch",
+      "anim_seconds": 4,
+      "duration": 2.0,
+      "hook_i18n": {
+        "hook_text": {
+          "derja": "البانوات وحدهم ما يكفيوش",
+          "msa": "توقّف! ما تفعله خاطئ"
+        },
+        "voice": {
+          "derja": "قبل البانوات، احسب الفاتورة يا بطل.",
+          "msa": "تَوَقَّفْ! مَا تَفْعَلُهُ خَاطِئٌ تَمَامًا."
+        }
+      }
+    },
+    {
+      "voice": "قْبَلْ مَا تْرَكَّبْ panneaux solaires فِي دَارِكْ مْعَ الستاغ، فَمَّا ثْلَاثَة حَاجَاتْ لَازِمْ تَعْرِفْهُمْ.",
+      "title": "الـ panneaux solaires مع الستاغ",
+      "anim": [
+        {
+          "type": "circle",
+          "cx": 265,
+          "cy": 540,
+          "r": 72,
+          "color": "yellow",
+          "fill": 0.25,
+          "width": 7,
+          "at": 0.2,
+          "dur": 0.5
+        },
+        {
+          "type": "rect",
+          "x0": 420,
+          "y0": 485,
+          "x1": 900,
+          "y1": 785,
+          "color": "blue",
+          "fill": 0.16,
+          "width": 7,
+          "at": 0.5,
+          "dur": 0.5
+        },
+        {
+          "type": "line",
+          "points": [
+            [
+              580,
+              485
+            ],
+            [
+              580,
+              785
+            ]
+          ],
+          "color": "blue",
+          "width": 4,
+          "at": 0.9,
+          "dur": 0.3
+        },
+        {
+          "type": "line",
+          "points": [
+            [
+              740,
+              485
+            ],
+            [
+              740,
+              785
+            ]
+          ],
+          "color": "blue",
+          "width": 4,
+          "at": 1.0,
+          "dur": 0.3
+        },
+        {
+          "type": "line",
+          "points": [
+            [
+              420,
+              635
+            ],
+            [
+              900,
+              635
+            ]
+          ],
+          "color": "blue",
+          "width": 4,
+          "at": 1.1,
+          "dur": 0.3
+        },
+        {
+          "type": "wire",
+          "points": [
+            [
+              660,
+              785
+            ],
+            [
+              660,
+              910
+            ],
+            [
+              265,
+              910
+            ]
+          ],
+          "color": "yellow",
+          "width": 9,
+          "flow": true,
+          "at": 1.4,
+          "dur": 0.6
+        },
+        {
+          "type": "text",
+          "s": "SOLAIRE + STEG",
+          "x": 540,
+          "y": 995,
+          "size": 46,
+          "color": "white",
+          "bold": true,
+          "at": 1.9,
+          "dur": 0.4
+        },
+        {
+          "type": "big",
+          "s": "3",
+          "x": 540,
+          "y": 1165,
+          "size": 120,
+          "color": "yellow",
+          "at": 2.3,
+          "dur": 0.4
+        }
+      ]
+    },
+    {
+      "voice": "الأُولَى: الـ panneaux يِعْطِيوْ courant continu، وَالـ onduleur يْحَوّْلُو لـ courant alternatif مْتَاعْ الدَّارْ.",
+      "title": "الأولى: دور الـ onduleur",
+      "anim": [
+        {
+          "type": "rect",
+          "x0": 110,
+          "y0": 545,
+          "x1": 330,
+          "y1": 785,
+          "color": "yellow",
+          "fill": 0.16,
+          "at": 0.2,
+          "dur": 0.5
+        },
+        {
+          "type": "text",
+          "s": "DC",
+          "x": 220,
+          "y": 685,
+          "size": 68,
+          "color": "yellow",
+          "bold": true,
+          "at": 0.5,
+          "dur": 0.3
+        },
+        {
+          "type": "wire",
+          "points": [
+            [
+              330,
+              665
+            ],
+            [
+              420,
+              665
+            ]
+          ],
+          "color": "yellow",
+          "width": 10,
+          "flow": true,
+          "at": 0.8,
+          "dur": 0.4
+        },
+        {
+          "type": "rect",
+          "x0": 420,
+          "y0": 515,
+          "x1": 660,
+          "y1": 815,
+          "color": "blue",
+          "fill": 0.18,
+          "width": 7,
+          "at": 1.1,
+          "dur": 0.5
+        },
+        {
+          "type": "text",
+          "s": "ONDULEUR",
+          "x": 540,
+          "y": 678,
+          "size": 30,
+          "color": "white",
+          "bold": true,
+          "at": 1.4,
+          "dur": 0.3
+        },
+        {
+          "type": "wire",
+          "points": [
+            [
+              660,
+              665
+            ],
+            [
+              750,
+              665
+            ]
+          ],
+          "color": "green",
+          "width": 10,
+          "flow": true,
+          "at": 1.7,
+          "dur": 0.4
+        },
+        {
+          "type": "rect",
+          "x0": 750,
+          "y0": 545,
+          "x1": 970,
+          "y1": 785,
+          "color": "green",
+          "fill": 0.16,
+          "at": 2.0,
+          "dur": 0.5
+        },
+        {
+          "type": "text",
+          "s": "AC 230 V",
+          "x": 860,
+          "y": 680,
+          "size": 33,
+          "color": "green",
+          "bold": true,
+          "at": 2.2,
+          "dur": 0.3
+        },
+        {
+          "type": "text",
+          "s": "CONTINU / ALTERNATIF",
+          "x": 540,
+          "y": 955,
+          "size": 40,
+          "color": "blue",
+          "bold": true,
+          "at": 2.4,
+          "dur": 0.3
+        },
+        {
+          "type": "check",
+          "x": 540,
+          "y": 1115,
+          "size": 62,
+          "at": 2.7,
+          "dur": 0.3
+        }
+      ]
+    },
+    {
+      "voice": "الثَّانْيَة: لَازِمْ coffret de protection فِي جِيهِة الـ DC وَالـ AC، فِيهْ parafoudre وَ sectionneur لِلسَّلَامَة.",
+      "title": "الثانية: حماية الـ DC و الـ AC",
+      "anim": [
+        {
+          "type": "rect",
+          "x0": 120,
+          "y0": 490,
+          "x1": 500,
+          "y1": 890,
+          "color": "yellow",
+          "fill": 0.14,
+          "at": 0.2,
+          "dur": 0.5
+        },
+        {
+          "type": "text",
+          "s": "COFFRET DC",
+          "x": 310,
+          "y": 565,
+          "size": 38,
+          "color": "yellow",
+          "bold": true,
+          "at": 0.5,
+          "dur": 0.3
+        },
+        {
+          "type": "icon",
+          "name": "breaker",
+          "x": 235,
+          "y": 730,
+          "color": "red",
+          "at": 0.8,
+          "dur": 0.4
+        },
+        {
+          "type": "icon",
+          "name": "breaker",
+          "x": 385,
+          "y": 730,
+          "color": "yellow",
+          "at": 1.0,
+          "dur": 0.4
+        },
+        {
+          "type": "wire",
+          "points": [
+            [
+              500,
+              690
+            ],
+            [
+              580,
+              690
+            ]
+          ],
+          "color": "green",
+          "width": 10,
+          "flow": true,
+          "at": 1.3,
+          "dur": 0.4
+        },
+        {
+          "type": "rect",
+          "x0": 580,
+          "y0": 490,
+          "x1": 960,
+          "y1": 890,
+          "color": "blue",
+          "fill": 0.14,
+          "at": 1.5,
+          "dur": 0.5
+        },
+        {
+          "type": "text",
+          "s": "COFFRET AC",
+          "x": 770,
+          "y": 565,
+          "size": 38,
+          "color": "blue",
+          "bold": true,
+          "at": 1.8,
+          "dur": 0.3
+        },
+        {
+          "type": "icon",
+          "name": "breaker",
+          "x": 695,
+          "y": 730,
+          "color": "blue",
+          "at": 2.0,
+          "dur": 0.4
+        },
+        {
+          "type": "icon",
+          "name": "breaker",
+          "x": 845,
+          "y": 730,
+          "color": "green",
+          "at": 2.2,
+          "dur": 0.4
+        },
+        {
+          "type": "text",
+          "s": "PARAFOUDRE + SECTIONNEUR",
+          "x": 540,
+          "y": 985,
+          "size": 38,
+          "color": "white",
+          "bold": true,
+          "at": 2.4,
+          "dur": 0.3
+        },
+        {
+          "type": "check",
+          "x": 540,
+          "y": 1125,
+          "size": 60,
+          "at": 2.7,
+          "dur": 0.3
+        }
+      ]
+    },
+    {
+      "voice": "الثَّالْثَة: الستاغ تْرَكَّبْ compteur bidirectionnel، لَازِمْ dossier رَسْمِي وَ électricien مُعْتَمِدْ بَاشْ يِتْقْبِلْ المَشْرُوعْ.",
+      "title": "الثالثة: compteur و ملف الستاغ",
+      "anim": [
+        {
+          "type": "rect",
+          "x0": 240,
+          "y0": 475,
+          "x1": 840,
+          "y1": 795,
+          "color": "green",
+          "fill": 0.14,
+          "width": 7,
+          "at": 0.2,
+          "dur": 0.5
+        },
+        {
+          "type": "text",
+          "s": "COMPTEUR STEG",
+          "x": 540,
+          "y": 560,
+          "size": 44,
+          "color": "green",
+          "bold": true,
+          "at": 0.6,
+          "dur": 0.3
+        },
+        {
+          "type": "wire",
+          "points": [
+            [
+              320,
+              645
+            ],
+            [
+              760,
+              645
+            ]
+          ],
+          "color": "yellow",
+          "width": 9,
+          "flow": true,
+          "at": 0.9,
+          "dur": 0.5
+        },
+        {
+          "type": "wire",
+          "points": [
+            [
+              760,
+              725
+            ],
+            [
+              320,
+              725
+            ]
+          ],
+          "color": "blue",
+          "width": 9,
+          "flow": true,
+          "at": 1.3,
+          "dur": 0.5
+        },
+        {
+          "type": "text",
+          "s": "BIDIRECTIONNEL",
+          "x": 540,
+          "y": 905,
+          "size": 46,
+          "color": "blue",
+          "bold": true,
+          "at": 1.8,
+          "dur": 0.4
+        },
+        {
+          "type": "rect",
+          "x0": 190,
+          "y0": 970,
+          "x1": 890,
+          "y1": 1090,
+          "color": "green",
+          "fill": 0.14,
+          "at": 2.1,
+          "dur": 0.4
+        },
+        {
+          "type": "text",
+          "s": "DOSSIER STEG + AGRÉÉ",
+          "x": 540,
+          "y": 1046,
+          "size": 40,
+          "color": "white",
+          "bold": true,
+          "at": 2.3,
+          "dur": 0.3
+        },
+        {
+          "type": "check",
+          "x": 540,
+          "y": 1190,
+          "size": 56,
+          "at": 2.6,
+          "dur": 0.3
+        }
+      ]
+    },
+    {
+      "voice": "الـ installation الشَّمْسِيَّة إِسْتِثْمَارْ نَاجِحْ كِي تِتْخْدِمْ بِالـ norme. إِسْأَلْ électricien مُحْتَرِفْ قْبَلْ مَا تِبْدَا.",
+      "title": "خدمة بالـ norme تربّحك",
+      "anim": [
+        {
+          "type": "circle",
+          "cx": 540,
+          "cy": 565,
+          "r": 88,
+          "color": "yellow",
+          "fill": 0.22,
+          "width": 7,
+          "at": 0.2,
+          "dur": 0.5
+        },
+        {
+          "type": "pulse",
+          "cx": 540,
+          "cy": 565,
+          "color": "green",
+          "at": 0.7
+        },
+        {
+          "type": "rect",
+          "x0": 115,
+          "y0": 775,
+          "x1": 365,
+          "y1": 915,
+          "color": "blue",
+          "fill": 0.14,
+          "at": 1.0,
+          "dur": 0.4
+        },
+        {
+          "type": "text",
+          "s": "ONDULEUR",
+          "x": 240,
+          "y": 860,
+          "size": 34,
+          "color": "white",
+          "bold": true,
+          "at": 1.1,
+          "dur": 0.3
+        },
+        {
+          "type": "rect",
+          "x0": 415,
+          "y0": 775,
+          "x1": 665,
+          "y1": 915,
+          "color": "yellow",
+          "fill": 0.14,
+          "at": 1.4,
+          "dur": 0.4
+        },
+        {
+          "type": "text",
+          "s": "DC / AC",
+          "x": 540,
+          "y": 860,
+          "size": 38,
+          "color": "white",
+          "bold": true,
+          "at": 1.5,
+          "dur": 0.3
+        },
+        {
+          "type": "rect",
+          "x0": 715,
+          "y0": 775,
+          "x1": 965,
+          "y1": 915,
+          "color": "green",
+          "fill": 0.14,
+          "at": 1.8,
+          "dur": 0.4
+        },
+        {
+          "type": "text",
+          "s": "STEG OK",
+          "x": 840,
+          "y": 860,
+          "size": 36,
+          "color": "white",
+          "bold": true,
+          "at": 1.9,
+          "dur": 0.3
+        },
+        {
+          "type": "check",
+          "x": 540,
+          "y": 1110,
+          "size": 68,
+          "at": 2.4,
+          "dur": 0.4
+        }
+      ]
+    }
+  ]
+}

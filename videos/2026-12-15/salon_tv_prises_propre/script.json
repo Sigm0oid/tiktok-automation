@@ -1,0 +1,593 @@
+{
+  "name": "salon_tv_prises_propre",
+  "style": "photo-overlay",
+  "topic": "حيط التلفزة في الصالون: 3 حاجات قبل ما تسكّر الحيط",
+  "caption": "تحب حيط التلفزة في الصالون يجي نظيف وبلا خيوط مشربكة؟ اسحب لليمين وشوف 3 حاجات قبل ما تسكّر الحيط مع الـ électricien ⚡\n\nتحب استشارة محترفة؟ كلّم محمد على 55 39 03 51 ولا ابعثلنا في الإنبوكس.",
+  "hashtags": [
+    "#كهرباء",
+    "#تونس",
+    "#صالون",
+    "#ديكور",
+    "#بناء",
+    "#electricite",
+    "#tunisie"
+  ],
+  "scenes": [
+    {
+      "hook": true,
+      "hook_style": "pattern_interrupt",
+      "voice": "تكره خيوط التلفزة المشربكة في الصالون؟",
+      "hook_text": "خيوط التلفزة مشربكة؟",
+      "anim": [
+        {
+          "type": "icon",
+          "name": "socket",
+          "x": 540,
+          "y": 1020,
+          "size": 90,
+          "color": "red",
+          "at": 0.0,
+          "zoom_punch": 1.45,
+          "shake": 0.5,
+          "anchor": [
+            540,
+            1020
+          ]
+        },
+        {
+          "type": "cross",
+          "x": 540,
+          "y": 1020,
+          "size": 95,
+          "at": 0.25,
+          "dur": 0.22,
+          "zoom_punch": 1.5
+        },
+        {
+          "type": "rgb_split",
+          "x": 540,
+          "y": 640,
+          "text": "STOP !",
+          "size": 124,
+          "dx": 16,
+          "dy": 4,
+          "at": 0.0,
+          "dur": 0.45,
+          "color": "white",
+          "box": true,
+          "icon": null,
+          "hold": true
+        },
+        {
+          "type": "freeze_frame",
+          "at": 0.25,
+          "dur": 0.35,
+          "label": "PAUSE",
+          "badge": "REC",
+          "color": "red",
+          "dim": 0.32,
+          "x0": 80,
+          "y0": 380,
+          "x1": 1000,
+          "y1": 1280,
+          "scratch": true,
+          "hold_dur": null
+        },
+        {
+          "type": "glitch",
+          "at": 0.0,
+          "dur": 0.42,
+          "intensity": 0.9,
+          "color": "yellow",
+          "bars": 12,
+          "x0": 80,
+          "y0": 380,
+          "x1": 1000,
+          "y1": 1280,
+          "every": null
+        }
+      ],
+      "sfx": "glitch",
+      "anim_seconds": 4,
+      "duration": 2.0,
+      "hook_i18n": {
+        "hook_text": {
+          "derja": "خيوط التلفزة مشربكة؟",
+          "msa": "توقّف! تأكّد قبل أن تبدأ"
+        },
+        "voice": {
+          "derja": "تكره خيوط التلفزة المشربكة في الصالون؟",
+          "msa": "توقّف! تأكّد من الكهرباء قبل البدء."
+        }
+      }
+    },
+    {
+      "voice": "تحب حيط التلفزة في الصالون يطلع نظيف وبلا خيوط باينين؟ ثلاثة حاجات لازم تحضّرهم قبل ما تسكّر الحيط.",
+      "title": "تحضير حيط التلفزة في الصالون",
+      "anim": [
+        {
+          "type": "rect",
+          "x0": 180,
+          "y0": 450,
+          "x1": 900,
+          "y1": 890,
+          "color": "blue",
+          "fill": 0.12,
+          "at": 0.2,
+          "dur": 0.5
+        },
+        {
+          "type": "rect",
+          "x0": 230,
+          "y0": 500,
+          "x1": 850,
+          "y1": 840,
+          "color": "white",
+          "fill": 0.06,
+          "width": 4,
+          "at": 0.55,
+          "dur": 0.45
+        },
+        {
+          "type": "text",
+          "s": "MUR TV SALON",
+          "x": 540,
+          "y": 670,
+          "size": 52,
+          "color": "blue",
+          "bold": true,
+          "at": 1.0,
+          "dur": 0.4
+        },
+        {
+          "type": "big",
+          "s": "3",
+          "x": 540,
+          "y": 1110,
+          "size": 125,
+          "color": "yellow",
+          "at": 1.6,
+          "dur": 0.4
+        }
+      ],
+      "screen": "تحب حيط التلفزة في الصالون يطلع نظيف وبلا خيوط باينين؟ 3 حاجات لازم تحضّرهم قبل ما تسكّر الحيط."
+    },
+    {
+      "voice": "الأولى: خلّي مجرى عريض مخبّي داخل الحيط لخيوط التلفزة والفيبر باش ما يبقاوش خيوط مشربكة في الصالون.",
+      "title": "الأولى: مجرى مخبّي للـ HDMI والـ fibre",
+      "anim": [
+        {
+          "type": "rect",
+          "x0": 210,
+          "y0": 430,
+          "x1": 870,
+          "y1": 670,
+          "color": "blue",
+          "fill": 0.14,
+          "at": 0.2,
+          "dur": 0.45
+        },
+        {
+          "type": "text",
+          "s": "TV MURALE",
+          "x": 540,
+          "y": 550,
+          "size": 48,
+          "color": "blue",
+          "bold": true,
+          "at": 0.6,
+          "dur": 0.35
+        },
+        {
+          "type": "rect",
+          "x0": 485,
+          "y0": 670,
+          "x1": 595,
+          "y1": 940,
+          "color": "green",
+          "fill": 0.18,
+          "width": 6,
+          "at": 1.0,
+          "dur": 0.45
+        },
+        {
+          "type": "wire",
+          "points": [
+            [
+              540,
+              680
+            ],
+            [
+              540,
+              930
+            ]
+          ],
+          "color": "green",
+          "width": 10,
+          "flow": true,
+          "at": 1.4,
+          "dur": 0.45
+        },
+        {
+          "type": "text",
+          "s": "PASSAGE LARGE",
+          "x": 790,
+          "y": 780,
+          "size": 34,
+          "color": "green",
+          "bold": true,
+          "at": 1.75,
+          "dur": 0.35
+        },
+        {
+          "type": "text",
+          "s": "HDMI + FIBRE",
+          "x": 790,
+          "y": 835,
+          "size": 32,
+          "color": "yellow",
+          "bold": true,
+          "at": 2.0,
+          "dur": 0.35
+        },
+        {
+          "type": "rect",
+          "x0": 250,
+          "y0": 940,
+          "x1": 830,
+          "y1": 1070,
+          "color": "blue",
+          "fill": 0.1,
+          "at": 2.25,
+          "dur": 0.4
+        },
+        {
+          "type": "text",
+          "s": "MEUBLE TV",
+          "x": 540,
+          "y": 1005,
+          "size": 40,
+          "color": "white",
+          "bold": true,
+          "at": 2.5,
+          "dur": 0.35
+        },
+        {
+          "type": "check",
+          "x": 540,
+          "y": 1185,
+          "size": 65,
+          "at": 2.8,
+          "dur": 0.3
+        }
+      ],
+      "screen": "الأولى: خلّي مجرى عريض مخبّي داخل الحيط لخيوط الـ HDMI والـ fibre باش ما يبقاوش خيوط مشربكة في الصالون."
+    },
+    {
+      "voice": "الثانية: حضّر عدد كافي متاع بريزات للتلفزة والبوكس والويفي على العلو الصحيح بلا ميلتيبريز.",
+      "title": "الثانية: prises كافية في بلاصتها",
+      "anim": [
+        {
+          "type": "rect",
+          "x0": 140,
+          "y0": 450,
+          "x1": 940,
+          "y1": 870,
+          "color": "green",
+          "fill": 0.1,
+          "at": 0.2,
+          "dur": 0.45
+        },
+        {
+          "type": "icon",
+          "name": "socket",
+          "x": 270,
+          "y": 635,
+          "size": 78,
+          "color": "blue",
+          "at": 0.6,
+          "dur": 0.35
+        },
+        {
+          "type": "icon",
+          "name": "socket",
+          "x": 450,
+          "y": 635,
+          "size": 78,
+          "color": "blue",
+          "at": 0.9,
+          "dur": 0.35
+        },
+        {
+          "type": "icon",
+          "name": "socket",
+          "x": 630,
+          "y": 635,
+          "size": 78,
+          "color": "blue",
+          "at": 1.2,
+          "dur": 0.35
+        },
+        {
+          "type": "icon",
+          "name": "socket",
+          "x": 810,
+          "y": 635,
+          "size": 78,
+          "color": "green",
+          "at": 1.5,
+          "dur": 0.35
+        },
+        {
+          "type": "text",
+          "s": "TV • DÉCODEUR • WIFI • RJ45",
+          "x": 540,
+          "y": 790,
+          "size": 36,
+          "color": "green",
+          "bold": true,
+          "at": 1.9,
+          "dur": 0.4
+        },
+        {
+          "type": "text",
+          "s": "SANS MULTIPRISE",
+          "x": 540,
+          "y": 975,
+          "size": 42,
+          "color": "yellow",
+          "bold": true,
+          "at": 2.3,
+          "dur": 0.35
+        },
+        {
+          "type": "check",
+          "x": 540,
+          "y": 1140,
+          "size": 72,
+          "at": 2.65,
+          "dur": 0.35
+        }
+      ],
+      "screen": "الثانية: حضّر عدد كافي متاع prises للتلفزة والـ box والـ Wi-Fi على العلو الصحيح بلا multiprise."
+    },
+    {
+      "voice": "الثالثة: افصل خيوط الضو على خيوط الإنترنت والفيبر باش ما يصيرش تشويش وتبقى الإشارة صافية.",
+      "title": "الثالثة: افصل خيوط الضو على الإنترنت",
+      "anim": [
+        {
+          "type": "rect",
+          "x0": 130,
+          "y0": 460,
+          "x1": 490,
+          "y1": 960,
+          "color": "red",
+          "fill": 0.12,
+          "at": 0.2,
+          "dur": 0.45
+        },
+        {
+          "type": "wire",
+          "points": [
+            [
+              310,
+              520
+            ],
+            [
+              310,
+              790
+            ]
+          ],
+          "color": "red",
+          "width": 12,
+          "flow": true,
+          "at": 0.6,
+          "dur": 0.45
+        },
+        {
+          "type": "text",
+          "s": "COURANT FORT",
+          "x": 310,
+          "y": 850,
+          "size": 34,
+          "color": "red",
+          "bold": true,
+          "at": 1.0,
+          "dur": 0.35
+        },
+        {
+          "type": "text",
+          "s": "230 V",
+          "x": 310,
+          "y": 910,
+          "size": 34,
+          "color": "yellow",
+          "bold": true,
+          "at": 1.25,
+          "dur": 0.3
+        },
+        {
+          "type": "line",
+          "points": [
+            [
+              540,
+              460
+            ],
+            [
+              540,
+              960
+            ]
+          ],
+          "color": "yellow",
+          "width": 6,
+          "dashed": true,
+          "at": 1.5,
+          "dur": 0.35
+        },
+        {
+          "type": "rect",
+          "x0": 590,
+          "y0": 460,
+          "x1": 950,
+          "y1": 960,
+          "color": "green",
+          "fill": 0.12,
+          "at": 1.75,
+          "dur": 0.45
+        },
+        {
+          "type": "wire",
+          "points": [
+            [
+              770,
+              520
+            ],
+            [
+              770,
+              790
+            ]
+          ],
+          "color": "green",
+          "width": 12,
+          "flow": true,
+          "at": 2.1,
+          "dur": 0.45
+        },
+        {
+          "type": "text",
+          "s": "COURANT FAIBLE",
+          "x": 770,
+          "y": 850,
+          "size": 34,
+          "color": "green",
+          "bold": true,
+          "at": 2.4,
+          "dur": 0.35
+        },
+        {
+          "type": "text",
+          "s": "FIBRE / RJ45",
+          "x": 770,
+          "y": 910,
+          "size": 32,
+          "color": "blue",
+          "bold": true,
+          "at": 2.6,
+          "dur": 0.3
+        },
+        {
+          "type": "check",
+          "x": 540,
+          "y": 1140,
+          "size": 72,
+          "at": 2.85,
+          "dur": 0.3
+        }
+      ],
+      "screen": "الثالثة: افصل خيوط الضو على خيوط الإنترنت والـ fibre باش ما يصيرش تشويش وتبقى الإشارة صافية."
+    },
+    {
+      "voice": "تحضير صغير مع الإلكتريسيان قبل ما تسكّر الحيط يعطيك صالون مرتّب ونظيف وبلا تكسير من بعد.",
+      "title": "صالون نظيف بلا تكسير",
+      "anim": [
+        {
+          "type": "rect",
+          "x0": 150,
+          "y0": 460,
+          "x1": 930,
+          "y1": 740,
+          "color": "blue",
+          "fill": 0.12,
+          "at": 0.2,
+          "dur": 0.45
+        },
+        {
+          "type": "text",
+          "s": "INSTALLATION PROPRE",
+          "x": 540,
+          "y": 600,
+          "size": 46,
+          "color": "blue",
+          "bold": true,
+          "at": 0.65,
+          "dur": 0.4
+        },
+        {
+          "type": "rect",
+          "x0": 130,
+          "y0": 820,
+          "x1": 380,
+          "y1": 980,
+          "color": "green",
+          "fill": 0.14,
+          "at": 1.15,
+          "dur": 0.35
+        },
+        {
+          "type": "text",
+          "s": "PASSAGE TV",
+          "x": 255,
+          "y": 900,
+          "size": 34,
+          "color": "green",
+          "bold": true,
+          "at": 1.4,
+          "dur": 0.3
+        },
+        {
+          "type": "rect",
+          "x0": 415,
+          "y0": 820,
+          "x1": 665,
+          "y1": 980,
+          "color": "yellow",
+          "fill": 0.14,
+          "at": 1.7,
+          "dur": 0.35
+        },
+        {
+          "type": "text",
+          "s": "4 PRISES",
+          "x": 540,
+          "y": 900,
+          "size": 34,
+          "color": "yellow",
+          "bold": true,
+          "at": 1.95,
+          "dur": 0.3
+        },
+        {
+          "type": "rect",
+          "x0": 700,
+          "y0": 820,
+          "x1": 950,
+          "y1": 980,
+          "color": "blue",
+          "fill": 0.14,
+          "at": 2.25,
+          "dur": 0.35
+        },
+        {
+          "type": "text",
+          "s": "RJ45 OK",
+          "x": 825,
+          "y": 900,
+          "size": 34,
+          "color": "blue",
+          "bold": true,
+          "at": 2.5,
+          "dur": 0.3
+        },
+        {
+          "type": "check",
+          "x": 540,
+          "y": 1140,
+          "size": 72,
+          "at": 2.8,
+          "dur": 0.3
+        }
+      ],
+      "screen": "تحضير صغير مع الـ électricien قبل ما تسكّر الحيط يعطيك صالون مرتّب ونظيف وبلا تكسير من بعد."
+    }
+  ]
+}

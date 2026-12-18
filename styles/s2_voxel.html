@@ -1,0 +1,37 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+html,body{margin:0;width:432px;height:768px;overflow:hidden;background:linear-gradient(#7ec8ff,#cdeaff 60%);font-family:'Noto Sans Arabic',sans-serif}
+.title{position:absolute;top:60px;width:100%;text-align:center;color:#fff;font-size:36px;font-weight:800;-webkit-text-stroke:3px #2b2b2b;paint-order:stroke}
+.cap{position:absolute;bottom:70px;width:100%;text-align:center;color:#ffd400;font-size:40px;font-weight:800;-webkit-text-stroke:2px #000;paint-order:stroke}
+.tag{position:absolute;top:16px;left:16px;color:#2b4a66;font:12px monospace}
+</style></head><body><div id="wrap" style="width:540px;height:960px;position:relative;transform:scale(.8);transform-origin:0 0">
+<div class="tag">STYLE 2 · 3D voxel / Minecraft-like (remotion-3d-explainer)</div>
+<div class="title">طابلو الضو: وين تحطّو؟</div>
+<svg id="s" width="540" height="960" style="position:absolute;top:0;left:0"></svg>
+<div class="cap">قريب من باب الدار</div>
+<script>
+const s=document.getElementById('s'),N='http://www.w3.org/2000/svg';
+const T=26; // tile half-width
+function cube(gx,gy,gz,top,left,right){
+  const ox=270+(gx-gy)*T, oy=560+(gx+gy)*T/2 - gz*T;
+  const p=(pts,c)=>{const e=document.createElementNS(N,'polygon');e.setAttribute('points',pts);e.setAttribute('fill',c);e.setAttribute('stroke','rgba(0,0,0,.25)');s.appendChild(e)};
+  p(`${ox},${oy-T} ${ox+T},${oy-T/2} ${ox},${oy} ${ox-T},${oy-T/2}`,top);
+  p(`${ox-T},${oy-T/2} ${ox},${oy} ${ox},${oy+T} ${ox-T},${oy+T/2}`,left);
+  p(`${ox+T},${oy-T/2} ${ox},${oy} ${ox},${oy+T} ${ox+T},${oy+T/2}`,right);
+}
+const blocks=[];
+for(let x=0;x<6;x++)for(let y=0;y<6;y++)blocks.push([x,y,0,'#7bc043','#5a8f2e','#4a7a24']);
+for(let z=1;z<6;z++)for(let x=0;x<6;x++)blocks.push([x,0,z,'#e8dcc4','#cfc2a8','#bdb093']); // back wall
+for(let z=1;z<6;z++)for(let y=1;y<6;y++)blocks.push([0,y,z,'#efe6d2','#d8ccb3','#c4b79c']); // left wall
+// door (dark) on left wall
+for(let z=1;z<4;z++)blocks.push([0,3,z,'#8b5a2b','#6e4420','#5c3819']);
+// panel blocks next to door
+blocks.push([0,2,3,'#9aa3ad','#7c858f','#6a727b']);
+blocks.push([0,2,4,'#9aa3ad','#7c858f','#6a727b']);
+// breaker accents
+blocks.push([1,2,3.0,'#ffd400','#e0b800','#c9a400']);
+blocks.sort((a,b)=>(a[0]+a[1])-(b[0]+b[1])||a[2]-b[2]);
+blocks.forEach(b=>cube(...b));
+// check mark bubble
+const g=document.createElementNS(N,'g');g.innerHTML='<circle cx="150" cy="300" r="34" fill="#2ecc71" stroke="#145a32" stroke-width="5"/><path d="M134 300 l12 12 l22 -24" stroke="#fff" stroke-width="8" fill="none" stroke-linecap="square"/>';s.appendChild(g);
+</script>
+</div></body></html>

@@ -1,0 +1,30 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+html,body{margin:0;width:432px;height:768px;overflow:hidden;background:#141414;font-family:'Noto Sans Arabic',sans-serif}
+.title{position:absolute;top:60px;width:100%;text-align:center;color:#e8e8e8;font-size:34px;font-weight:700}
+.cap{position:absolute;bottom:70px;width:100%;text-align:center;color:#ffd400;font-size:40px;font-weight:800;-webkit-text-stroke:2px #000;paint-order:stroke}
+.tag{position:absolute;top:16px;left:16px;color:#666;font:12px monospace}
+</style></head><body><div id="wrap" style="width:540px;height:960px;position:relative;transform:scale(.8);transform-origin:0 0">
+<div class="tag">STYLE 1 · 3Blue1Brown-like (narrated-explainer-video)</div>
+<div class="title">الديفرنسيال يحسّ بالتيار</div>
+<svg width="540" height="960" style="position:absolute;top:0;left:0">
+<defs><filter id="g"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<marker id="ar" markerWidth="10" markerHeight="10" refX="6" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6" fill="#ffd400"/></marker></defs>
+<!-- panel -->
+<rect x="170" y="200" width="200" height="250" rx="14" fill="none" stroke="#58c4dd" stroke-width="3" filter="url(#g)"/>
+<rect x="200" y="250" width="40" height="80" rx="6" fill="none" stroke="#58c4dd" stroke-width="3"/>
+<rect x="250" y="250" width="40" height="80" rx="6" fill="none" stroke="#58c4dd" stroke-width="3"/>
+<rect x="300" y="250" width="40" height="80" rx="6" fill="#83c167" fill-opacity=".25" stroke="#83c167" stroke-width="3" filter="url(#g)"/>
+<text x="320" y="360" fill="#83c167" font-family="serif" font-style="italic" font-size="22" text-anchor="middle">RCD</text>
+<!-- wires -->
+<path d="M220 450 L220 560 L110 560 L110 700" stroke="#fc6255" stroke-width="4" fill="none" filter="url(#g)"/>
+<path d="M320 450 L320 560 L430 560 L430 700" stroke="#58c4dd" stroke-width="4" fill="none" filter="url(#g)"/>
+<!-- current dots -->
+<g fill="#ffd400" filter="url(#g)"><circle cx="220" cy="500" r="6"/><circle cx="180" cy="560" r="6"/><circle cx="110" cy="620" r="6"/><circle cx="430" cy="600" r="6"/><circle cx="380" cy="560" r="6"/></g>
+<path d="M150 590 L150 650" stroke="#ffd400" stroke-width="3" marker-end="url(#ar)"/>
+<path d="M390 650 L390 590" stroke="#ffd400" stroke-width="3" marker-end="url(#ar)"/>
+<text x="110" y="740" fill="#fc6255" font-family="serif" font-style="italic" font-size="30" text-anchor="middle">I₁</text>
+<text x="430" y="740" fill="#58c4dd" font-family="serif" font-style="italic" font-size="30" text-anchor="middle">I₂</text>
+<text x="270" y="760" fill="#e8e8e8" font-family="serif" font-style="italic" font-size="34" text-anchor="middle">I₁ − I₂ &gt; 30 mA</text>
+</svg>
+<div class="cap">يقصّ الضو قبل ما يضرّك</div>
+</div></body></html>

@@ -1,0 +1,608 @@
+{
+  "name": "kuzina_khotout",
+  "topic": "الكوجينة: الخطوط اللي لازمها (plaque, four, frigo)",
+  "caption": "الكوجينة: 3 lignes لازم تعرفهم قبل الـ installation ⚡\n\nتحب استشارة محترفة؟ كلّم محمد على 55 39 03 51 ولا ابعثلنا في الإنبوكس.",
+  "hashtags": [
+    "#كهرباء",
+    "#تونس",
+    "#كوجينة",
+    "#electricite",
+    "#tunisie"
+  ],
+  "scenes": [
+    {
+      "hook": true,
+      "hook_style": "stop_doing",
+      "voice": "حَبِّسْ! بَرْشَا نَاسْ يَغْلْطُو فِي installation الكُوجِينَة.",
+      "hook_text": "حبس! ما تعملش هكا",
+      "anim": [
+        {
+          "type": "spark_burst",
+          "cx": 540,
+          "cy": 700,
+          "r": 320,
+          "at": 0.0,
+          "dur": 0.45
+        },
+        {
+          "type": "stop",
+          "x": 540,
+          "y": 700,
+          "size": 240,
+          "at": 0.0,
+          "dur": 0.3,
+          "zoom_punch": 1.6,
+          "shake": 0.5
+        },
+        {
+          "type": "icon",
+          "name": "sink",
+          "x": 540,
+          "y": 1120,
+          "size": 75,
+          "color": "grey",
+          "at": 0.25
+        },
+        {
+          "type": "cross",
+          "x": 540,
+          "y": 1120,
+          "size": 80,
+          "at": 0.4,
+          "dur": 0.25
+        },
+        {
+          "type": "flash",
+          "at": 0.0,
+          "dur": 0.3,
+          "peak": 0.7
+        }
+      ],
+      "sfx": "cinematic_hit",
+      "anim_seconds": 4,
+      "duration": 2.0,
+      "hook_i18n": {
+        "hook_text": {
+          "derja": "حبس! ما تعملش هكا",
+          "msa": "توقّف! لا تفعل هذا"
+        },
+        "voice": {
+          "derja": "حَبِّسْ! بَرْشَا نَاسْ يَغْلْطُو فِي installation الكُوجِينَة.",
+          "msa": "تَوَقَّفْ! كَثِيرُونَ يُخْطِئُونَ فِي المَطْبَخِ."
+        }
+      }
+    },
+    {
+      "voice": "الكُوجِينَة فِيهَا أَكْبَرْ الأَجْهِزَة فِي الدَّارْ. ثْلَاثَة lignes لَازِمْ تَعْرِفْهُمْ قْبَلْ الـ installation.",
+      "title": "الكوجينة: 3 lignes",
+      "anim": [
+        {
+          "type": "panel",
+          "x0": 130,
+          "y0": 540,
+          "x1": 430,
+          "y1": 960,
+          "rows": 2,
+          "cols": 3,
+          "filled": 6,
+          "at": 0.2,
+          "dur": 0.7
+        },
+        {
+          "type": "wire",
+          "points": [
+            [
+              430,
+              620
+            ],
+            [
+              580,
+              620
+            ],
+            [
+              580,
+              560
+            ],
+            [
+              720,
+              560
+            ]
+          ],
+          "color": "red",
+          "flow": true,
+          "at": 0.9,
+          "dur": 0.5
+        },
+        {
+          "type": "icon",
+          "name": "plate",
+          "x": 820,
+          "y": 560,
+          "size": 75,
+          "color": "red",
+          "at": 1.1,
+          "dur": 0.4
+        },
+        {
+          "type": "wire",
+          "points": [
+            [
+              430,
+              750
+            ],
+            [
+              720,
+              750
+            ]
+          ],
+          "color": "yellow",
+          "flow": true,
+          "at": 1.4,
+          "dur": 0.5
+        },
+        {
+          "type": "icon",
+          "name": "washer",
+          "x": 820,
+          "y": 760,
+          "size": 75,
+          "color": "blue",
+          "at": 1.6,
+          "dur": 0.4
+        },
+        {
+          "type": "wire",
+          "points": [
+            [
+              430,
+              880
+            ],
+            [
+              580,
+              880
+            ],
+            [
+              580,
+              960
+            ],
+            [
+              720,
+              960
+            ]
+          ],
+          "color": "green",
+          "flow": true,
+          "at": 1.9,
+          "dur": 0.5
+        },
+        {
+          "type": "icon",
+          "name": "cupboard",
+          "x": 820,
+          "y": 960,
+          "size": 70,
+          "color": "green",
+          "at": 2.1,
+          "dur": 0.4
+        },
+        {
+          "type": "big",
+          "s": "3",
+          "x": 540,
+          "y": 1180,
+          "size": 120,
+          "color": "yellow",
+          "at": 2.5,
+          "dur": 0.4
+        }
+      ]
+    },
+    {
+      "voice": "الأُولَى: الـ plaque مْتَاعْ التَّطْيِيبْ. لَازِمْهَا ligne وَحْدْهَا، câble سِتَّة millimètres، وَdisjoncteur اثْنِينْ وَثْلَاثِينْ ampères.",
+      "title": "الأولى: ligne الـ plaque",
+      "anim": [
+        {
+          "type": "icon",
+          "name": "breaker",
+          "x": 240,
+          "y": 680,
+          "color": "blue",
+          "scale": 1.2,
+          "at": 0.2,
+          "dur": 0.5
+        },
+        {
+          "type": "text",
+          "s": "32 A",
+          "x": 240,
+          "y": 840,
+          "size": 64,
+          "color": "yellow",
+          "bold": true,
+          "at": 0.7,
+          "dur": 0.4
+        },
+        {
+          "type": "wire",
+          "points": [
+            [
+              310,
+              680
+            ],
+            [
+              660,
+              680
+            ]
+          ],
+          "color": "copper",
+          "width": 12,
+          "flow": true,
+          "at": 1.1,
+          "dur": 0.7
+        },
+        {
+          "type": "text",
+          "s": "6 mm²",
+          "x": 490,
+          "y": 620,
+          "size": 60,
+          "color": "copper",
+          "bold": true,
+          "at": 1.5,
+          "dur": 0.4
+        },
+        {
+          "type": "icon",
+          "name": "plate",
+          "x": 800,
+          "y": 680,
+          "size": 115,
+          "color": "red",
+          "at": 1.8,
+          "dur": 0.5
+        },
+        {
+          "type": "text",
+          "s": "PLAQUE",
+          "x": 800,
+          "y": 840,
+          "size": 46,
+          "color": "white",
+          "at": 2.1,
+          "dur": 0.3
+        },
+        {
+          "type": "check",
+          "x": 540,
+          "y": 1080,
+          "size": 65,
+          "at": 2.5,
+          "dur": 0.4
+        }
+      ]
+    },
+    {
+      "voice": "الثَّانْيَة: الـ machine à laver وَالـ four. كُلّ وَحْدَة فِي ligne وَحْدْهَا، câble اثْنِينْ وَنُصّ، وَdisjoncteur عِشْرِينْ ampères.",
+      "title": "الثانية: machine à laver و four",
+      "anim": [
+        {
+          "type": "icon",
+          "name": "breaker",
+          "x": 220,
+          "y": 600,
+          "color": "blue",
+          "at": 0.2,
+          "dur": 0.4
+        },
+        {
+          "type": "text",
+          "s": "20 A",
+          "x": 220,
+          "y": 720,
+          "size": 52,
+          "color": "yellow",
+          "bold": true,
+          "at": 0.5,
+          "dur": 0.3
+        },
+        {
+          "type": "wire",
+          "points": [
+            [
+              280,
+              600
+            ],
+            [
+              670,
+              600
+            ]
+          ],
+          "color": "yellow",
+          "flow": true,
+          "at": 0.8,
+          "dur": 0.5
+        },
+        {
+          "type": "text",
+          "s": "2.5 mm²",
+          "x": 480,
+          "y": 555,
+          "size": 48,
+          "color": "copper",
+          "at": 1.0,
+          "dur": 0.3
+        },
+        {
+          "type": "icon",
+          "name": "washer",
+          "x": 800,
+          "y": 600,
+          "size": 95,
+          "color": "blue",
+          "at": 1.2,
+          "dur": 0.4
+        },
+        {
+          "type": "text",
+          "s": "LAVE-LINGE",
+          "x": 800,
+          "y": 745,
+          "size": 34,
+          "color": "white",
+          "at": 1.4,
+          "dur": 0.3
+        },
+        {
+          "type": "icon",
+          "name": "breaker",
+          "x": 220,
+          "y": 940,
+          "color": "blue",
+          "at": 1.6,
+          "dur": 0.4
+        },
+        {
+          "type": "text",
+          "s": "20 A",
+          "x": 220,
+          "y": 1060,
+          "size": 52,
+          "color": "yellow",
+          "bold": true,
+          "at": 1.8,
+          "dur": 0.3
+        },
+        {
+          "type": "wire",
+          "points": [
+            [
+              280,
+              940
+            ],
+            [
+              670,
+              940
+            ]
+          ],
+          "color": "yellow",
+          "flow": true,
+          "at": 2.0,
+          "dur": 0.5
+        },
+        {
+          "type": "text",
+          "s": "2.5 mm²",
+          "x": 480,
+          "y": 895,
+          "size": 48,
+          "color": "copper",
+          "at": 2.2,
+          "dur": 0.3
+        },
+        {
+          "type": "rect",
+          "x0": 715,
+          "y0": 850,
+          "x1": 885,
+          "y1": 1030,
+          "color": "red",
+          "fill": 0.12,
+          "at": 2.4,
+          "dur": 0.4
+        },
+        {
+          "type": "rect",
+          "x0": 745,
+          "y0": 905,
+          "x1": 855,
+          "y1": 995,
+          "color": "yellow",
+          "fill": 0.15,
+          "at": 2.5,
+          "dur": 0.3
+        },
+        {
+          "type": "text",
+          "s": "FOUR",
+          "x": 800,
+          "y": 1085,
+          "size": 42,
+          "color": "white",
+          "at": 2.6,
+          "dur": 0.3
+        },
+        {
+          "type": "check",
+          "x": 540,
+          "y": 1185,
+          "size": 52,
+          "at": 2.8,
+          "dur": 0.3
+        }
+      ]
+    },
+    {
+      "voice": "الثَّالْثَة: الـ frigo عَلَى ligne وَحْدُو. هَكَّا كَانْ طَاحْ disjoncteur آخِرْ، المَاكْلَة مَا تِفْسِدِشْ.",
+      "title": "الثالثة: ligne الـ frigo",
+      "anim": [
+        {
+          "type": "icon",
+          "name": "breaker_off",
+          "x": 240,
+          "y": 560,
+          "color": "red",
+          "at": 0.2,
+          "dur": 0.4
+        },
+        {
+          "type": "line",
+          "points": [
+            [
+              300,
+              560
+            ],
+            [
+              570,
+              560
+            ]
+          ],
+          "color": "grey",
+          "dashed": true,
+          "at": 0.6,
+          "dur": 0.4
+        },
+        {
+          "type": "text",
+          "s": "ARRÊT",
+          "x": 700,
+          "y": 575,
+          "size": 44,
+          "color": "red",
+          "bold": true,
+          "at": 0.9,
+          "dur": 0.3
+        },
+        {
+          "type": "cross",
+          "x": 875,
+          "y": 560,
+          "size": 45,
+          "at": 1.1,
+          "dur": 0.3
+        },
+        {
+          "type": "icon",
+          "name": "breaker",
+          "x": 240,
+          "y": 900,
+          "color": "green",
+          "scale": 1.2,
+          "at": 1.4,
+          "dur": 0.4
+        },
+        {
+          "type": "wire",
+          "points": [
+            [
+              310,
+              900
+            ],
+            [
+              660,
+              900
+            ]
+          ],
+          "color": "green",
+          "flow": true,
+          "at": 1.7,
+          "dur": 0.6
+        },
+        {
+          "type": "rect",
+          "x0": 700,
+          "y0": 730,
+          "x1": 900,
+          "y1": 1070,
+          "color": "blue",
+          "fill": 0.14,
+          "radius": 18,
+          "at": 2.0,
+          "dur": 0.5
+        },
+        {
+          "type": "line",
+          "points": [
+            [
+              700,
+              860
+            ],
+            [
+              900,
+              860
+            ]
+          ],
+          "color": "blue",
+          "width": 5,
+          "at": 2.3,
+          "dur": 0.3
+        },
+        {
+          "type": "text",
+          "s": "FRIGO",
+          "x": 800,
+          "y": 1130,
+          "size": 46,
+          "color": "white",
+          "at": 2.4,
+          "dur": 0.3
+        },
+        {
+          "type": "text",
+          "s": "MARCHE",
+          "x": 490,
+          "y": 845,
+          "size": 48,
+          "color": "green",
+          "bold": true,
+          "at": 2.6,
+          "dur": 0.3
+        },
+        {
+          "type": "check",
+          "x": 490,
+          "y": 1010,
+          "size": 52,
+          "at": 2.8,
+          "dur": 0.3
+        }
+      ]
+    },
+    {
+      "voice": "مَا تْحُطِّشْ كُلّ شَيّ عَلَى ligne وَحْدَة. خَطِّطْ tableau الكُوجِينَة مْلِيحْ وَعَيِّطْ لـ électricien.",
+      "title": "خطّط الـ tableau مليح",
+      "anim": [
+        {
+          "type": "split_compare",
+          "x0": 100,
+          "y0": 460,
+          "x1": 980,
+          "y1": 1180,
+          "left_label": "1 LIGNE",
+          "right_label": "3 LIGNES",
+          "left_icon": {
+            "name": "multiplug",
+            "scale": 1.0
+          },
+          "right_icon": {
+            "name": "breaker",
+            "color": "green",
+            "scale": 1.5
+          },
+          "label_size": 56,
+          "at": 0.2,
+          "dur": 0.9
+        }
+      ]
+    }
+  ]
+}

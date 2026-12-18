@@ -1,0 +1,46 @@
+{
+  "name": "climatiseur_3b1b",
+  "caption": "قبل ما تركّب الـ climatiseur: 3 حاجات ⚡\n\nتحب استشارة محترفة؟ كلّم محمد على 55 39 03 51 ولا ابعثلنا في الإنبوكس.",
+  "hashtags": [
+    "#كهرباء",
+    "#تونس",
+    "#electricite",
+    "#tunisie"
+  ],
+  "music": "",
+  "captions": {
+    "margin_v": 420
+  },
+  "card_bg": "0x131314",
+  "scenes": [
+    {
+      "voice": "قْبَلْ مَا تْرَكِّبْ الـ climatiseur، ثْلَاثَة حَاجَاتْ لَازِمْ تَعْرِفْهُمْ.",
+      "clip": "topics_3b1b/c_hook.mp4",
+      "zoom": 1.0,
+      "title": "الـ climatiseur: 3 حاجات"
+    },
+    {
+      "voice": "الأُولَى: ligne وَحْدْهَا. مَا تْزِيدُوشْ عَلَى ligne الـ prises، يْـ charger وَيْطَيَّحْ الضَّوّ.",
+      "clip": "topics_3b1b/c_line.mp4",
+      "zoom": 1.0,
+      "title": "الأولى: ligne وحدها"
+    },
+    {
+      "voice": "الثَّانْيَة: disjoncteur وَحْدُو، عَلَى قَدّ القُوَّة مْتَاعْ الـ climatiseur.",
+      "clip": "topics_3b1b/c_breaker.mp4",
+      "zoom": 1.0,
+      "title": "الثانية: الـ disjoncteur"
+    },
+    {
+      "voice": "الثَّالْثَة: câble اثْنِينْ وَنُصّ عَلَى الأَقَلّ، وَإِذَا الـ climatiseur كْبِيرْ، أَكْثَرْ.",
+      "clip": "topics_3b1b/c_gauge.mp4",
+      "zoom": 1.0,
+      "title": "الثالثة: الـ câble"
+    },
+    {
+      "voice": "هَكَّا يْبَرَّدْ دَارِكْ فِي الصِّيفْ، بْلَا مَا يْطَيَّحْ الضَّوّ.",
+      "clip": "topics_3b1b/c_end.mp4",
+      "zoom": 1.0
+    }
+  ]
+}

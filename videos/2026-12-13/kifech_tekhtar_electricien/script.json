@@ -1,0 +1,592 @@
+{
+  "name": "kifech_tekhtar_electricien",
+  "style": "swiss-poster",
+  "topic": "كيفاش تختار الـ électricien",
+  "caption": "قبل ما تبدا خدمة الضو في دارك، 3 أسئلة لازم تسألهم للـ électricien باش تضمن خدمة نظيفة ⚡\n\nتحب استشارة محترفة؟ كلّم محمد على 55 39 03 51 ولا ابعثلنا في الإنبوكس.",
+  "hashtags": [
+    "#كهرباء",
+    "#تونس",
+    "#بناء",
+    "#electricite",
+    "#tunisie"
+  ],
+  "scenes": [
+    {
+      "hook": true,
+      "hook_style": "pattern_interrupt",
+      "voice": "قبل ما تعطيه المفتاح، اسألو هالسؤال.",
+      "hook_text": "إلكتريسيان ولا مغامر؟",
+      "anim": [
+        {
+          "type": "icon",
+          "name": "breaker",
+          "x": 540,
+          "y": 1020,
+          "color": "red",
+          "at": 0.0,
+          "scale": 1.1714285714285715,
+          "zoom_punch": 1.45,
+          "shake": 0.5,
+          "anchor": [
+            540,
+            1020
+          ]
+        },
+        {
+          "type": "cross",
+          "x": 540,
+          "y": 1020,
+          "size": 95,
+          "at": 0.25,
+          "dur": 0.22,
+          "zoom_punch": 1.5
+        },
+        {
+          "type": "rgb_split",
+          "x": 540,
+          "y": 640,
+          "text": "STOP !",
+          "size": 124,
+          "dx": 16,
+          "dy": 4,
+          "at": 0.0,
+          "dur": 0.45,
+          "color": "white",
+          "box": true,
+          "icon": null,
+          "hold": true
+        },
+        {
+          "type": "freeze_frame",
+          "at": 0.25,
+          "dur": 0.35,
+          "label": "PAUSE",
+          "badge": "REC",
+          "color": "red",
+          "dim": 0.32,
+          "x0": 80,
+          "y0": 380,
+          "x1": 1000,
+          "y1": 1280,
+          "scratch": true,
+          "hold_dur": null
+        },
+        {
+          "type": "glitch",
+          "at": 0.0,
+          "dur": 0.42,
+          "intensity": 0.9,
+          "color": "yellow",
+          "bars": 12,
+          "x0": 80,
+          "y0": 380,
+          "x1": 1000,
+          "y1": 1280,
+          "every": null
+        }
+      ],
+      "sfx": "glitch",
+      "anim_seconds": 4,
+      "duration": 2.0,
+      "hook_i18n": {
+        "hook_text": {
+          "derja": "إلكتريسيان ولا مغامر؟",
+          "msa": "توقّف! اسأل قبل أن تبدأ"
+        },
+        "voice": {
+          "derja": "قبل ما تعطيه المفتاح، اسألو هالسؤال.",
+          "msa": "تَوَقَّفْ! اسْأَلِ الـ électricien قَبْلَ البَدْءِ."
+        }
+      }
+    },
+    {
+      "voice": "قْبَلْ مَا تْسَلَّمْ دَارِكْ لـ électricien، اسْأْلُو هَاذُمْ ثْلَاثَة أَسْئِلَة بَاشْ تِضْمِنْ خِدْمَة نْضِيفَة وَآمْنَة.",
+      "title": "كيفاش تختار الـ électricien",
+      "anim": [
+        {
+          "type": "icon",
+          "name": "person",
+          "x": 320,
+          "y": 720,
+          "size": 120,
+          "color": "blue",
+          "at": 0.2,
+          "dur": 0.5
+        },
+        {
+          "type": "rect",
+          "x0": 510,
+          "y0": 500,
+          "x1": 920,
+          "y1": 920,
+          "color": "red",
+          "fill": 0.1,
+          "at": 0.6,
+          "dur": 0.5
+        },
+        {
+          "type": "text",
+          "s": "1. SCHÉMA",
+          "x": 715,
+          "y": 605,
+          "size": 40,
+          "color": "white",
+          "bold": true,
+          "at": 1.0,
+          "dur": 0.3
+        },
+        {
+          "type": "text",
+          "s": "2. MESURE",
+          "x": 715,
+          "y": 725,
+          "size": 40,
+          "color": "white",
+          "bold": true,
+          "at": 1.4,
+          "dur": 0.3
+        },
+        {
+          "type": "text",
+          "s": "3. NORME",
+          "x": 715,
+          "y": 845,
+          "size": 40,
+          "color": "white",
+          "bold": true,
+          "at": 1.8,
+          "dur": 0.3
+        },
+        {
+          "type": "big",
+          "s": "3",
+          "x": 540,
+          "y": 1140,
+          "size": 120,
+          "color": "red",
+          "at": 2.3,
+          "dur": 0.4
+        }
+      ]
+    },
+    {
+      "voice": "الأُولَى: تَعْمِلِّي schéma وَاضِحْ وَتْسَمِّي كُلّ disjoncteur فِي الـ tableau؟ الصَّنَايْعِي البَاهِي دِيمَا يْخَلِّي plan مْنَظَّمْ.",
+      "title": "الأولى: schéma متاع الـ tableau",
+      "anim": [
+        {
+          "type": "rect",
+          "x0": 120,
+          "y0": 490,
+          "x1": 500,
+          "y1": 900,
+          "color": "blue",
+          "fill": 0.1,
+          "at": 0.2,
+          "dur": 0.5
+        },
+        {
+          "type": "line",
+          "points": [
+            [
+              170,
+              590
+            ],
+            [
+              450,
+              590
+            ]
+          ],
+          "color": "blue",
+          "width": 5,
+          "at": 0.6,
+          "dur": 0.3
+        },
+        {
+          "type": "line",
+          "points": [
+            [
+              170,
+              695
+            ],
+            [
+              450,
+              695
+            ]
+          ],
+          "color": "red",
+          "width": 5,
+          "at": 0.8,
+          "dur": 0.3
+        },
+        {
+          "type": "line",
+          "points": [
+            [
+              170,
+              800
+            ],
+            [
+              450,
+              800
+            ]
+          ],
+          "color": "green",
+          "width": 5,
+          "at": 1.0,
+          "dur": 0.3
+        },
+        {
+          "type": "text",
+          "s": "SCHÉMA",
+          "x": 310,
+          "y": 970,
+          "size": 44,
+          "color": "blue",
+          "bold": true,
+          "at": 1.2,
+          "dur": 0.3
+        },
+        {
+          "type": "wire",
+          "points": [
+            [
+              500,
+              695
+            ],
+            [
+              590,
+              695
+            ]
+          ],
+          "color": "red",
+          "width": 8,
+          "flow": true,
+          "at": 1.5,
+          "dur": 0.4
+        },
+        {
+          "type": "panel",
+          "x0": 590,
+          "y0": 520,
+          "x1": 950,
+          "y1": 870,
+          "rows": 2,
+          "cols": 4,
+          "filled": 7,
+          "highlight": 3,
+          "at": 1.8,
+          "dur": 0.5
+        },
+        {
+          "type": "text",
+          "s": "TABLEAU",
+          "x": 770,
+          "y": 970,
+          "size": 44,
+          "color": "red",
+          "bold": true,
+          "at": 2.3,
+          "dur": 0.3
+        },
+        {
+          "type": "check",
+          "x": 540,
+          "y": 1125,
+          "size": 62,
+          "at": 2.7,
+          "dur": 0.3
+        }
+      ]
+    },
+    {
+      "voice": "الثَّانْيَة: تْقِيسْ الـ terre بِالـ telluromètre وَتْجَرَّبْ كُلّ ligne؟ التَّجْرْبَة الصّْحِيحَة هِيَ اللِّي تِضْمِنْ الأَمَانْ.",
+      "title": "الثانية: قياس الـ terre و الـ test",
+      "anim": [
+        {
+          "type": "rect",
+          "x0": 150,
+          "y0": 480,
+          "x1": 570,
+          "y1": 880,
+          "color": "blue",
+          "fill": 0.1,
+          "at": 0.2,
+          "dur": 0.5
+        },
+        {
+          "type": "rect",
+          "x0": 210,
+          "y0": 540,
+          "x1": 510,
+          "y1": 670,
+          "color": "green",
+          "fill": 0.16,
+          "at": 0.6,
+          "dur": 0.4
+        },
+        {
+          "type": "text",
+          "s": "TERRE OK",
+          "x": 360,
+          "y": 625,
+          "size": 42,
+          "color": "green",
+          "bold": true,
+          "at": 0.9,
+          "dur": 0.3
+        },
+        {
+          "type": "text",
+          "s": "TELLUROMÈTRE",
+          "x": 360,
+          "y": 800,
+          "size": 34,
+          "color": "white",
+          "bold": true,
+          "at": 1.2,
+          "dur": 0.3
+        },
+        {
+          "type": "wire",
+          "points": [
+            [
+              570,
+              680
+            ],
+            [
+              790,
+              680
+            ],
+            [
+              790,
+              810
+            ]
+          ],
+          "color": "green",
+          "width": 10,
+          "earth": true,
+          "flow": true,
+          "at": 1.5,
+          "dur": 0.5
+        },
+        {
+          "type": "icon",
+          "name": "ground",
+          "x": 790,
+          "y": 890,
+          "color": "green",
+          "scale": 1.35,
+          "at": 1.9,
+          "dur": 0.4
+        },
+        {
+          "type": "pulse",
+          "cx": 790,
+          "cy": 890,
+          "color": "green",
+          "at": 2.3
+        },
+        {
+          "type": "check",
+          "x": 540,
+          "y": 1125,
+          "size": 62,
+          "at": 2.6,
+          "dur": 0.3
+        }
+      ]
+    },
+    {
+      "voice": "الثَّالْثَة: شْنُوَّة نُوعْ الـ câbles وَالـ disjoncteurs؟ لَازِمْ نْحَاسْ صَافِي وَقِطَعْ مْعْتَمْدَة تِحْتَرِمْ الـ norme.",
+      "title": "الثالثة: câbles و disjoncteurs بالـ norme",
+      "anim": [
+        {
+          "type": "rect",
+          "x0": 120,
+          "y0": 500,
+          "x1": 500,
+          "y1": 900,
+          "color": "copper",
+          "fill": 0.12,
+          "at": 0.2,
+          "dur": 0.5
+        },
+        {
+          "type": "circle",
+          "cx": 310,
+          "cy": 670,
+          "r": 85,
+          "color": "copper",
+          "fill": 0.25,
+          "width": 8,
+          "at": 0.6,
+          "dur": 0.4
+        },
+        {
+          "type": "text",
+          "s": "CUIVRE",
+          "x": 310,
+          "y": 830,
+          "size": 44,
+          "color": "copper",
+          "bold": true,
+          "at": 1.0,
+          "dur": 0.3
+        },
+        {
+          "type": "rect",
+          "x0": 580,
+          "y0": 500,
+          "x1": 960,
+          "y1": 900,
+          "color": "green",
+          "fill": 0.12,
+          "at": 1.4,
+          "dur": 0.5
+        },
+        {
+          "type": "icon",
+          "name": "breaker",
+          "x": 770,
+          "y": 665,
+          "color": "green",
+          "scale": 1.35,
+          "at": 1.8,
+          "dur": 0.4
+        },
+        {
+          "type": "text",
+          "s": "NF C 15-100",
+          "x": 770,
+          "y": 830,
+          "size": 38,
+          "color": "green",
+          "bold": true,
+          "at": 2.2,
+          "dur": 0.3
+        },
+        {
+          "type": "text",
+          "s": "MATÉRIEL CERTIFIÉ",
+          "x": 540,
+          "y": 1005,
+          "size": 42,
+          "color": "white",
+          "bold": true,
+          "at": 2.5,
+          "dur": 0.3
+        },
+        {
+          "type": "check",
+          "x": 540,
+          "y": 1125,
+          "size": 60,
+          "at": 2.7,
+          "dur": 0.3
+        }
+      ]
+    },
+    {
+      "voice": "الرّْخِيصْ فِي الكَهْرْبَاء يْكَلَّفْ غَالِي بَعْدْ. اخْتَارْ électricien يِخْدِمْ بِالـ norme وَيَعْطِيكْ ضَمَانْ.",
+      "title": "اختار الجودة و الأمان",
+      "anim": [
+        {
+          "type": "rect",
+          "x0": 230,
+          "y0": 480,
+          "x1": 850,
+          "y1": 650,
+          "color": "red",
+          "fill": 0.14,
+          "at": 0.2,
+          "dur": 0.5
+        },
+        {
+          "type": "text",
+          "s": "QUALITÉ + NORME",
+          "x": 540,
+          "y": 585,
+          "size": 46,
+          "color": "white",
+          "bold": true,
+          "at": 0.6,
+          "dur": 0.3
+        },
+        {
+          "type": "rect",
+          "x0": 120,
+          "y0": 770,
+          "x1": 360,
+          "y1": 910,
+          "color": "blue",
+          "fill": 0.14,
+          "at": 1.0,
+          "dur": 0.4
+        },
+        {
+          "type": "text",
+          "s": "SCHÉMA",
+          "x": 240,
+          "y": 855,
+          "size": 36,
+          "color": "white",
+          "bold": true,
+          "at": 1.1,
+          "dur": 0.3
+        },
+        {
+          "type": "rect",
+          "x0": 420,
+          "y0": 770,
+          "x1": 660,
+          "y1": 910,
+          "color": "green",
+          "fill": 0.14,
+          "at": 1.4,
+          "dur": 0.4
+        },
+        {
+          "type": "text",
+          "s": "MESURE",
+          "x": 540,
+          "y": 855,
+          "size": 36,
+          "color": "white",
+          "bold": true,
+          "at": 1.5,
+          "dur": 0.3
+        },
+        {
+          "type": "rect",
+          "x0": 720,
+          "y0": 770,
+          "x1": 960,
+          "y1": 910,
+          "color": "red",
+          "fill": 0.14,
+          "at": 1.8,
+          "dur": 0.4
+        },
+        {
+          "type": "text",
+          "s": "GARANTIE",
+          "x": 840,
+          "y": 855,
+          "size": 34,
+          "color": "white",
+          "bold": true,
+          "at": 1.9,
+          "dur": 0.3
+        },
+        {
+          "type": "check",
+          "x": 540,
+          "y": 1105,
+          "size": 68,
+          "at": 2.4,
+          "dur": 0.4
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+# Secrets and local config (NEVER commit)
+config.json
+.env
+*.env
+secrets.env
+tiktok_token.json
+
+# Generated results: final shorts, carousels, audio, clips, photos, previews, covers
+output/
+videos/**/work/
+videos/**/clips/
+videos/**/frames/
+videos/**/photos/
+videos/**/preview/
+videos/**/preview*.png
+videos/**/cover*.png
+videos/**/*_cover*.png
+videos/**/*.mp4
+videos/**/*.wav
+videos/**/*.mp3
+videos/**/tiktok*.json
+videos/**/hooks.json
+videos/**/timeline*.json
+videos/**/voice_in/
+
+# Downloaded/local media, trends cache, and generated outro voice
+library/
+inspire/*/
+voice_tests/
+trends/
+assets/outro_voice*
+assets/outro_raw*
+*.mp4
+*.wav
+*.mp3
+
+# Python & OS caches
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+.pytest_cache/
+.DS_Store

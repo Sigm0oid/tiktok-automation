@@ -1,0 +1,654 @@
+{
+  "name": "portail_interphone_gaine",
+  "style": "screencast-zoom",
+  "topic": "الـ portail automatique و الـ visiophone: 3 قواعد قبل الحفر",
+  "caption": "تجهّز في الـ portail automatique و الـ visiophone؟ 3 قواعد لازم تطبّقهم قبل ما تحفر القاع ⚡\n\nتحب استشارة محترفة؟ كلّم محمد على 55 39 03 51 ولا ابعثلنا في الإنبوكس.",
+  "hashtags": [
+    "#كهرباء",
+    "#تونس",
+    "#بناء",
+    "#electricite",
+    "#tunisie"
+  ],
+  "scenes": [
+    {
+      "hook": true,
+      "hook_style": "pattern_interrupt",
+      "voice": "تحفر توّا، و تكسّر غدوة؟ حطّ الغين!",
+      "hook_text": "تحفر توّا و تكسّر غدوة؟",
+      "anim": [
+        {
+          "type": "icon",
+          "name": "bulb",
+          "x": 540,
+          "y": 1003.6,
+          "size": 82,
+          "color": "red",
+          "at": 0.0,
+          "zoom_punch": 1.45,
+          "shake": 0.5,
+          "anchor": [
+            540,
+            1020
+          ]
+        },
+        {
+          "type": "cross",
+          "x": 540,
+          "y": 1020,
+          "size": 95,
+          "at": 0.25,
+          "dur": 0.22,
+          "zoom_punch": 1.5
+        },
+        {
+          "type": "rgb_split",
+          "x": 540,
+          "y": 640,
+          "text": "STOP !",
+          "size": 124,
+          "dx": 16,
+          "dy": 4,
+          "at": 0.0,
+          "dur": 0.45,
+          "color": "white",
+          "box": true,
+          "icon": null,
+          "hold": true
+        },
+        {
+          "type": "freeze_frame",
+          "at": 0.25,
+          "dur": 0.35,
+          "label": "PAUSE",
+          "badge": "REC",
+          "color": "red",
+          "dim": 0.32,
+          "x0": 80,
+          "y0": 380,
+          "x1": 1000,
+          "y1": 1280,
+          "scratch": true,
+          "hold_dur": null
+        },
+        {
+          "type": "glitch",
+          "at": 0.0,
+          "dur": 0.42,
+          "intensity": 0.9,
+          "color": "yellow",
+          "bars": 12,
+          "x0": 80,
+          "y0": 380,
+          "x1": 1000,
+          "y1": 1280,
+          "every": null
+        }
+      ],
+      "sfx": "scratch",
+      "anim_seconds": 4,
+      "duration": 2.0,
+      "hook_i18n": {
+        "hook_text": {
+          "derja": "تحفر توّا و تكسّر غدوة؟",
+          "msa": "توقّف! ما تفعله خاطئ"
+        },
+        "voice": {
+          "derja": "تحفر توّا، و تكسّر غدوة؟ حطّ الغين!",
+          "msa": "تَوَقَّفْ! مَا تَفْعَلُهُ خَاطِئٌ تَمَامًا."
+        }
+      }
+    },
+    {
+      "voice": "قْبَلْ مَا تِحْفِرْ القَاعْ لِلـ portail automatique وَالـ visiophone، فَمَّا ثْلَاثَة قَوَاعِدْ لَازِمْ تْطَبَّقْهُمْ.",
+      "title": "الـ portail و الـ visiophone",
+      "anim": [
+        {
+          "type": "rect",
+          "x0": 150,
+          "y0": 465,
+          "x1": 510,
+          "y1": 805,
+          "color": "blue",
+          "fill": 0.12,
+          "at": 0.2,
+          "dur": 0.5
+        },
+        {
+          "type": "rect",
+          "x0": 570,
+          "y0": 465,
+          "x1": 930,
+          "y1": 805,
+          "color": "blue",
+          "fill": 0.12,
+          "at": 0.4,
+          "dur": 0.5
+        },
+        {
+          "type": "line",
+          "points": [
+            [
+              110,
+              865
+            ],
+            [
+              970,
+              865
+            ]
+          ],
+          "color": "copper",
+          "width": 6,
+          "at": 0.8,
+          "dur": 0.4
+        },
+        {
+          "type": "wire",
+          "points": [
+            [
+              200,
+              935
+            ],
+            [
+              880,
+              935
+            ]
+          ],
+          "color": "red",
+          "width": 10,
+          "flow": true,
+          "at": 1.2,
+          "dur": 0.6
+        },
+        {
+          "type": "wire",
+          "points": [
+            [
+              200,
+              995
+            ],
+            [
+              880,
+              995
+            ]
+          ],
+          "color": "green",
+          "width": 8,
+          "flow": true,
+          "at": 1.5,
+          "dur": 0.6
+        },
+        {
+          "type": "text",
+          "s": "PORTAIL + VISIOPHONE",
+          "x": 540,
+          "y": 645,
+          "size": 44,
+          "color": "white",
+          "bold": true,
+          "at": 1.8,
+          "dur": 0.4
+        },
+        {
+          "type": "big",
+          "s": "3",
+          "x": 540,
+          "y": 1165,
+          "size": 120,
+          "color": "yellow",
+          "at": 2.3,
+          "dur": 0.4
+        }
+      ]
+    },
+    {
+      "voice": "الأُولَى: افْصِلْ gaine الـ courant fort عْلَى الـ courant faible مْتَاعْ الـ visiophone بَاشْ مَا يْصِيرِشْ تَشْوِيشْ.",
+      "title": "الأولى: فصل الـ gaines",
+      "anim": [
+        {
+          "type": "rect",
+          "x0": 120,
+          "y0": 485,
+          "x1": 960,
+          "y1": 655,
+          "color": "red",
+          "fill": 0.12,
+          "at": 0.2,
+          "dur": 0.5
+        },
+        {
+          "type": "wire",
+          "points": [
+            [
+              170,
+              570
+            ],
+            [
+              620,
+              570
+            ]
+          ],
+          "color": "red",
+          "width": 12,
+          "flow": true,
+          "at": 0.6,
+          "dur": 0.5
+        },
+        {
+          "type": "text",
+          "s": "230 V FORT",
+          "x": 790,
+          "y": 586,
+          "size": 38,
+          "color": "red",
+          "bold": true,
+          "at": 0.9,
+          "dur": 0.3
+        },
+        {
+          "type": "line",
+          "points": [
+            [
+              140,
+              725
+            ],
+            [
+              940,
+              725
+            ]
+          ],
+          "color": "yellow",
+          "width": 5,
+          "dashed": true,
+          "at": 1.3,
+          "dur": 0.4
+        },
+        {
+          "type": "text",
+          "s": "SÉPARATION",
+          "x": 540,
+          "y": 710,
+          "size": 34,
+          "color": "yellow",
+          "bold": true,
+          "at": 1.5,
+          "dur": 0.3
+        },
+        {
+          "type": "rect",
+          "x0": 120,
+          "y0": 795,
+          "x1": 960,
+          "y1": 965,
+          "color": "blue",
+          "fill": 0.12,
+          "at": 1.7,
+          "dur": 0.5
+        },
+        {
+          "type": "wire",
+          "points": [
+            [
+              170,
+              880
+            ],
+            [
+              620,
+              880
+            ]
+          ],
+          "color": "blue",
+          "width": 10,
+          "flow": true,
+          "at": 2.0,
+          "dur": 0.5
+        },
+        {
+          "type": "text",
+          "s": "VISIOPHONE",
+          "x": 790,
+          "y": 896,
+          "size": 38,
+          "color": "blue",
+          "bold": true,
+          "at": 2.3,
+          "dur": 0.3
+        },
+        {
+          "type": "check",
+          "x": 540,
+          "y": 1125,
+          "size": 62,
+          "at": 2.6,
+          "dur": 0.3
+        }
+      ]
+    },
+    {
+      "voice": "الثَّانْيَة: اسْتَعْمِلْ gaine TPC حَمْرَاء مَدْفُونَة بِالعُمْقْ المُنَاسِبْ وَفُوقْهَا grillage avertisseur أَحْمَرْ لِلسَّلَامَة.",
+      "title": "الثانية: gaine TPC و grillage",
+      "anim": [
+        {
+          "type": "line",
+          "points": [
+            [
+              120,
+              520
+            ],
+            [
+              960,
+              520
+            ]
+          ],
+          "color": "white",
+          "width": 6,
+          "at": 0.2,
+          "dur": 0.4
+        },
+        {
+          "type": "text",
+          "s": "SOL",
+          "x": 185,
+          "y": 495,
+          "size": 36,
+          "color": "white",
+          "bold": true,
+          "at": 0.4,
+          "dur": 0.3
+        },
+        {
+          "type": "rect",
+          "x0": 150,
+          "y0": 540,
+          "x1": 930,
+          "y1": 1015,
+          "color": "copper",
+          "fill": 0.1,
+          "at": 0.5,
+          "dur": 0.4
+        },
+        {
+          "type": "line",
+          "points": [
+            [
+              430,
+              695
+            ],
+            [
+              900,
+              695
+            ]
+          ],
+          "color": "red",
+          "width": 8,
+          "dashed": true,
+          "at": 0.9,
+          "dur": 0.5
+        },
+        {
+          "type": "text",
+          "s": "GRILLAGE ROUGE",
+          "x": 665,
+          "y": 655,
+          "size": 34,
+          "color": "yellow",
+          "bold": true,
+          "at": 1.2,
+          "dur": 0.3
+        },
+        {
+          "type": "wire",
+          "points": [
+            [
+              430,
+              915
+            ],
+            [
+              900,
+              915
+            ]
+          ],
+          "color": "red",
+          "width": 16,
+          "flow": true,
+          "at": 1.6,
+          "dur": 0.6
+        },
+        {
+          "type": "text",
+          "s": "GAINE TPC",
+          "x": 665,
+          "y": 980,
+          "size": 40,
+          "color": "red",
+          "bold": true,
+          "at": 2.0,
+          "dur": 0.3
+        },
+        {
+          "type": "dimension",
+          "x": 190,
+          "y0": 915,
+          "y1": 520,
+          "label": "PROFONDEUR",
+          "color": "green",
+          "label_side": "right",
+          "size": 30,
+          "at": 2.2,
+          "dur": 0.4
+        },
+        {
+          "type": "check",
+          "x": 540,
+          "y": 1145,
+          "size": 60,
+          "at": 2.6,
+          "dur": 0.3
+        }
+      ]
+    },
+    {
+      "voice": "الثَّالْثَة: رَكَّبْ boîte étanche ضِدّ الشْتَاء وَالرُّطُوبَة، وَاحْمِي الـ ligne بـ différentiel ثْلَاثِينْ milliampères.",
+      "title": "الثالثة: boîte IP65 و 30 mA",
+      "anim": [
+        {
+          "type": "rect",
+          "x0": 130,
+          "y0": 510,
+          "x1": 500,
+          "y1": 890,
+          "color": "blue",
+          "fill": 0.14,
+          "width": 7,
+          "at": 0.2,
+          "dur": 0.5
+        },
+        {
+          "type": "icon",
+          "name": "socket",
+          "x": 315,
+          "y": 655,
+          "size": 62,
+          "color": "blue",
+          "at": 0.6,
+          "dur": 0.4
+        },
+        {
+          "type": "text",
+          "s": "BOÎTE IP65",
+          "x": 315,
+          "y": 825,
+          "size": 42,
+          "color": "blue",
+          "bold": true,
+          "at": 1.0,
+          "dur": 0.3
+        },
+        {
+          "type": "wire",
+          "points": [
+            [
+              500,
+              700
+            ],
+            [
+              590,
+              700
+            ]
+          ],
+          "color": "green",
+          "width": 10,
+          "flow": true,
+          "at": 1.3,
+          "dur": 0.4
+        },
+        {
+          "type": "rect",
+          "x0": 590,
+          "y0": 510,
+          "x1": 950,
+          "y1": 890,
+          "color": "green",
+          "fill": 0.14,
+          "width": 7,
+          "at": 1.6,
+          "dur": 0.5
+        },
+        {
+          "type": "icon",
+          "name": "breaker",
+          "x": 770,
+          "y": 655,
+          "color": "green",
+          "at": 1.9,
+          "dur": 0.4
+        },
+        {
+          "type": "text",
+          "s": "30 mA",
+          "x": 770,
+          "y": 825,
+          "size": 48,
+          "color": "green",
+          "bold": true,
+          "at": 2.2,
+          "dur": 0.3
+        },
+        {
+          "type": "pulse",
+          "cx": 770,
+          "cy": 655,
+          "color": "green",
+          "at": 2.4
+        },
+        {
+          "type": "check",
+          "x": 540,
+          "y": 1100,
+          "size": 64,
+          "at": 2.6,
+          "dur": 0.3
+        }
+      ]
+    },
+    {
+      "voice": "تَحْضِيرْ الـ gaines مْنْ الأَوَّلْ يْوَفَّرْلِكْ الحَفْرْ وَالـ pannes فِي الشْتَاء. عَيَّطْ لـ électricien يْخْدِمْهَا بِالـ norme.",
+      "title": "حضّرها صح من الأول",
+      "anim": [
+        {
+          "type": "panel",
+          "x0": 350,
+          "y0": 465,
+          "x1": 730,
+          "y1": 695,
+          "rows": 2,
+          "cols": 4,
+          "filled": 8,
+          "at": 0.2,
+          "dur": 0.5
+        },
+        {
+          "type": "pulse",
+          "cx": 540,
+          "cy": 580,
+          "color": "green",
+          "at": 0.7
+        },
+        {
+          "type": "rect",
+          "x0": 115,
+          "y0": 780,
+          "x1": 365,
+          "y1": 920,
+          "color": "blue",
+          "fill": 0.14,
+          "at": 1.0,
+          "dur": 0.4
+        },
+        {
+          "type": "text",
+          "s": "2 GAINES",
+          "x": 240,
+          "y": 865,
+          "size": 36,
+          "color": "white",
+          "bold": true,
+          "at": 1.1,
+          "dur": 0.3
+        },
+        {
+          "type": "rect",
+          "x0": 415,
+          "y0": 780,
+          "x1": 665,
+          "y1": 920,
+          "color": "red",
+          "fill": 0.14,
+          "at": 1.4,
+          "dur": 0.4
+        },
+        {
+          "type": "text",
+          "s": "TPC ROUGE",
+          "x": 540,
+          "y": 865,
+          "size": 34,
+          "color": "white",
+          "bold": true,
+          "at": 1.5,
+          "dur": 0.3
+        },
+        {
+          "type": "rect",
+          "x0": 715,
+          "y0": 780,
+          "x1": 965,
+          "y1": 920,
+          "color": "green",
+          "fill": 0.14,
+          "at": 1.8,
+          "dur": 0.4
+        },
+        {
+          "type": "text",
+          "s": "IP65 / 30 mA",
+          "x": 840,
+          "y": 865,
+          "size": 32,
+          "color": "white",
+          "bold": true,
+          "at": 1.9,
+          "dur": 0.3
+        },
+        {
+          "type": "check",
+          "x": 540,
+          "y": 1110,
+          "size": 68,
+          "at": 2.4,
+          "dur": 0.4
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,552 @@
+{
+  "name": "chta_ytayyah_dhaw",
+  "style": "bold-meme",
+  "topic": "علاش الضو يقصّ وقت تصبّ الشتاء؟",
+  "caption": "صبّت الشتاء وقصّ الضو في الدار؟ اسحب لليمين واعرف علاش الـ différentiel يقصّ وشنوّة تعمل بأمان ⚡\n\nتحب استشارة محترفة؟ كلّم محمد على 55 39 03 51 ولا ابعثلنا في الإنبوكس.",
+  "hashtags": [
+    "#تونس",
+    "#كهرباء",
+    "#أمان",
+    "#electricite",
+    "#fyp"
+  ],
+  "scenes": [
+    {
+      "hook": true,
+      "hook_style": "pattern_interrupt",
+      "voice": "صبّت الشتاء وقصّ الضو في الدار؟",
+      "hook_text": "صبّت الشتاء وقصّ الضو؟",
+      "anim": [
+        {
+          "type": "icon",
+          "name": "bulb",
+          "x": 540,
+          "y": 1003.6,
+          "size": 82,
+          "color": "red",
+          "at": 0.0,
+          "zoom_punch": 1.45,
+          "shake": 0.5,
+          "anchor": [
+            540,
+            1020
+          ]
+        },
+        {
+          "type": "cross",
+          "x": 540,
+          "y": 1020,
+          "size": 95,
+          "at": 0.25,
+          "dur": 0.22,
+          "zoom_punch": 1.5
+        },
+        {
+          "type": "rgb_split",
+          "x": 540,
+          "y": 640,
+          "text": "STOP !",
+          "size": 124,
+          "dx": 16,
+          "dy": 4,
+          "at": 0.0,
+          "dur": 0.45,
+          "color": "white",
+          "box": true,
+          "icon": null,
+          "hold": true
+        },
+        {
+          "type": "freeze_frame",
+          "at": 0.25,
+          "dur": 0.35,
+          "label": "PAUSE",
+          "badge": "REC",
+          "color": "red",
+          "dim": 0.32,
+          "x0": 80,
+          "y0": 380,
+          "x1": 1000,
+          "y1": 1280,
+          "scratch": true,
+          "hold_dur": null
+        },
+        {
+          "type": "glitch",
+          "at": 0.0,
+          "dur": 0.42,
+          "intensity": 0.9,
+          "color": "yellow",
+          "bars": 12,
+          "x0": 80,
+          "y0": 380,
+          "x1": 1000,
+          "y1": 1280,
+          "every": null
+        }
+      ],
+      "sfx": "scratch",
+      "anim_seconds": 4,
+      "duration": 2.0,
+      "hook_i18n": {
+        "hook_text": {
+          "derja": "صبّت الشتاء وقصّ الضو؟",
+          "msa": "توقّف! ما تفعله خاطئ"
+        },
+        "voice": {
+          "derja": "صبّت الشتاء وقصّ الضو في الدار؟",
+          "msa": "توقّف! ما تفعله خاطئ تماماً."
+        }
+      }
+    },
+    {
+      "voice": "كلّ ما تصبّ الشتاء يقصّ الضو في الدار؟ فمّا ثلاثة حاجات لازم تفهمهم باش تتصرّف بأمان.",
+      "title": "الضو يقصّ وقت الشتاء؟",
+      "anim": [
+        {
+          "type": "line",
+          "points": [
+            [
+              330,
+              480
+            ],
+            [
+              305,
+              550
+            ]
+          ],
+          "color": "blue",
+          "width": 7,
+          "at": 0.2,
+          "dur": 0.3
+        },
+        {
+          "type": "line",
+          "points": [
+            [
+              540,
+              470
+            ],
+            [
+              515,
+              540
+            ]
+          ],
+          "color": "blue",
+          "width": 7,
+          "at": 0.35,
+          "dur": 0.3
+        },
+        {
+          "type": "line",
+          "points": [
+            [
+              750,
+              480
+            ],
+            [
+              725,
+              550
+            ]
+          ],
+          "color": "blue",
+          "width": 7,
+          "at": 0.5,
+          "dur": 0.3
+        },
+        {
+          "type": "icon",
+          "name": "breaker_off",
+          "x": 540,
+          "y": 730,
+          "color": "red",
+          "scale": 1.5,
+          "at": 0.9,
+          "dur": 0.5
+        },
+        {
+          "type": "text",
+          "s": "PLUIE = COUPURE",
+          "x": 540,
+          "y": 935,
+          "size": 44,
+          "color": "yellow",
+          "bold": true,
+          "at": 1.6,
+          "dur": 0.4
+        },
+        {
+          "type": "big",
+          "s": "3",
+          "x": 540,
+          "y": 1125,
+          "size": 120,
+          "color": "yellow",
+          "at": 2.2,
+          "dur": 0.4
+        }
+      ],
+      "screen": "كلّ ما تصبّ الشتاء يقصّ الضو في الدار؟ فمّا 3 حاجات لازم تفهمهم باش تتصرّف بأمان."
+    },
+    {
+      "voice": "الأولى: الماء والرطوبة يدخلو لبريز لبّرة ولا ضو الجردة ويعملو تسرّب ضو للأرض.",
+      "title": "الأولى: ماء في prise ولا ضو لبّرة",
+      "anim": [
+        {
+          "type": "line",
+          "points": [
+            [
+              290,
+              475
+            ],
+            [
+              270,
+              535
+            ]
+          ],
+          "color": "blue",
+          "width": 6,
+          "at": 0.2,
+          "dur": 0.3
+        },
+        {
+          "type": "line",
+          "points": [
+            [
+              390,
+              475
+            ],
+            [
+              370,
+              535
+            ]
+          ],
+          "color": "blue",
+          "width": 6,
+          "at": 0.35,
+          "dur": 0.3
+        },
+        {
+          "type": "icon",
+          "name": "socket",
+          "x": 340,
+          "y": 655,
+          "size": 82,
+          "color": "red",
+          "at": 0.6,
+          "dur": 0.4
+        },
+        {
+          "type": "icon",
+          "name": "spark",
+          "x": 455,
+          "y": 600,
+          "size": 75,
+          "at": 1.0,
+          "dur": 0.3
+        },
+        {
+          "type": "wire",
+          "points": [
+            [
+              425,
+              655
+            ],
+            [
+              740,
+              655
+            ],
+            [
+              740,
+              775
+            ]
+          ],
+          "color": "red",
+          "width": 10,
+          "flow": true,
+          "at": 1.3,
+          "dur": 0.5
+        },
+        {
+          "type": "icon",
+          "name": "ground",
+          "x": 740,
+          "y": 850,
+          "color": "green",
+          "scale": 1.3,
+          "at": 1.8,
+          "dur": 0.4
+        },
+        {
+          "type": "text",
+          "s": "FUITE VERS TERRE",
+          "x": 540,
+          "y": 1005,
+          "size": 44,
+          "color": "red",
+          "bold": true,
+          "at": 2.2,
+          "dur": 0.3
+        },
+        {
+          "type": "cross",
+          "x": 540,
+          "y": 1115,
+          "size": 58,
+          "at": 2.6,
+          "dur": 0.3
+        }
+      ],
+      "screen": "الأولى: الماء والرطوبة يدخلو لـ prise لبّرة ولا ضو الجردة ويعملو تسرّب ضو للأرض."
+    },
+    {
+      "voice": "الثانية: الديفرنسيال ثلاثين ملّي أمبير يقصّ باش يحميك من الصعقة، موش خاطر الديجونكتور فازد.",
+      "title": "الثانية: الـ différentiel يحميك موش فازد",
+      "anim": [
+        {
+          "type": "rect",
+          "x0": 130,
+          "y0": 510,
+          "x1": 500,
+          "y1": 890,
+          "color": "yellow",
+          "fill": 0.14,
+          "at": 0.2,
+          "dur": 0.5
+        },
+        {
+          "type": "big",
+          "s": "30 mA",
+          "x": 315,
+          "y": 710,
+          "size": 86,
+          "color": "yellow",
+          "at": 0.6,
+          "dur": 0.4
+        },
+        {
+          "type": "text",
+          "s": "DIFFÉRENTIEL",
+          "x": 315,
+          "y": 835,
+          "size": 34,
+          "color": "white",
+          "bold": true,
+          "at": 1.0,
+          "dur": 0.3
+        },
+        {
+          "type": "wire",
+          "points": [
+            [
+              500,
+              700
+            ],
+            [
+              620,
+              700
+            ]
+          ],
+          "color": "green",
+          "width": 10,
+          "flow": true,
+          "at": 1.4,
+          "dur": 0.4
+        },
+        {
+          "type": "circle",
+          "cx": 785,
+          "cy": 700,
+          "r": 150,
+          "color": "green",
+          "fill": 0.14,
+          "width": 7,
+          "at": 1.7,
+          "dur": 0.4
+        },
+        {
+          "type": "icon",
+          "name": "person",
+          "x": 785,
+          "y": 700,
+          "size": 95,
+          "color": "white",
+          "at": 2.0,
+          "dur": 0.4
+        },
+        {
+          "type": "pulse",
+          "cx": 785,
+          "cy": 700,
+          "color": "green",
+          "at": 2.3
+        },
+        {
+          "type": "text",
+          "s": "PROTECTION ACTIVE",
+          "x": 540,
+          "y": 995,
+          "size": 42,
+          "color": "green",
+          "bold": true,
+          "at": 2.5,
+          "dur": 0.3
+        },
+        {
+          "type": "check",
+          "x": 540,
+          "y": 1110,
+          "size": 58,
+          "at": 2.7,
+          "dur": 0.3
+        }
+      ],
+      "screen": "الثانية: الـ différentiel 30 mA يقصّ باش يحميك من الصعقة، موش خاطر الـ disjoncteur فازد."
+    },
+    {
+      "voice": "الثالثة: سكّر الديجونكتورات الكلّ ورجّعهم بالواحد باش تعرف الخطّ المبلول، وممنوع تنحّي الديفرنسيال، عيّط لإلكتريسيان.",
+      "title": "الثالثة: افرز الخطّ وعيّط لـ électricien",
+      "anim": [
+        {
+          "type": "panel",
+          "x0": 270,
+          "y0": 470,
+          "x1": 810,
+          "y1": 755,
+          "rows": 2,
+          "cols": 4,
+          "filled": 8,
+          "highlight": 2,
+          "at": 0.2,
+          "dur": 0.6
+        },
+        {
+          "type": "text",
+          "s": "ISOLER LA LIGNE",
+          "x": 540,
+          "y": 835,
+          "size": 44,
+          "color": "yellow",
+          "bold": true,
+          "at": 1.0,
+          "dur": 0.3
+        },
+        {
+          "type": "rect",
+          "x0": 120,
+          "y0": 900,
+          "x1": 495,
+          "y1": 1030,
+          "color": "red",
+          "fill": 0.14,
+          "at": 1.5,
+          "dur": 0.4
+        },
+        {
+          "type": "text",
+          "s": "SANS 30 mA",
+          "x": 307,
+          "y": 982,
+          "size": 38,
+          "color": "red",
+          "bold": true,
+          "at": 1.7,
+          "dur": 0.3
+        },
+        {
+          "type": "cross",
+          "x": 307,
+          "y": 1115,
+          "size": 52,
+          "at": 1.9,
+          "dur": 0.3
+        },
+        {
+          "type": "rect",
+          "x0": 585,
+          "y0": 900,
+          "x1": 960,
+          "y1": 1030,
+          "color": "green",
+          "fill": 0.14,
+          "at": 2.1,
+          "dur": 0.4
+        },
+        {
+          "type": "text",
+          "s": "ÉLECTRICIEN",
+          "x": 772,
+          "y": 982,
+          "size": 36,
+          "color": "green",
+          "bold": true,
+          "at": 2.3,
+          "dur": 0.3
+        },
+        {
+          "type": "check",
+          "x": 772,
+          "y": 1115,
+          "size": 52,
+          "at": 2.6,
+          "dur": 0.3
+        }
+      ],
+      "screen": "الثالثة: سكّر الـ disjoncteurs الكلّ ورجّعهم بالواحد باش تعرف الخطّ المبلول، وممنوع تنحّي الـ différentiel."
+    },
+    {
+      "voice": "ما تخمّمش تنحّي الديفرنسيال أبداً، هو اللّي يحمي دارك وعائلتك. عيّط لإلكتريسيان يصلّح التسرّب.",
+      "title": "السلامة أوّل وقت الشتاء",
+      "anim": [
+        {
+          "type": "icon",
+          "name": "breaker",
+          "x": 540,
+          "y": 590,
+          "color": "green",
+          "scale": 1.5,
+          "at": 0.2,
+          "dur": 0.5
+        },
+        {
+          "type": "pulse",
+          "cx": 540,
+          "cy": 590,
+          "color": "green",
+          "at": 0.7
+        },
+        {
+          "type": "rect",
+          "x0": 210,
+          "y0": 805,
+          "x1": 870,
+          "y1": 950,
+          "color": "green",
+          "fill": 0.14,
+          "at": 1.3,
+          "dur": 0.4
+        },
+        {
+          "type": "text",
+          "s": "SÉCURITÉ 30 mA",
+          "x": 540,
+          "y": 895,
+          "size": 48,
+          "color": "white",
+          "bold": true,
+          "at": 1.7,
+          "dur": 0.3
+        },
+        {
+          "type": "check",
+          "x": 540,
+          "y": 1105,
+          "size": 68,
+          "at": 2.3,
+          "dur": 0.4
+        }
+      ],
+      "screen": "ما تخمّمش تنحّي الـ différentiel أبداً، هو اللّي يحمي دارك وعائلتك. عيّط لـ électricien يصلّح التسرّب."
+    }
+  ]
+}

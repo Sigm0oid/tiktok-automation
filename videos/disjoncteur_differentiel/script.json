@@ -1,0 +1,29 @@
+{
+  "name": "disjoncteur_differentiel",
+  "caption": "علاش الـ différentiel يطيّح الضو؟ و علاش ما لازمش تنحيه ⚡",
+  "hashtags": ["#كهرباء", "#تونس", "#electricien", "#tunisie"],
+  "music": "",
+  "scenes": [
+    {
+      "voice": "الـ différentiel يْطَيَّحْ الضَّوّ فِي الدَّارْ؟ مَا تْنَحِّيهِشْ! هَاوْ عْلَاشْ.",
+      "title": "الـ différentiel",
+      "tags": ["breaker", "panel", "trip"],
+      "search": "circuit breaker tripping close up"
+    },
+    {
+      "voice": "هُوَ يْحِسّ كِي يْوَلِّي فَمَّا courant يِهْرِبْ لِلـ terre، كِيفْ بْلَاصَة فِيهَا المَا وَلَّا fil مْقَشَّرْ.",
+      "tags": ["wire", "damaged", "water"],
+      "search": "damaged electrical wire close up"
+    },
+    {
+      "voice": "بِثْلَاثِينْ milliampères بَرْكْ، يْقُصّ الضَّوّ قْبَلْ مَا يْضُرِّكْ.",
+      "tags": ["rcd", "30ma", "test"],
+      "search": "rcd test button press"
+    },
+    {
+      "voice": "الحَلّ مُوشْ تْنَحِّيهْ، الحَلّ تْلَوِّجْ عَلَى الـ câble اللِّي فِيهْ المُشْكِلْ. تَابِعْنَا لِلْحَلْقَة الجَّايَة.",
+      "tags": ["electrician", "multimeter", "fix"],
+      "search": "electrician testing outlet multimeter"
+    }
+  ]
+}

@@ -1,0 +1,608 @@
+{
+  "name": "ghaltat_bannaya",
+  "style": "3b1b",
+  "topic": "غلطات البنّايا في الـ installation",
+  "caption": "تبني في دارك؟ ردّ بالك من 3 غلطات يعملوها البنّايا في الـ installation تندم عليهم بعد ⚡\n\nتحب استشارة محترفة؟ كلّم محمد على 55 39 03 51 ولا ابعثلنا في الإنبوكس.",
+  "hashtags": [
+    "#كهرباء",
+    "#تونس",
+    "#بناء",
+    "#electricite",
+    "#tunisie"
+  ],
+  "scenes": [
+    {
+      "hook": true,
+      "hook_style": "pattern_interrupt",
+      "voice": "البنّاي ولّى إلكتريسيان؟ يا ستّار!",
+      "hook_text": "البنّاي ولّى إلكتريسيان؟!",
+      "anim": [
+        {
+          "type": "panel",
+          "x0": 433.4,
+          "y0": 888.8,
+          "x1": 646.6,
+          "y1": 1151.2,
+          "at": -3,
+          "rows": 2,
+          "cols": 4,
+          "filled": 8,
+          "zoom_punch": 1.45,
+          "shake": 0.5,
+          "anchor": [
+            540,
+            1020
+          ]
+        },
+        {
+          "type": "cross",
+          "x": 540,
+          "y": 1020,
+          "size": 95,
+          "at": 0.25,
+          "dur": 0.22,
+          "zoom_punch": 1.5
+        },
+        {
+          "type": "rgb_split",
+          "x": 540,
+          "y": 640,
+          "text": "STOP !",
+          "size": 124,
+          "dx": 16,
+          "dy": 4,
+          "at": 0.0,
+          "dur": 0.45,
+          "color": "white",
+          "box": true,
+          "icon": null,
+          "hold": true
+        },
+        {
+          "type": "freeze_frame",
+          "at": 0.25,
+          "dur": 0.35,
+          "label": "PAUSE",
+          "badge": "REC",
+          "color": "red",
+          "dim": 0.32,
+          "x0": 80,
+          "y0": 380,
+          "x1": 1000,
+          "y1": 1280,
+          "scratch": true,
+          "hold_dur": null
+        },
+        {
+          "type": "glitch",
+          "at": 0.0,
+          "dur": 0.42,
+          "intensity": 0.9,
+          "color": "yellow",
+          "bars": 12,
+          "x0": 80,
+          "y0": 380,
+          "x1": 1000,
+          "y1": 1280,
+          "every": null
+        }
+      ],
+      "sfx": "scratch",
+      "anim_seconds": 4,
+      "duration": 2.0,
+      "hook_i18n": {
+        "hook_text": {
+          "derja": "البنّاي ولّى إلكتريسيان؟!",
+          "msa": "توقّف! راقب البنّاء قبل إغلاق الجدران"
+        },
+        "voice": {
+          "derja": "البنّاي ولّى إلكتريسيان؟ يا ستّار!",
+          "msa": "تَوَقَّفْ! رَاقِبِ البَنَّاءَ قَبْلَ إِغْلَاقِ الجُدْرَانِ."
+        }
+      }
+    },
+    {
+      "voice": "كِي تِبْنِي دَارِكْ، فَمَّا ثْلَاثَة غَلْطَاتْ يَعْمْلُوهُمْ البَنَّايَا فِي الـ installation تْكَلَّفْلِكْ تَكْسِيرْ بَعْدْ.",
+      "title": "غلطات البنّايا في الكهرباء",
+      "anim": [
+        {
+          "type": "rect",
+          "x0": 160,
+          "y0": 465,
+          "x1": 920,
+          "y1": 985,
+          "color": "grey",
+          "fill": 0.08,
+          "at": 0.2,
+          "dur": 0.5
+        },
+        {
+          "type": "wire",
+          "points": [
+            [
+              240,
+              880
+            ],
+            [
+              240,
+              620
+            ],
+            [
+              520,
+              620
+            ]
+          ],
+          "color": "red",
+          "width": 10,
+          "flow": true,
+          "at": 0.6,
+          "dur": 0.6
+        },
+        {
+          "type": "icon",
+          "name": "spark",
+          "x": 540,
+          "y": 620,
+          "size": 85,
+          "at": 1.1,
+          "dur": 0.4
+        },
+        {
+          "type": "wire",
+          "points": [
+            [
+              580,
+              620
+            ],
+            [
+              840,
+              620
+            ],
+            [
+              840,
+              860
+            ]
+          ],
+          "color": "copper",
+          "width": 10,
+          "at": 1.4,
+          "dur": 0.5
+        },
+        {
+          "type": "text",
+          "s": "CHANTIER",
+          "x": 540,
+          "y": 930,
+          "size": 48,
+          "color": "red",
+          "bold": true,
+          "at": 1.9,
+          "dur": 0.4
+        },
+        {
+          "type": "big",
+          "s": "3",
+          "x": 540,
+          "y": 1155,
+          "size": 120,
+          "color": "yellow",
+          "at": 2.3,
+          "dur": 0.4
+        }
+      ]
+    },
+    {
+      "voice": "الأُولَى: يْكْسْرُو الـ gaine وَلَّا يْخَلِّيوْ السِّيمَانْ يِدْخُلِلْهَا، بَعْدْ الـ câble مَا يِتْعَدَّاشْ وَتْضْطَرّ تْكَسَّرْ الحِيطْ.",
+      "title": "الأولى: gaine مخنوقة بالسيمان",
+      "anim": [
+        {
+          "type": "rect",
+          "x0": 120,
+          "y0": 500,
+          "x1": 500,
+          "y1": 900,
+          "color": "red",
+          "fill": 0.1,
+          "at": 0.2,
+          "dur": 0.5
+        },
+        {
+          "type": "wire",
+          "points": [
+            [
+              170,
+              700
+            ],
+            [
+              295,
+              700
+            ]
+          ],
+          "color": "copper",
+          "width": 14,
+          "at": 0.6,
+          "dur": 0.4
+        },
+        {
+          "type": "rect",
+          "x0": 285,
+          "y0": 645,
+          "x1": 365,
+          "y1": 755,
+          "color": "grey",
+          "fill": 0.65,
+          "at": 0.9,
+          "dur": 0.3
+        },
+        {
+          "type": "text",
+          "s": "BOUCHÉE",
+          "x": 310,
+          "y": 970,
+          "size": 44,
+          "color": "red",
+          "bold": true,
+          "at": 1.2,
+          "dur": 0.3
+        },
+        {
+          "type": "cross",
+          "x": 310,
+          "y": 1090,
+          "size": 56,
+          "at": 1.4,
+          "dur": 0.3
+        },
+        {
+          "type": "rect",
+          "x0": 580,
+          "y0": 500,
+          "x1": 960,
+          "y1": 900,
+          "color": "green",
+          "fill": 0.1,
+          "at": 1.7,
+          "dur": 0.5
+        },
+        {
+          "type": "wire",
+          "points": [
+            [
+              630,
+              700
+            ],
+            [
+              910,
+              700
+            ]
+          ],
+          "color": "green",
+          "width": 14,
+          "flow": true,
+          "at": 2.1,
+          "dur": 0.5
+        },
+        {
+          "type": "text",
+          "s": "GAINE LIBRE",
+          "x": 770,
+          "y": 970,
+          "size": 40,
+          "color": "green",
+          "bold": true,
+          "at": 2.4,
+          "dur": 0.3
+        },
+        {
+          "type": "check",
+          "x": 770,
+          "y": 1090,
+          "size": 56,
+          "at": 2.7,
+          "dur": 0.3
+        }
+      ]
+    },
+    {
+      "voice": "الثَّانْيَة: يْرَكّْبُو الـ boîte قْرِيبَة بَرْشَا لِلُوطَا وَلَّا قْرِيبَة لِلْمَاء. خَلِّي عْلُو آمِنْ وَمَسَافَة عْلَى السّْبَالَة.",
+      "title": "الثانية: boîte قريبة للوطا ولا للماء",
+      "anim": [
+        {
+          "type": "line",
+          "points": [
+            [
+              110,
+              920
+            ],
+            [
+              970,
+              920
+            ]
+          ],
+          "color": "grey",
+          "width": 6,
+          "at": 0.2,
+          "dur": 0.4
+        },
+        {
+          "type": "icon",
+          "name": "sink",
+          "x": 220,
+          "y": 790,
+          "size": 58,
+          "color": "blue",
+          "at": 0.5,
+          "dur": 0.4
+        },
+        {
+          "type": "icon",
+          "name": "socket",
+          "x": 385,
+          "y": 865,
+          "size": 50,
+          "color": "red",
+          "at": 0.9,
+          "dur": 0.4
+        },
+        {
+          "type": "icon",
+          "name": "spark",
+          "x": 310,
+          "y": 770,
+          "size": 65,
+          "at": 1.2,
+          "dur": 0.3
+        },
+        {
+          "type": "text",
+          "s": "TROP BAS",
+          "x": 300,
+          "y": 1005,
+          "size": 42,
+          "color": "red",
+          "bold": true,
+          "at": 1.4,
+          "dur": 0.3
+        },
+        {
+          "type": "cross",
+          "x": 300,
+          "y": 1110,
+          "size": 54,
+          "at": 1.6,
+          "dur": 0.3
+        },
+        {
+          "type": "icon",
+          "name": "socket",
+          "x": 770,
+          "y": 600,
+          "size": 62,
+          "color": "green",
+          "at": 1.9,
+          "dur": 0.4
+        },
+        {
+          "type": "dimension",
+          "x": 670,
+          "y0": 920,
+          "y1": 600,
+          "label": "HAUTEUR OK",
+          "size": 38,
+          "color": "green",
+          "label_side": "right",
+          "at": 2.2,
+          "dur": 0.4
+        },
+        {
+          "type": "text",
+          "s": "BOÎTE SÛRE",
+          "x": 770,
+          "y": 1005,
+          "size": 42,
+          "color": "green",
+          "bold": true,
+          "at": 2.5,
+          "dur": 0.3
+        },
+        {
+          "type": "check",
+          "x": 770,
+          "y": 1110,
+          "size": 54,
+          "at": 2.7,
+          "dur": 0.3
+        }
+      ]
+    },
+    {
+      "voice": "الثَّالْثَة: يِنْسَاوْ تَحْضِيرْ الـ terre فِي السَّاسْ. مِنْ غِيرْ piquet de terre الـ différentiel مَا يَحْمِيكِشْ كِيمَا يِلْزِمْ.",
+      "title": "الثالثة: نسيان الـ terre في الساس",
+      "anim": [
+        {
+          "type": "panel",
+          "x0": 350,
+          "y0": 455,
+          "x1": 730,
+          "y1": 685,
+          "rows": 2,
+          "cols": 4,
+          "filled": 6,
+          "at": 0.2,
+          "dur": 0.5
+        },
+        {
+          "type": "wire",
+          "points": [
+            [
+              540,
+              685
+            ],
+            [
+              540,
+              860
+            ]
+          ],
+          "color": "green",
+          "width": 10,
+          "earth": true,
+          "flow": true,
+          "at": 0.8,
+          "dur": 0.5
+        },
+        {
+          "type": "line",
+          "points": [
+            [
+              160,
+              860
+            ],
+            [
+              920,
+              860
+            ]
+          ],
+          "color": "copper",
+          "width": 6,
+          "at": 1.2,
+          "dur": 0.4
+        },
+        {
+          "type": "icon",
+          "name": "ground",
+          "x": 540,
+          "y": 950,
+          "color": "green",
+          "scale": 1.35,
+          "at": 1.6,
+          "dur": 0.4
+        },
+        {
+          "type": "pulse",
+          "cx": 540,
+          "cy": 950,
+          "color": "green",
+          "at": 2.0
+        },
+        {
+          "type": "text",
+          "s": "PIQUET DE TERRE",
+          "x": 540,
+          "y": 1105,
+          "size": 44,
+          "color": "green",
+          "bold": true,
+          "at": 2.3,
+          "dur": 0.3
+        },
+        {
+          "type": "check",
+          "x": 540,
+          "y": 1185,
+          "size": 54,
+          "at": 2.6,
+          "dur": 0.3
+        }
+      ]
+    },
+    {
+      "voice": "التَّنْسِيقْ بِينْ البَنَّايْ وَالـ électricien يَحْمِيلِكْ دَارِكْ وَفْلُوسِكْ. ثبّت كُلّ مَرْحْلَة قْبَلْ تَسْكِيرْ الحْيُوطْ.",
+      "title": "ثبّت الخدمة قبل تسكير الحيوط",
+      "anim": [
+        {
+          "type": "panel",
+          "x0": 350,
+          "y0": 465,
+          "x1": 730,
+          "y1": 700,
+          "rows": 2,
+          "cols": 4,
+          "filled": 8,
+          "at": 0.2,
+          "dur": 0.5
+        },
+        {
+          "type": "pulse",
+          "cx": 540,
+          "cy": 580,
+          "color": "green",
+          "at": 0.7
+        },
+        {
+          "type": "rect",
+          "x0": 120,
+          "y0": 790,
+          "x1": 360,
+          "y1": 930,
+          "color": "green",
+          "fill": 0.14,
+          "at": 1.0,
+          "dur": 0.4
+        },
+        {
+          "type": "text",
+          "s": "GAINES",
+          "x": 240,
+          "y": 875,
+          "size": 38,
+          "color": "white",
+          "bold": true,
+          "at": 1.1,
+          "dur": 0.3
+        },
+        {
+          "type": "rect",
+          "x0": 420,
+          "y0": 790,
+          "x1": 660,
+          "y1": 930,
+          "color": "blue",
+          "fill": 0.14,
+          "at": 1.4,
+          "dur": 0.4
+        },
+        {
+          "type": "text",
+          "s": "BOÎTES",
+          "x": 540,
+          "y": 875,
+          "size": 38,
+          "color": "white",
+          "bold": true,
+          "at": 1.5,
+          "dur": 0.3
+        },
+        {
+          "type": "rect",
+          "x0": 720,
+          "y0": 790,
+          "x1": 960,
+          "y1": 930,
+          "color": "yellow",
+          "fill": 0.14,
+          "at": 1.8,
+          "dur": 0.4
+        },
+        {
+          "type": "text",
+          "s": "TERRE",
+          "x": 840,
+          "y": 875,
+          "size": 38,
+          "color": "white",
+          "bold": true,
+          "at": 1.9,
+          "dur": 0.3
+        },
+        {
+          "type": "check",
+          "x": 540,
+          "y": 1110,
+          "size": 68,
+          "at": 2.4,
+          "dur": 0.4
+        }
+      ]
+    }
+  ]
+}

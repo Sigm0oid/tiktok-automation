@@ -1,0 +1,714 @@
+{
+  "name": "gaine_boites",
+  "topic": "الـ gaine و الـ boîtes في الحيوط",
+  "caption": "قبل ما تسكّر الحيوط: 3 غلطات في الـ gaine و الـ boîtes تندم عليهم بعد ⚡\n\nتحب استشارة محترفة؟ كلّم محمد على 55 39 03 51 ولا ابعثلنا في الإنبوكس.",
+  "hashtags": [
+    "#كهرباء",
+    "#تونس",
+    "#بناء",
+    "#electricite",
+    "#tunisie"
+  ],
+  "scenes": [
+    {
+      "hook": true,
+      "hook_style": "spot_the_mistake",
+      "voice": "شُوفْ مْلِيحْ: وِينْ الغَلْطَة فِي الـ câbles؟",
+      "hook_text": "وين الغلطة؟",
+      "anim": [
+        {
+          "type": "icon",
+          "name": "spark",
+          "x": 465.0,
+          "y": 880.5,
+          "size": 121.00000000000001,
+          "at": -0.15,
+          "zoom_punch": 1.3,
+          "anchor": [
+            520,
+            820
+          ]
+        },
+        {
+          "type": "circle",
+          "cx": 540,
+          "cy": 800,
+          "r": 200,
+          "color": "yellow",
+          "width": 8,
+          "at": 0.1,
+          "dur": 0.35
+        },
+        {
+          "type": "wire",
+          "points": [
+            [
+              682,
+              942
+            ],
+            [
+              800,
+              1060
+            ]
+          ],
+          "color": "yellow",
+          "width": 16,
+          "at": 0.4,
+          "dur": 0.15
+        },
+        {
+          "type": "question",
+          "x": 830,
+          "y": 520,
+          "size": 200,
+          "color": "red",
+          "at": 0.35,
+          "dur": 0.2,
+          "zoom_punch": 1.8,
+          "bob": true
+        },
+        {
+          "type": "flash",
+          "at": 0.0,
+          "dur": 0.3,
+          "peak": 0.6
+        }
+      ],
+      "sfx": "cinematic_hit",
+      "anim_seconds": 4,
+      "duration": 2.0,
+      "hook_i18n": {
+        "hook_text": {
+          "derja": "وين الغلطة؟",
+          "msa": "أين الخطأ؟"
+        },
+        "voice": {
+          "derja": "شُوفْ مْلِيحْ: وِينْ الغَلْطَة فِي الـ câbles؟",
+          "msa": "انْظُرْ جَيِّدًا: أَيْنَ الخَطَأُ فِي الأَسْلَاكِ؟"
+        }
+      }
+    },
+    {
+      "voice": "قْبَلْ مَا تْسَكَّرْ الحْيُوطْ فِي الدَّارْ، فَمَّا ثْلَاثَة غَلْطَاتْ فِي الـ gaine وَالـ boîtes تِنْدِمْ عْلِيهُمْ بَعْدْ.",
+      "title": "الـ gaine و الـ boîtes",
+      "anim": [
+        {
+          "type": "rect",
+          "x0": 140,
+          "y0": 500,
+          "x1": 940,
+          "y1": 1020,
+          "color": "grey",
+          "fill": 0.08,
+          "at": 0.2,
+          "dur": 0.6
+        },
+        {
+          "type": "wire",
+          "points": [
+            [
+              200,
+              960
+            ],
+            [
+              200,
+              740
+            ],
+            [
+              490,
+              740
+            ]
+          ],
+          "color": "blue",
+          "width": 14,
+          "flow": true,
+          "at": 0.7,
+          "dur": 0.7
+        },
+        {
+          "type": "rect",
+          "x0": 490,
+          "y0": 660,
+          "x1": 650,
+          "y1": 820,
+          "color": "yellow",
+          "fill": 0.14,
+          "at": 1.3,
+          "dur": 0.5
+        },
+        {
+          "type": "wire",
+          "points": [
+            [
+              650,
+              740
+            ],
+            [
+              880,
+              740
+            ],
+            [
+              880,
+              560
+            ]
+          ],
+          "color": "copper",
+          "width": 10,
+          "flow": true,
+          "at": 1.7,
+          "dur": 0.6
+        },
+        {
+          "type": "text",
+          "s": "GAINE + BOÎTE",
+          "x": 540,
+          "y": 950,
+          "size": 52,
+          "color": "white",
+          "at": 2.1,
+          "dur": 0.4
+        },
+        {
+          "type": "big",
+          "s": "3",
+          "x": 540,
+          "y": 1175,
+          "size": 120,
+          "color": "yellow",
+          "at": 2.5,
+          "dur": 0.4
+        }
+      ]
+    },
+    {
+      "voice": "الأُولَى: مَا تْعَبِّيشْ الـ gaine عَلَى الآخِرْ. خَلِّي وِسْعْ بَاشْ الـ câbles مَا تِسْخُنِشْ وَتِتْبَدِّلْ بِسْهُولَة.",
+      "title": "الأولى: وسع في الـ gaine",
+      "anim": [
+        {
+          "type": "circle",
+          "cx": 300,
+          "cy": 720,
+          "r": 145,
+          "color": "red",
+          "fill": 0.1,
+          "width": 7,
+          "at": 0.2,
+          "dur": 0.5
+        },
+        {
+          "type": "disk",
+          "cx": 300,
+          "cy": 720,
+          "r": 34,
+          "color": "copper",
+          "at": 0.6,
+          "dur": 0.2
+        },
+        {
+          "type": "disk",
+          "cx": 230,
+          "cy": 670,
+          "r": 34,
+          "color": "blue",
+          "at": 0.7,
+          "dur": 0.2
+        },
+        {
+          "type": "disk",
+          "cx": 370,
+          "cy": 670,
+          "r": 34,
+          "color": "red",
+          "at": 0.8,
+          "dur": 0.2
+        },
+        {
+          "type": "disk",
+          "cx": 230,
+          "cy": 770,
+          "r": 34,
+          "color": "yellow",
+          "at": 0.9,
+          "dur": 0.2
+        },
+        {
+          "type": "disk",
+          "cx": 370,
+          "cy": 770,
+          "r": 34,
+          "color": "green",
+          "at": 1.0,
+          "dur": 0.2
+        },
+        {
+          "type": "disk",
+          "cx": 300,
+          "cy": 630,
+          "r": 32,
+          "color": "red",
+          "at": 1.1,
+          "dur": 0.2
+        },
+        {
+          "type": "disk",
+          "cx": 300,
+          "cy": 810,
+          "r": 32,
+          "color": "blue",
+          "at": 1.2,
+          "dur": 0.2
+        },
+        {
+          "type": "text",
+          "s": "PLEINE",
+          "x": 300,
+          "y": 940,
+          "size": 56,
+          "color": "red",
+          "bold": true,
+          "at": 1.3,
+          "dur": 0.3
+        },
+        {
+          "type": "cross",
+          "x": 300,
+          "y": 1070,
+          "size": 58,
+          "at": 1.5,
+          "dur": 0.3
+        },
+        {
+          "type": "circle",
+          "cx": 780,
+          "cy": 720,
+          "r": 145,
+          "color": "green",
+          "fill": 0.1,
+          "width": 7,
+          "at": 1.7,
+          "dur": 0.5
+        },
+        {
+          "type": "disk",
+          "cx": 735,
+          "cy": 760,
+          "r": 30,
+          "color": "red",
+          "at": 2.1,
+          "dur": 0.2
+        },
+        {
+          "type": "disk",
+          "cx": 825,
+          "cy": 760,
+          "r": 30,
+          "color": "blue",
+          "at": 2.2,
+          "dur": 0.2
+        },
+        {
+          "type": "disk",
+          "cx": 780,
+          "cy": 690,
+          "r": 30,
+          "color": "green",
+          "at": 2.3,
+          "dur": 0.2
+        },
+        {
+          "type": "text",
+          "s": "ESPACE OK",
+          "x": 780,
+          "y": 940,
+          "size": 52,
+          "color": "green",
+          "bold": true,
+          "at": 2.5,
+          "dur": 0.3
+        },
+        {
+          "type": "check",
+          "x": 780,
+          "y": 1070,
+          "size": 58,
+          "at": 2.7,
+          "dur": 0.3
+        }
+      ]
+    },
+    {
+      "voice": "الثَّانْيَة: الـ boîte لَازِمْ تِبْقَى ظَاهْرَة. مَمْنُوعْ تْغَطِّيهَا بِالزِّلِّيزْ وَلَّا الجِبْسْ، لَازِمْ دِيمَا تْنَجَّمْ تْحِلْهَا.",
+      "title": "الثانية: الـ boîte ظاهرة",
+      "anim": [
+        {
+          "type": "rect",
+          "x0": 150,
+          "y0": 560,
+          "x1": 450,
+          "y1": 860,
+          "color": "red",
+          "fill": 0.14,
+          "at": 0.2,
+          "dur": 0.5
+        },
+        {
+          "type": "line",
+          "points": [
+            [
+              150,
+              660
+            ],
+            [
+              450,
+              660
+            ]
+          ],
+          "color": "grey",
+          "dashed": true,
+          "at": 0.6,
+          "dur": 0.3
+        },
+        {
+          "type": "line",
+          "points": [
+            [
+              150,
+              760
+            ],
+            [
+              450,
+              760
+            ]
+          ],
+          "color": "grey",
+          "dashed": true,
+          "at": 0.7,
+          "dur": 0.3
+        },
+        {
+          "type": "line",
+          "points": [
+            [
+              300,
+              560
+            ],
+            [
+              300,
+              860
+            ]
+          ],
+          "color": "grey",
+          "dashed": true,
+          "at": 0.8,
+          "dur": 0.3
+        },
+        {
+          "type": "text",
+          "s": "CACHÉE",
+          "x": 300,
+          "y": 950,
+          "size": 52,
+          "color": "red",
+          "bold": true,
+          "at": 1.1,
+          "dur": 0.3
+        },
+        {
+          "type": "cross",
+          "x": 300,
+          "y": 1075,
+          "size": 58,
+          "at": 1.3,
+          "dur": 0.3
+        },
+        {
+          "type": "rect",
+          "x0": 630,
+          "y0": 560,
+          "x1": 930,
+          "y1": 860,
+          "color": "green",
+          "fill": 0.14,
+          "at": 1.6,
+          "dur": 0.5
+        },
+        {
+          "type": "rect",
+          "x0": 685,
+          "y0": 615,
+          "x1": 875,
+          "y1": 805,
+          "color": "white",
+          "fill": 0.08,
+          "at": 2.0,
+          "dur": 0.4
+        },
+        {
+          "type": "pulse",
+          "cx": 780,
+          "cy": 710,
+          "color": "green",
+          "at": 2.3
+        },
+        {
+          "type": "text",
+          "s": "ACCÈS",
+          "x": 780,
+          "y": 950,
+          "size": 52,
+          "color": "green",
+          "bold": true,
+          "at": 2.5,
+          "dur": 0.3
+        },
+        {
+          "type": "check",
+          "x": 780,
+          "y": 1075,
+          "size": 58,
+          "at": 2.7,
+          "dur": 0.3
+        }
+      ]
+    },
+    {
+      "voice": "الثَّالْثَة: مَمْنُوعْ تَرْبُطْ câbles بِالـ scotch دَاخِلْ الحِيطْ. كُلّ رَبْطَة لَازِمْ تْكُونْ فِي الـ boîte بِـ Wago وَلَّا connecteur.",
+      "title": "الثالثة: ممنوع scotch في الحيط",
+      "anim": [
+        {
+          "type": "wire",
+          "points": [
+            [
+              160,
+              620
+            ],
+            [
+              500,
+              620
+            ]
+          ],
+          "color": "red",
+          "width": 8,
+          "at": 0.2,
+          "dur": 0.4
+        },
+        {
+          "type": "wire",
+          "points": [
+            [
+              580,
+              620
+            ],
+            [
+              920,
+              620
+            ]
+          ],
+          "color": "red",
+          "width": 8,
+          "at": 0.4,
+          "dur": 0.4
+        },
+        {
+          "type": "rect",
+          "x0": 490,
+          "y0": 595,
+          "x1": 590,
+          "y1": 645,
+          "color": "grey",
+          "fill": 0.45,
+          "at": 0.7,
+          "dur": 0.3
+        },
+        {
+          "type": "icon",
+          "name": "spark",
+          "x": 540,
+          "y": 540,
+          "size": 110,
+          "at": 1.0,
+          "dur": 0.3
+        },
+        {
+          "type": "text",
+          "s": "SCOTCH DANS MUR",
+          "x": 385,
+          "y": 730,
+          "size": 40,
+          "color": "red",
+          "bold": true,
+          "at": 1.2,
+          "dur": 0.3
+        },
+        {
+          "type": "cross",
+          "x": 780,
+          "y": 720,
+          "size": 52,
+          "at": 1.4,
+          "dur": 0.3
+        },
+        {
+          "type": "rect",
+          "x0": 370,
+          "y0": 860,
+          "x1": 710,
+          "y1": 1080,
+          "color": "green",
+          "fill": 0.12,
+          "at": 1.7,
+          "dur": 0.5
+        },
+        {
+          "type": "wire",
+          "points": [
+            [
+              160,
+              970
+            ],
+            [
+              470,
+              970
+            ]
+          ],
+          "color": "copper",
+          "flow": true,
+          "at": 2.0,
+          "dur": 0.4
+        },
+        {
+          "type": "wire",
+          "points": [
+            [
+              610,
+              970
+            ],
+            [
+              920,
+              970
+            ]
+          ],
+          "color": "copper",
+          "flow": true,
+          "at": 2.1,
+          "dur": 0.4
+        },
+        {
+          "type": "rect",
+          "x0": 470,
+          "y0": 930,
+          "x1": 610,
+          "y1": 1010,
+          "color": "yellow",
+          "fill": 0.35,
+          "at": 2.3,
+          "dur": 0.3
+        },
+        {
+          "type": "text",
+          "s": "WAGO / BOÎTE",
+          "x": 540,
+          "y": 1155,
+          "size": 48,
+          "color": "green",
+          "bold": true,
+          "at": 2.5,
+          "dur": 0.3
+        },
+        {
+          "type": "check",
+          "x": 850,
+          "y": 1145,
+          "size": 52,
+          "at": 2.7,
+          "dur": 0.3
+        }
+      ]
+    },
+    {
+      "voice": "installation نْضِيفَة دَاخِلْ الحِيطْ تَحْمِيكْ سْنِينْ. ثبّت الخِدْمَة قْبَلْ تَسْكِيرْ الحْيُوطْ وَعَيِّطْ لـ électricien.",
+      "title": "ثبّت الـ installation قبل تسكير الحيوط",
+      "anim": [
+        {
+          "type": "rect",
+          "x0": 180,
+          "y0": 500,
+          "x1": 900,
+          "y1": 1020,
+          "color": "blue",
+          "fill": 0.08,
+          "at": 0.2,
+          "dur": 0.5
+        },
+        {
+          "type": "wire",
+          "points": [
+            [
+              240,
+              940
+            ],
+            [
+              240,
+              680
+            ],
+            [
+              480,
+              680
+            ]
+          ],
+          "color": "green",
+          "flow": true,
+          "at": 0.6,
+          "dur": 0.6
+        },
+        {
+          "type": "rect",
+          "x0": 480,
+          "y0": 610,
+          "x1": 620,
+          "y1": 750,
+          "color": "green",
+          "fill": 0.2,
+          "at": 1.1,
+          "dur": 0.4
+        },
+        {
+          "type": "wire",
+          "points": [
+            [
+              620,
+              680
+            ],
+            [
+              840,
+              680
+            ],
+            [
+              840,
+              560
+            ]
+          ],
+          "color": "green",
+          "flow": true,
+          "at": 1.4,
+          "dur": 0.6
+        },
+        {
+          "type": "pulse",
+          "cx": 550,
+          "cy": 680,
+          "color": "green",
+          "at": 1.8
+        },
+        {
+          "type": "check",
+          "x": 540,
+          "y": 1140,
+          "size": 72,
+          "at": 2.2,
+          "dur": 0.4
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,572 @@
+{
+  "name": "parafoudre_surtension",
+  "style": "marker-whiteboard",
+  "topic": "الـ parafoudre ضد الرعد و الـ surtension",
+  "caption": "الرعد ولا قصّان الستاغ ينجّم يحرقلك الأجهزة في ثانية! 3 حاجات لازم تعرفهم على الـ parafoudre ⚡\n\nتحب استشارة محترفة؟ كلّم محمد على 55 39 03 51 ولا ابعثلنا في الإنبوكس.",
+  "hashtags": [
+    "#كهرباء",
+    "#تونس",
+    "#أمان",
+    "#electricite",
+    "#tunisie"
+  ],
+  "scenes": [
+    {
+      "hook": true,
+      "hook_style": "pattern_interrupt",
+      "voice": "الرعد يضرب، و التلفزة تمشي معاه.",
+      "hook_text": "الرعد ما يستأذنش!",
+      "anim": [
+        {
+          "type": "icon",
+          "name": "breaker",
+          "x": 540,
+          "y": 1020,
+          "color": "red",
+          "at": 0.0,
+          "scale": 1.1714285714285715,
+          "zoom_punch": 1.45,
+          "shake": 0.5,
+          "anchor": [
+            540,
+            1020
+          ]
+        },
+        {
+          "type": "cross",
+          "x": 540,
+          "y": 1020,
+          "size": 95,
+          "at": 0.25,
+          "dur": 0.22,
+          "zoom_punch": 1.5
+        },
+        {
+          "type": "rgb_split",
+          "x": 540,
+          "y": 640,
+          "text": "STOP !",
+          "size": 124,
+          "dx": 16,
+          "dy": 4,
+          "at": 0.0,
+          "dur": 0.45,
+          "color": "white",
+          "box": true,
+          "icon": null,
+          "hold": true
+        },
+        {
+          "type": "freeze_frame",
+          "at": 0.25,
+          "dur": 0.35,
+          "label": "PAUSE",
+          "badge": "REC",
+          "color": "red",
+          "dim": 0.32,
+          "x0": 80,
+          "y0": 380,
+          "x1": 1000,
+          "y1": 1280,
+          "scratch": true,
+          "hold_dur": null
+        },
+        {
+          "type": "glitch",
+          "at": 0.0,
+          "dur": 0.42,
+          "intensity": 0.9,
+          "color": "yellow",
+          "bars": 12,
+          "x0": 80,
+          "y0": 380,
+          "x1": 1000,
+          "y1": 1280,
+          "every": null
+        }
+      ],
+      "sfx": "glitch",
+      "anim_seconds": 4,
+      "duration": 2.0,
+      "hook_i18n": {
+        "hook_text": {
+          "derja": "الرعد ما يستأذنش!",
+          "msa": "توقّف! الصاعقة تحرق أجهزتك"
+        },
+        "voice": {
+          "derja": "الرعد يضرب، و التلفزة تمشي معاه.",
+          "msa": "تَوَقَّفْ! الصَّاعِقَةُ تُحْرِقُ أَجْهِزَتَكَ."
+        }
+      }
+    },
+    {
+      "voice": "ضَرْبَة رَعْدْ وَلَّا surtension تْنَجَّمْ تَحْرِقْلِكْ كُلّ أَجْهِزَة الدَّارْ. ثْلَاثَة حَاجَاتْ لَازِمْ تَعْرَفْهُمْ عَلَى الـ parafoudre.",
+      "title": "الـ parafoudre و الـ surtension",
+      "anim": [
+        {
+          "type": "bolt",
+          "x": 540,
+          "y": 570,
+          "size": 170,
+          "color": "red",
+          "at": 0.2,
+          "dur": 0.5
+        },
+        {
+          "type": "wire",
+          "points": [
+            [
+              540,
+              680
+            ],
+            [
+              540,
+              790
+            ]
+          ],
+          "color": "red",
+          "width": 10,
+          "flow": true,
+          "at": 0.7,
+          "dur": 0.4
+        },
+        {
+          "type": "rect",
+          "x0": 230,
+          "y0": 790,
+          "x1": 850,
+          "y1": 965,
+          "color": "blue",
+          "fill": 0.14,
+          "at": 1.1,
+          "dur": 0.5
+        },
+        {
+          "type": "text",
+          "s": "PARAFOUDRE",
+          "x": 540,
+          "y": 895,
+          "size": 52,
+          "color": "blue",
+          "bold": true,
+          "at": 1.5,
+          "dur": 0.4
+        },
+        {
+          "type": "big",
+          "s": "3",
+          "x": 540,
+          "y": 1150,
+          "size": 120,
+          "color": "red",
+          "at": 2.2,
+          "dur": 0.4
+        }
+      ]
+    },
+    {
+      "voice": "الأُولَى: الـ parafoudre يِتْرَكَّبْ فِي الـ tableau وَيْصَرَّفْ الـ surtension القْوِيَّة قْبَلْ مَا تُوصِلْ لِلـ frigo وَالـ climatiseur.",
+      "title": "الأولى: شنوّة يعمل في الـ tableau",
+      "anim": [
+        {
+          "type": "bolt",
+          "x": 200,
+          "y": 640,
+          "size": 120,
+          "color": "red",
+          "at": 0.2,
+          "dur": 0.4
+        },
+        {
+          "type": "wire",
+          "points": [
+            [
+              270,
+              640
+            ],
+            [
+              405,
+              640
+            ]
+          ],
+          "color": "red",
+          "width": 10,
+          "flow": true,
+          "at": 0.6,
+          "dur": 0.4
+        },
+        {
+          "type": "rect",
+          "x0": 405,
+          "y0": 510,
+          "x1": 675,
+          "y1": 770,
+          "color": "blue",
+          "fill": 0.16,
+          "at": 0.9,
+          "dur": 0.5
+        },
+        {
+          "type": "text",
+          "s": "PARAFOUDRE",
+          "x": 540,
+          "y": 655,
+          "size": 32,
+          "color": "blue",
+          "bold": true,
+          "at": 1.3,
+          "dur": 0.3
+        },
+        {
+          "type": "wire",
+          "points": [
+            [
+              540,
+              770
+            ],
+            [
+              540,
+              910
+            ]
+          ],
+          "color": "green",
+          "width": 10,
+          "earth": true,
+          "flow": true,
+          "at": 1.6,
+          "dur": 0.4
+        },
+        {
+          "type": "icon",
+          "name": "ground",
+          "x": 540,
+          "y": 975,
+          "color": "green",
+          "scale": 1.2,
+          "at": 1.9,
+          "dur": 0.4
+        },
+        {
+          "type": "wire",
+          "points": [
+            [
+              675,
+              640
+            ],
+            [
+              790,
+              640
+            ]
+          ],
+          "color": "green",
+          "width": 10,
+          "flow": true,
+          "at": 2.1,
+          "dur": 0.4
+        },
+        {
+          "type": "icon",
+          "name": "ac",
+          "x": 865,
+          "y": 640,
+          "size": 24,
+          "color": "green",
+          "air": false,
+          "at": 2.4,
+          "dur": 0.4
+        },
+        {
+          "type": "text",
+          "s": "APPAREILS PROTÉGÉS",
+          "x": 540,
+          "y": 1135,
+          "size": 40,
+          "color": "green",
+          "bold": true,
+          "at": 2.7,
+          "dur": 0.3
+        }
+      ]
+    },
+    {
+      "voice": "الثَّانْيَة: الـ parafoudre مَا يِخْدِمْشْ مْلِيحْ مِنْ غِيرْ terre صْحِيحَة، خَاطِرْ يْهَبَّطْ الشّْحْنَة الزَّايْدَة لِلأَرْضْ.",
+      "title": "الثانية: لازم معاه terre صحيحة",
+      "anim": [
+        {
+          "type": "rect",
+          "x0": 120,
+          "y0": 495,
+          "x1": 490,
+          "y1": 905,
+          "color": "red",
+          "fill": 0.1,
+          "at": 0.2,
+          "dur": 0.5
+        },
+        {
+          "type": "text",
+          "s": "SANS TERRE",
+          "x": 305,
+          "y": 645,
+          "size": 42,
+          "color": "red",
+          "bold": true,
+          "at": 0.6,
+          "dur": 0.3
+        },
+        {
+          "type": "icon",
+          "name": "spark",
+          "x": 305,
+          "y": 765,
+          "size": 75,
+          "at": 0.9,
+          "dur": 0.3
+        },
+        {
+          "type": "cross",
+          "x": 305,
+          "y": 1045,
+          "size": 58,
+          "at": 1.2,
+          "dur": 0.3
+        },
+        {
+          "type": "rect",
+          "x0": 590,
+          "y0": 495,
+          "x1": 960,
+          "y1": 905,
+          "color": "green",
+          "fill": 0.1,
+          "at": 1.5,
+          "dur": 0.5
+        },
+        {
+          "type": "text",
+          "s": "AVEC TERRE",
+          "x": 775,
+          "y": 605,
+          "size": 42,
+          "color": "green",
+          "bold": true,
+          "at": 1.8,
+          "dur": 0.3
+        },
+        {
+          "type": "wire",
+          "points": [
+            [
+              775,
+              650
+            ],
+            [
+              775,
+              760
+            ]
+          ],
+          "color": "green",
+          "width": 10,
+          "earth": true,
+          "flow": true,
+          "at": 2.0,
+          "dur": 0.4
+        },
+        {
+          "type": "icon",
+          "name": "ground",
+          "x": 775,
+          "y": 825,
+          "color": "green",
+          "scale": 1.25,
+          "at": 2.3,
+          "dur": 0.4
+        },
+        {
+          "type": "check",
+          "x": 775,
+          "y": 1045,
+          "size": 58,
+          "at": 2.6,
+          "dur": 0.3
+        }
+      ]
+    },
+    {
+      "voice": "الثَّالْثَة: الـ disjoncteur يَحْمِي مِنْ السّْخَانَة وَالـ court-circuit، أَمَّا الـ parafoudre يَحْمِي مِنْ طَلْعَة الضَّوّ المْفَاجْئَة.",
+      "title": "الثالثة: الفرق مع الـ disjoncteur",
+      "anim": [
+        {
+          "type": "rect",
+          "x0": 115,
+          "y0": 485,
+          "x1": 500,
+          "y1": 1005,
+          "color": "blue",
+          "fill": 0.1,
+          "at": 0.2,
+          "dur": 0.5
+        },
+        {
+          "type": "text",
+          "s": "DISJONCTEUR",
+          "x": 307,
+          "y": 565,
+          "size": 36,
+          "color": "blue",
+          "bold": true,
+          "at": 0.5,
+          "dur": 0.3
+        },
+        {
+          "type": "icon",
+          "name": "breaker",
+          "x": 307,
+          "y": 730,
+          "color": "blue",
+          "scale": 1.35,
+          "at": 0.8,
+          "dur": 0.4
+        },
+        {
+          "type": "text",
+          "s": "COURT-CIRCUIT",
+          "x": 307,
+          "y": 935,
+          "size": 30,
+          "color": "blue",
+          "bold": true,
+          "at": 1.2,
+          "dur": 0.3
+        },
+        {
+          "type": "rect",
+          "x0": 580,
+          "y0": 485,
+          "x1": 965,
+          "y1": 1005,
+          "color": "green",
+          "fill": 0.1,
+          "at": 1.5,
+          "dur": 0.5
+        },
+        {
+          "type": "text",
+          "s": "PARAFOUDRE",
+          "x": 772,
+          "y": 565,
+          "size": 36,
+          "color": "green",
+          "bold": true,
+          "at": 1.8,
+          "dur": 0.3
+        },
+        {
+          "type": "bolt",
+          "x": 772,
+          "y": 730,
+          "size": 135,
+          "color": "red",
+          "at": 2.1,
+          "dur": 0.4
+        },
+        {
+          "type": "text",
+          "s": "SURTENSION",
+          "x": 772,
+          "y": 935,
+          "size": 34,
+          "color": "green",
+          "bold": true,
+          "at": 2.4,
+          "dur": 0.3
+        },
+        {
+          "type": "text",
+          "s": "2 PROTECTIONS",
+          "x": 540,
+          "y": 1135,
+          "size": 44,
+          "color": "blue",
+          "bold": true,
+          "at": 2.7,
+          "dur": 0.3
+        }
+      ]
+    },
+    {
+      "voice": "حْمَايَة صْغِيرَة فِي الـ tableau تْحْمِيلِكْ أَجْهِزَة بْمَلَايِينْ. اسألو الـ électricien مْتَاعِكْ عْلَى الـ parafoudre.",
+      "title": "احمي الماكينات متاعك بالـ parafoudre",
+      "anim": [
+        {
+          "type": "panel",
+          "x0": 340,
+          "y0": 470,
+          "x1": 740,
+          "y1": 720,
+          "rows": 2,
+          "cols": 4,
+          "filled": 7,
+          "highlight": 0,
+          "at": 0.2,
+          "dur": 0.5
+        },
+        {
+          "type": "wire",
+          "points": [
+            [
+              540,
+              720
+            ],
+            [
+              540,
+              860
+            ]
+          ],
+          "color": "green",
+          "width": 10,
+          "earth": true,
+          "flow": true,
+          "at": 0.8,
+          "dur": 0.5
+        },
+        {
+          "type": "icon",
+          "name": "ground",
+          "x": 540,
+          "y": 930,
+          "color": "green",
+          "scale": 1.3,
+          "at": 1.3,
+          "dur": 0.4
+        },
+        {
+          "type": "pulse",
+          "cx": 540,
+          "cy": 930,
+          "color": "green",
+          "at": 1.7
+        },
+        {
+          "type": "text",
+          "s": "TABLEAU + TERRE",
+          "x": 540,
+          "y": 1065,
+          "size": 42,
+          "color": "blue",
+          "bold": true,
+          "at": 2.1,
+          "dur": 0.3
+        },
+        {
+          "type": "check",
+          "x": 540,
+          "y": 1165,
+          "size": 60,
+          "at": 2.5,
+          "dur": 0.3
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+# Reference videos for the inspired-shorts automation: one URL (or local path) per line.
+# The automation processes them, then moves them to inspire_done.txt.
+youtube.com/watch?v=HgEyeJQrjeA&pp=ugUEEgJhcg%3D%3D

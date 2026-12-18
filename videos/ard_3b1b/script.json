@@ -1,0 +1,47 @@
+{
+  "name": "ard_3b1b",
+  "caption": "الـ terre في الكهرباء: علاش ما تنجمش تستغنى عليها؟ ⚡\n\nتحب استشارة محترفة؟ كلّم محمد على 55 39 03 51 ولا ابعثلنا في الإنبوكس.",
+  "hashtags": [
+    "#كهرباء",
+    "#تونس",
+    "#electricite",
+    "#tunisie"
+  ],
+  "music": "",
+  "captions": {
+    "margin_v": 420
+  },
+  "card_bg": "0x131314",
+  "scenes": [
+    {
+      "voice": "الـ terre فِي الكَهْرْبَاء، عْلَاشْ مَا تْنَجَّمِشْ تِسْتَغْنَى عْلِيهَا؟",
+      "clip": "topics_3b1b/e_hook.mp4",
+      "zoom": 1.0,
+      "title": "الـ terre: علاش؟"
+    },
+    {
+      "voice": "كِي يْصِيرْ مُشْكِلْ فِي machine، الحْدِيدْ مْتَاعْهَا يْوَلِّي فِيهْ الضَّوّ. تْمِسْهَا، وَالضَّوّ يِتْعَدَّى فِي بَدْنِكْ.",
+      "clip": "topics_3b1b/e_no.mp4",
+      "zoom": 1.0,
+      "title": "بلاش terre"
+    },
+    {
+      "voice": "بِالـ terre، الضَّوّ يِمْشِي فِي الـ câble الأَصْفَرْ وَالأَخْضَرْ لِلْقَاعَة، وَالـ différentiel يْقُصّ فِي الحِينْ.",
+      "clip": "topics_3b1b/e_yes.mp4",
+      "zoom": 1.0,
+      "title": "بالـ terre"
+    },
+    {
+      "voice": "شُوفْ الـ prises مْتَاعِكْ: لَازِمْ يْكُونْ فِيهُمْ الـ terre، وَالـ câble يُوصِلْ حَتَّى لِلـ tableau.",
+      "clip": "topics_3b1b/e_socket.mp4",
+      "zoom": 1.0,
+      "title": "شوف الـ prises"
+    },
+    {
+      "voice": "وَفِي اللِّخِّرْ piquet de terre فِي القَاعَة، وَالـ résistance مْتَاعْهَا لَازِمْ تْكُونْ صْغِيرَة، أَقَلّ مِنْ مِيَّة ohms.",
+      "clip": "topics_3b1b/e_rod.mp4",
+      "zoom": 1.0,
+      "title": "الـ piquet de terre"
+    }
+  ]
+}

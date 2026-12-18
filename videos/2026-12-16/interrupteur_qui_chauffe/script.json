@@ -1,0 +1,328 @@
+{
+  "name": "interrupteur_qui_chauffe",
+  "style": "bold-meme",
+  "topic": "الـ prise ولا الـ interrupteur تسخن؟ 3 أسباب خطيرة",
+  "caption": "تمسّ الـ prise ولا الـ interrupteur تلقاها سخونة؟ موش حاجة عادية! اسحب لليمين واعرف 3 أسباب خطيرة وشنوّة تعمل توّا ⚡\n\nتحب استشارة محترفة؟ كلّم محمد على 55 39 03 51 ولا ابعثلنا في الإنبوكس.",
+  "hashtags": [
+    "#تونس",
+    "#كهرباء",
+    "#سلامة",
+    "#أمان",
+    "#electricite",
+    "#fyp"
+  ],
+  "scenes": [
+    {
+      "hook": true,
+      "hook_style": "pattern_interrupt",
+      "voice": "البريز متاعك تسخن؟ ما تسكتش عليها!",
+      "hook_text": "الـ prise متاعك تسخن؟",
+      "anim": [
+        {
+          "type": "icon",
+          "name": "socket",
+          "x": 540,
+          "y": 1020,
+          "size": 82,
+          "color": "red",
+          "at": 0.0,
+          "zoom_punch": 1.45,
+          "shake": 0.5,
+          "anchor": [
+            540,
+            1020
+          ]
+        },
+        {
+          "type": "cross",
+          "x": 540,
+          "y": 1020,
+          "size": 95,
+          "at": 0.25,
+          "dur": 0.22,
+          "zoom_punch": 1.5
+        },
+        {
+          "type": "rgb_split",
+          "x": 540,
+          "y": 640,
+          "text": "STOP !",
+          "size": 124,
+          "dx": 16,
+          "dy": 4,
+          "at": 0.0,
+          "dur": 0.45,
+          "color": "white",
+          "box": true,
+          "icon": null,
+          "hold": true
+        },
+        {
+          "type": "freeze_frame",
+          "at": 0.25,
+          "dur": 0.35,
+          "label": "PAUSE",
+          "badge": "REC",
+          "color": "red",
+          "dim": 0.32,
+          "x0": 80,
+          "y0": 380,
+          "x1": 1000,
+          "y1": 1280,
+          "scratch": true,
+          "hold_dur": null
+        },
+        {
+          "type": "glitch",
+          "at": 0.0,
+          "dur": 0.42,
+          "intensity": 0.9,
+          "color": "yellow",
+          "bars": 12,
+          "x0": 80,
+          "y0": 380,
+          "x1": 1000,
+          "y1": 1280,
+          "every": null
+        }
+      ],
+      "sfx": "glitch",
+      "anim_seconds": 4,
+      "duration": 2.0,
+      "hook_i18n": {
+        "hook_text": {
+          "derja": "الـ prise متاعك تسخن؟",
+          "msa": "توقّف! ما تفعله خاطئ"
+        },
+        "voice": {
+          "derja": "البريز متاعك تسخن؟ ما تسكتش عليها!",
+          "msa": "توقّف! ما تفعله خاطئ تماماً."
+        }
+      }
+    },
+    {
+      "voice": "إذا البريز ولا القفلة تسخن وقت تستعملها، هذا إنذار خطر! فمّا ثلاثة أسباب لازم تعرفهم توّا.",
+      "title": "الـ prise تسخن؟ موش عادي",
+      "screen": "إذا الـ prise ولا الـ interrupteur تسخن وقت تستعملها، هذا إنذار خطر! فمّا 3 أسباب لازم تعرفهم توّا.",
+      "anim": [
+        {
+          "type": "rect",
+          "x0": 200,
+          "y0": 460,
+          "x1": 880,
+          "y1": 1040,
+          "color": "red",
+          "fill": 0.1,
+          "at": 0.2,
+          "dur": 0.5
+        },
+        {
+          "type": "icon",
+          "name": "plug",
+          "x": 540,
+          "y": 720,
+          "size": 105,
+          "color": "red",
+          "at": 0.7
+        },
+        {
+          "type": "label",
+          "text": "PRISE / INTERRUPTEUR CHAUD",
+          "x": 540,
+          "y": 540,
+          "size": 40,
+          "color": "yellow",
+          "at": 1.2
+        },
+        {
+          "type": "label",
+          "text": "DANGER !",
+          "x": 540,
+          "y": 950,
+          "size": 52,
+          "color": "red",
+          "at": 1.7
+        }
+      ]
+    },
+    {
+      "voice": "الأولى: خيوط مرخوفة وسط البواط يعملو شرارة صغيرة وتسخّن البلاستيك بشويّة بشويّة.",
+      "title": "الأولى: خيوط مرخوفة في الـ boîte",
+      "screen": "الأولى: خيوط مرخوفة وسط الـ boîte يعملو شرارة صغيرة وتسخّن البلاستيك بشويّة بشويّة.",
+      "anim": [
+        {
+          "type": "rect",
+          "x0": 240,
+          "y0": 480,
+          "x1": 840,
+          "y1": 980,
+          "color": "yellow",
+          "fill": 0.08,
+          "at": 0.2,
+          "dur": 0.4
+        },
+        {
+          "type": "wire",
+          "points": [
+            [
+              140,
+              720
+            ],
+            [
+              490,
+              720
+            ]
+          ],
+          "color": "red",
+          "flow": true,
+          "at": 0.7,
+          "dur": 0.5
+        },
+        {
+          "type": "wire",
+          "points": [
+            [
+              590,
+              720
+            ],
+            [
+              940,
+              720
+            ]
+          ],
+          "color": "red",
+          "at": 1.1,
+          "dur": 0.4
+        },
+        {
+          "type": "label",
+          "text": "FIL DESSERRÉ = ÉTINCELLE",
+          "x": 540,
+          "y": 1080,
+          "size": 40,
+          "color": "red",
+          "at": 1.6
+        }
+      ]
+    },
+    {
+      "voice": "الثانية: حمل زايد على نفس البريز ولا خيط رقيق ما يتحمّلش القوّة، فيسخن الخيط وينجّم يذوب.",
+      "title": "الثانية: حمل زايد ولا câble رقيق",
+      "screen": "الثانية: حمل زايد على نفس الـ prise ولا câble رقيق ما يتحمّلش القوّة، فيسخن الخيط وينجّم يذوب.",
+      "anim": [
+        {
+          "type": "wire",
+          "points": [
+            [
+              180,
+              660
+            ],
+            [
+              900,
+              660
+            ]
+          ],
+          "color": "red",
+          "flow": true,
+          "at": 0.3,
+          "dur": 0.5
+        },
+        {
+          "type": "label",
+          "text": "SURCHARGE / CÂBLE FIN",
+          "x": 540,
+          "y": 540,
+          "size": 44,
+          "color": "red",
+          "at": 0.8
+        },
+        {
+          "type": "cross",
+          "x": 540,
+          "y": 860,
+          "size": 95,
+          "at": 1.4,
+          "dur": 0.3
+        },
+        {
+          "type": "label",
+          "text": "RISQUE DE SURCHAUFFE",
+          "x": 540,
+          "y": 1060,
+          "size": 40,
+          "color": "yellow",
+          "at": 1.9
+        }
+      ]
+    },
+    {
+      "voice": "الثالثة: شمّيت ريحة بلاستيك محروق ولا سمعت طقطقة؟ قصّ الديجونكتور من الطابلو وعيّط لإلكتريسيان توّا!",
+      "title": "الثالثة: ريحة ولا طقطقة؟ قصّ الضو",
+      "screen": "الثالثة: شمّيت ريحة بلاستيك محروق ولا سمعت طقطقة؟ قصّ الـ disjoncteur من الـ tableau وعيّط لـ électricien توّا!",
+      "anim": [
+        {
+          "type": "panel",
+          "x0": 300,
+          "y0": 460,
+          "x1": 780,
+          "y1": 780,
+          "rows": 2,
+          "cols": 4,
+          "filled": 6,
+          "at": 0.2,
+          "dur": 0.5
+        },
+        {
+          "type": "label",
+          "text": "COUPER LE DISJONCTEUR",
+          "x": 540,
+          "y": 890,
+          "size": 44,
+          "color": "red",
+          "at": 1.0
+        },
+        {
+          "type": "check",
+          "x": 540,
+          "y": 1060,
+          "size": 90,
+          "at": 1.6,
+          "dur": 0.3
+        }
+      ]
+    },
+    {
+      "voice": "سخانة البريز ولا القفلة علامة خطر موش لعب. وقّف الاستعمال وخلّي إلكتريسيان يثبّت ويبدّلها بأمان.",
+      "title": "ما تستنّاش لين تشعل نار",
+      "screen": "سخانة الـ prise ولا الـ interrupteur علامة خطر موش لعب. وقّف الاستعمال وخلّي électricien يثبّت ويبدّلها بأمان.",
+      "anim": [
+        {
+          "type": "icon",
+          "name": "plug",
+          "x": 540,
+          "y": 640,
+          "size": 100,
+          "color": "green",
+          "at": 0.3
+        },
+        {
+          "type": "label",
+          "text": "CONTRÔLE PAR UN ÉLECTRICIEN",
+          "x": 540,
+          "y": 850,
+          "size": 40,
+          "color": "green",
+          "at": 0.9
+        },
+        {
+          "type": "check",
+          "x": 540,
+          "y": 1040,
+          "size": 95,
+          "at": 1.5,
+          "dur": 0.3
+        }
+      ]
+    }
+  ]
+}
